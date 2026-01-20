@@ -53,7 +53,7 @@ L’en-tête est un élément de navigation permettant aux usagers d’identifie
 
 ::dsfr-doc-storybook{storyId=header--header-minimal args="{ isMourning: true }"}
 
-Lors des périodes de deuil national, il est possible d’utiliser la version en berne du header. La Marianne s’affichera alors dans sa version en berne.
+Lors des périodes de deuil national, il est possible d’utiliser la version en berne du header. La sans-serif s’affichera alors dans sa version en berne.
 
 **Responsive**
 

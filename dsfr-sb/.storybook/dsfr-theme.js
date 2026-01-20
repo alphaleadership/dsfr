@@ -5,7 +5,7 @@ const PREFER_COLOR_SCHEME = true;
 const light = {
   base: 'light',
   // Typography
-  fontBase: '"Marianne", sans-serif',
+  fontBase: ' sans-serif',
   fontCode: 'monospace',
 
   brandTitle: 'Système de den de l\'État français',

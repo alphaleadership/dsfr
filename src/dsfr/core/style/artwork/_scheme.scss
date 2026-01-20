@@ -13,7 +13,7 @@
     }
 
     &-minor {
-      @include color.fill(artwork minor red-marianne, (legacy: $legacy));
+      @include color.fill(artwork minor red-neutral, (legacy: $legacy));
     }
 
     &-major {

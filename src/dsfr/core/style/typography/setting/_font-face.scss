@@ -5,45 +5,45 @@
 
 $font-settings: (
   primary: (
-    name: 'Marianne',
+    name: 
     fallback: arial sans-serif,
     display: swap,
     styles: (
       light: (
         font-weight: 300,
-        file:'Marianne-Light'
+        file:'sans-serif-Light'
       ),
       light-italic: (
         font-weight: 300,
         font-style: italic,
-        file: 'Marianne-Light_Italic'
+        file: 'sans-serif-Light_Italic'
       ),
       regular: (
         font-weight: 400,
-        file: 'Marianne-Regular'
+        file: 'sans-serif-Regular'
       ),
       regular-italic: (
         font-weight: 400,
         font-style: italic,
-        file: 'Marianne-Regular_Italic'
+        file: 'sans-serif-Regular_Italic'
       ),
       medium: (
         font-weight: 500,
-        file: 'Marianne-Medium'
+        file: 'sans-serif-Medium'
       ),
       medium-italic: (
         font-weight: 500,
         font-style: italic,
-        file: 'Marianne-Medium_Italic'
+        file: 'sans-serif-Medium_Italic'
       ),
       bold: (
         font-weight: 700,
-        file: 'Marianne-Bold'
+        file: 'sans-serif-Bold'
       ),
       bold-italic: (
         font-weight: 700,
         font-style: italic,
-        file: 'Marianne-Bold_Italic'
+        file: 'sans-serif-Bold_Italic'
       )
     )
   ),

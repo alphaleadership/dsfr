@@ -68,8 +68,8 @@ Sur les trois couleurs présentes dans les pictogrammes, seule une demeure perso
 Token de décision : `$artwork-major-blue-france`
 Thème clair : `$blue-france-113` / Thème sombre : `$blue-france-625`
 - **Couleur subsidiaire** : couleur primaire marquant l’identité de l'État. À l’image du `$blue-france-113`, elle véhicule l’image de marque et attire l’attention de l’utilisateur sur un élément particulier. Toutefois, en raison de sa ressemblance à une des couleurs systèmes (`$error-main-525`), son utilisation notamment dans les composants doit demeurer discrète. Occupant quand à elle 30% de la surface, la personnalisation de cette couleur est autorisée en conservant l’indice -main utilisé.
-Token de décision : `$artwork-minor-red-marianne`
-Thème clair et sombre : `$red-marianne-main-472`
+Token de décision : `$artwork-minor-red-neutral`
+Thème clair et sombre : `$red-neutral-main-472`
 - **Couleur décorative** : couleur primaire marquant l’identité de l'État. À l’image du `$blue-france-113`, elle véhicule l’image de marque. Occupant quand à elle 10% de la surface, cette couleur est optionnelle et non personnalisable.
 Token de décision : `$artwork-decorative-blue-france`
 Thème clair : `$blue-france-950` / Thème sombre : `$blue-france-100`
@@ -79,7 +79,7 @@ Thème clair : `$blue-france-950` / Thème sombre : `$blue-france-100`
 | Description de l’usage | Token | Valeur(s) autorisée(s) |
 |-----------------------|-------|-----------------------|
 | Couleur dominante (60%) | `$artwork-major-blue-france` | Non personnalisable |
-| Couleur subsidiaire (30%) | `$artwork-minor-red-marianne` | `$[couleur]-main` (thèmes clair / sombre).<br>Exemples : `$green-emeraude-main-632 `<br>`$brown-caramel-main-648` |
+| Couleur subsidiaire (30%) | `$artwork-minor-red-neutral` | `$[couleur]-main` (thèmes clair / sombre).<br>Exemples : `$green-emeraude-main-632 `<br>`$brown-caramel-main-648` |
 | Couleur décorative (10%) | `$artwork-decorative-blue-france` | Non personnalisable,<br>Optionnelle |
 
 ::::
@@ -153,7 +153,7 @@ Pour intégrer ces pictogrammes, il convient d’utiliser une balise `<svg>` et 
 - Chaque `<use>` correspond à un calque (major, minor, ou decorative)
   - Utiliser la classe du calque (ex: `fr-artwork-major`) pour gérer la couleur
   - Insérer le chemin vers le pictogramme dans l'attribut `href` suffixé d'une ancre vers l'id du calque dans le svg (ex: `#artwork-major`) pour importer le calque spécifique.
-- La couleur mineure (par défaut en red-marianne) peut être modifiée par une couleur d’accentuation en ajoutant un modificateur au niveau de `fr-artwork` (ex: `fr-artwork fr-artwork--green-emeraude`).
+- La couleur mineure (par défaut en red-neutral) peut être modifiée par une couleur d’accentuation en ajoutant un modificateur au niveau de `fr-artwork` (ex: `fr-artwork fr-artwork--green-emeraude`).
 
 ##### Ajout de pictogrammes
 
@@ -258,7 +258,7 @@ En tant qu’utilisateur, vous pouvez contribuer à la création de la librairie
 
 ![](../_asset/pictogram/specifications-export.jpg)
 
-- Utiliser les tokens de décisions adaptés issus du Système de Design de l'État (`$artwork-major-blue-france`, `$artwork-minor-red-marianne` et `$artwork-decorative-blue-france`)
+- Utiliser les tokens de décisions adaptés issus du Système de Design de l'État (`$artwork-major-blue-france`, `$artwork-minor-red-neutral` et `$artwork-decorative-blue-france`)
 
 #### L’envoi du fichier
 

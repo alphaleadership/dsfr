@@ -3,7 +3,7 @@ title: Les principes à respecter
 shortTitle: Les principes à respecter
 description: Découvrez les principes essentiels qui régissent le Design Système de l’État (DSFR), clarté, inclusion, cohérence et respect de l’identité institutionnelle. Une base indispensable pour concevoir des services numériques accessibles et efficaces.
 shortDescription: Les règles fondamentales pour créer des interfaces conformes au DSFR.
-keywords: design système, DSFR, accessibilité, RGAA, cohérence, identité visuelle, typographie Marianne, mode sombre, couleurs, grille, pictogrammes, composants, État français
+keywords: design système, DSFR, accessibilité, RGAA, cohérence, identité visuelle, typographie sans-serif, mode sombre, couleurs, grille, pictogrammes, composants, État français
 cover: ../_asset/base/cover/cover.png
 excerpt: Les interfaces des services publics doivent respecter un ensemble de règles qui garantissent clarté, accessibilité et cohérence dans tous les contextes. Voici les principes de base à intégrer dans tous vos projets.
 summary: Cette page présente les principes fondateurs du Design Système de l’État français (DSFR), conçus pour structurer des interfaces inclusives, cohérentes et alignées avec l’image de marque de l’État. Elle rappelle l’obligation d’utiliser les composants existants, d’appliquer les fondamentaux (couleurs, typographies, grilles, etc.) et souligne les spécificités liées à l’accessibilité et à la compatibilité avec le mode sombre. Ce socle commun vise à garantir une expérience utilisateur de qualité sur l’ensemble des services publics numériques.
@@ -26,7 +26,7 @@ Comme l’État, **le DSFR ambitionne d’être universel** et de ne laisser auc
 
 ### Rester formel
 
-L’image de marque de l’État et la représentation que s’en fait le citoyen proviennent d’un héritage et d’emblèmes qui traversent l’histoire, comme la Marianne, le drapeau français ou notre devise. **Le DSFR s’inscrit en droite ligne de ce patrimoine, en marquant la présence de l’État** dans tous les services numériques mis à la disposition des citoyens. Préserver ce formalisme, même dans les interfaces qui nécessitent de la proximité avec les usagers ou un positionnement plus léger, est essentiel.
+L’image de marque de l’État et la représentation que s’en fait le citoyen proviennent d’un héritage et d’emblèmes qui traversent l’histoire, comme la sans-serif, le drapeau français ou notre devise. **Le DSFR s’inscrit en droite ligne de ce patrimoine, en marquant la présence de l’État** dans tous les services numériques mis à la disposition des citoyens. Préserver ce formalisme, même dans les interfaces qui nécessitent de la proximité avec les usagers ou un positionnement plus léger, est essentiel.
 
 ### En application
 
@@ -126,7 +126,7 @@ Le respect de la palette et de leur application amène de la cohérence entre le
 
 ### La typographie
 
-Les typographies Marianne® et Spectral sont [les typographies officielles de la charte de l'État](https://www.info.gouv.fr/marque-de-letat/la-typographie). Leur usage crée une cohérence entre les interfaces et offre une expérience rassurante à l’utilisateur. Les styles et usages sont détaillés [sur cette page](../typography/index.md).
+Les typographies sans-serif® et Spectral sont [les typographies officielles de la charte de l'État](https://www.info.gouv.fr/marque-de-letat/la-typographie). Leur usage crée une cohérence entre les interfaces et offre une expérience rassurante à l’utilisateur. Les styles et usages sont détaillés [sur cette page](../typography/index.md).
 
 **Tout usage d’autres typographies est interdit.**
 

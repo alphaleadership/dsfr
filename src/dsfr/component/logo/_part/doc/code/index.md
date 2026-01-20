@@ -25,7 +25,7 @@ mesh:
 
 ### HTML
 
-Le **Bloc marque** de l'état est constitué d'un bloc Marianne, d'un intitulé officiel, et de la devise républicaine. Le bloc Marianne et la devise républicaine sont ajouté automatiquement par le composant.
+Le **Bloc marque** de l'état est constitué d'un bloc sans-serif, d'un intitulé officiel, et de la devise républicaine. Le bloc sans-serif et la devise républicaine sont ajouté automatiquement par le composant.
 Le composant est composé d'un élément `<p>` avec la classe `.fr-logo`. Seul l'intitulé officiel doit être ajouté dans cet élément.
 
 **Exemple de structure HTML**
@@ -89,7 +89,7 @@ Le composant Bloc marque (logo) est disponible en 3 tailles différentes via les
 
 Le composant Bloc marque **ne nécessite pas l'utilisation de JavaScript** pour son fonctionnement de base.
 
-Un Javascript disponible dans le **core** permet de gérer le passage **en berne** des blocs marque lors des périodes de deuil national. Le fond bleu et rouge du bloc Marianne est alors remplacé par un fond noir.
+Un Javascript disponible dans le **core** permet de gérer le passage **en berne** des blocs marque lors des périodes de deuil national. Le fond bleu et rouge du bloc sans-serif est alors remplacé par un fond noir.
 
 #### Installation du JavaScript
 

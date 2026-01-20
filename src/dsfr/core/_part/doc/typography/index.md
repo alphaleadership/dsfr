@@ -6,29 +6,29 @@ shortDescription: Typographies officielles et styles de texte du DSFR
 keywords: typographie, marianne, spectral, police, styles de texte, titres, corps, DSFR, design system, accessibilité
 cover: ../_asset/typography/cover/cover.png
 excerpt: Présentation des typographies officielles de l’État et des styles de texte proposés dans le DSFR pour garantir lisibilité et cohérence.
-summary: Le DSFR repose sur les polices Marianne et Spectral pour assurer la cohérence des interfaces de l’État. Cette page décrit les usages typographiques côté design et développement, les hiérarchies de titres et les styles de texte selon les contextes. Elle précise également les classes disponibles, les tailles en rem, et les bonnes pratiques de hiérarchisation et de lisibilité.
+summary: Le DSFR repose sur les polices sans-serif et Spectral pour assurer la cohérence des interfaces de l’État. Cette page décrit les usages typographiques côté design et développement, les hiérarchies de titres et les styles de texte selon les contextes. Elle précise également les classes disponibles, les tailles en rem, et les bonnes pratiques de hiérarchisation et de lisibilité.
 order: 4
 ---
 
 # Typographie
 
-Les typographies Marianne® et Spectral sont [les typographies officielles de la charte de l'État](https://www.info.gouv.fr/marque-de-letat/la-typographie). Leur usage crée une cohérence entre les interfaces et offre une expérience positive à l’utilisateur. Leur respect renforce également la reconnaissance de la parole de l’État.
+Les typographies sans-serif® et Spectral sont [les typographies officielles de la charte de l'État](https://www.info.gouv.fr/marque-de-letat/la-typographie). Leur usage crée une cohérence entre les interfaces et offre une expérience positive à l’utilisateur. Leur respect renforce également la reconnaissance de la parole de l’État.
 
-## Les typographies Marianne et Spectral
+## Les typographies sans-serif et Spectral
 
 Les typographies à utiliser dans le cadre du DSFR sont :
 
-- la police Marianne® (light, regular et bold), ainsi que les versions italiques (light italic, regular italic et bold italic) ;
+- la police sans-serif® (light, regular et bold), ainsi que les versions italiques (light italic, regular italic et bold italic) ;
 - la police Spectral (regular et extra-bold).
 
 Les typographies de substitution sont :
 
-- l’Arial, pour la Marianne ;
+- l’Arial, pour la sans-serif ;
 - la Georgia, pour la Spectral.
 
 ### Utilisation des typographies
 
-Les typographies en format web sont incluses dans le DSFR. Vous retrouverez les différentes versions (desktop et pdf) de la Marianne et la spectral sur : [https://www.info.gouv.fr/marque-de-letat/la-typographie](https://www.info.gouv.fr/marque-de-letat/la-typographie)
+Les typographies en format web sont incluses dans le DSFR. Vous retrouverez les différentes versions (desktop et pdf) de la sans-serif et la spectral sur : [https://www.info.gouv.fr/marque-de-letat/la-typographie](https://www.info.gouv.fr/marque-de-letat/la-typographie)
 
 Chaque taille de typographie est convertie en rem dans le code à partir d’une valeur fixée à 16px. 1rem est donc égal à 16px.
 
@@ -37,7 +37,7 @@ Les différents styles de police sont proposés en version mobile jusqu’au poi
 #### Pour les designers
 
 - Différents styles de texte et de titres, détaillés ci-dessous, vous sont proposés pour concevoir vos interfaces efficacement et assurer l’homogénéité entre les différents sites ;
-- Il faut privilégier l’usage de la typographie Marianne®. L’usage de la Spectral - et des polices serif en général - n’est pas recommandé en typo principale, mais en appoint pour certaines infos secondaires ou mineures.
+- Il faut privilégier l’usage de la typographie sans-serif®. L’usage de la Spectral - et des polices serif en général - n’est pas recommandé en typo principale, mais en appoint pour certaines infos secondaires ou mineures.
 
 #### Pour les développeurs
 

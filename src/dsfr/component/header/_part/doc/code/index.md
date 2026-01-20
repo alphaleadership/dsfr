@@ -694,7 +694,7 @@ Dans le cadre de l'utilisation du DSFR dans un contexte de Single-page applicati
 
 #### Variante deuil national
 
-Lors des périodes de deuil national, il est possible d’utiliser la version en berne de l'en-tête, en ajoutant à la balise `<html>` l’attribut `data-fr-mourning`. La Marianne s’affichera alors dans sa version en berne.
+Lors des périodes de deuil national, il est possible d’utiliser la version en berne de l'en-tête, en ajoutant à la balise `<html>` l’attribut `data-fr-mourning`. La sans-serif s’affichera alors dans sa version en berne.
 
 **Exemple de variante deuil national**
 

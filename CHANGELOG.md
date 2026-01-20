@@ -3067,7 +3067,7 @@ Ajoute les tokens des familles de couleurs neutral, primary et accent sur artwor
 #### fix(accordion): a11y retrait des ul li du groupe d'accordéon [(#214)](https://github.com/dsfr-project/dsfr/pull/214)
 
 
-#### fix(core): nouvelle fonte Marianne avec correction de l'alignement [(#169)](https://github.com/dsfr-project/dsfr/pull/169)
+#### fix(core): nouvelle fonte sans-serif avec correction de l'alignement [(#169)](https://github.com/dsfr-project/dsfr/pull/169)
 
 
 
@@ -3677,7 +3677,7 @@ Co-authored-by: lab9 <lab9.fr@gmail.com>
 #### fix: contributing [(#2)](https://github.com/dsfr-project/dsfr/pull/2)
 
 
-#### fix(core): fonte Marianne dans le reset inputs
+#### fix(core): fonte sans-serif dans le reset inputs
 
 
 #### fix(core): correction utilitaire taille d'icone fr-fi--size

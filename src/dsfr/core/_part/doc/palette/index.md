@@ -110,16 +110,16 @@ Les correspondances suivantes sont intégrées en code, en tant que sous-couche 
 
 ::::
 
-::::fr-table[Rouge Marianne]{valign=top vheaders=vertical caption=false}
+::::fr-table[Rouge sans-serif]{valign=top vheaders=vertical caption=false}
 
 | Correspondance | Thème clair | Thème sombre |
 |----------------|-------------|--------------|
-| **strong**     | `$red-marianne-425` | `$red-marianne-625` |
-| **softest**    | `$red-marianne-850` | `$red-marianne-200` |
-| **light**      | `$red-marianne-925` | `$red-marianne-125` |
-| **lighter**    | `$red-marianne-950` | `$red-marianne-100` |
-| **lightest**   | `$red-marianne-975` | `$red-marianne-75` |
-| **main**       | `$red-marianne-main-472` | `$red-marianne-main-472` |
+| **strong**     | `$red-neutral-425` | `$red-neutral-625` |
+| **softest**    | `$red-neutral-850` | `$red-neutral-200` |
+| **light**      | `$red-neutral-925` | `$red-neutral-125` |
+| **lighter**    | `$red-neutral-950` | `$red-neutral-100` |
+| **lightest**   | `$red-neutral-975` | `$red-neutral-75` |
+| **main**       | `$red-neutral-main-472` | `$red-neutral-main-472` |
 | **inverted**    | `$blue-france-975` | `$blue-france-113` |
 
 ::::

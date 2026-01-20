@@ -12,7 +12,7 @@ Son utilisation par les administrations est soumise à une demande d'agrément (
 
 ## Licence et droit d'utilisation
 
-Le contenu de ce projet est placé sous licence MIT License, à l'exception de la fonte Marianne. Voir [LICENSE.md](https://github.com/dsfr-project/dsfr/blob/main/LICENSE.md).
+Le contenu de ce projet est placé sous licence MIT License, à l'exception de la fonte sans-serif. Voir [LICENSE.md](https://github.com/dsfr-project/dsfr/blob/main/LICENSE.md).
 
 #### ⚠️ Utilisation interdite en dehors des sites Internet de l'État
 
@@ -30,7 +30,7 @@ L'installation du Système de Den de l'État (ci-après, le DSFR) peut se faire
 
 ### Fichiers statiques
 
-Il est possible de télécharger l'ensemble du DSFR au format zip ci-dessous. Le zip contient un ensemble de fichiers HTML, CSS et JavaScript, ainsi que les différentes polices web utilisées (Marianne et Spectral), et un ensemble d'icônes et de pictogrammes.
+Il est possible de télécharger l'ensemble du DSFR au format zip ci-dessous. Le zip contient un ensemble de fichiers HTML, CSS et JavaScript, ainsi que les différentes polices web utilisées (sans-serif et Spectral), et un ensemble d'icônes et de pictogrammes.
 
 [Télécharger le DSFR au format zip sur Github](https://github.com/dsfr-project/dsfr/releases)
 
@@ -94,7 +94,7 @@ Une structure minimale serait :
   └── utility.min.css
 ```
 
-Les polices de caractères utilisées sur le DS, à savoir la Marianne et la Spectral, sont des fichiers .woff et .woff2, ils doivent se trouver dans le répertoire ***fonts***.
+Les polices de caractères utilisées sur le DS, à savoir la sans-serif et la Spectral, sont des fichiers .woff et .woff2, ils doivent se trouver dans le répertoire ***fonts***.
 
 Les dossiers ***fonts*** et ***favicon*** doivent être placés au même niveau que le dossier contenant le CSS du core du dsfr (ou au même niveau que le css ***dsfr.min.css*** à la racine de dist, qui contient le core). Le fichier ***utility.min.css*** doit être placé un niveau plus bas que le dossier ***icons***, dans dossier utility par exemple, pour respecter les chemins d'accès vers les icônes.
 
