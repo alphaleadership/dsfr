@@ -3,9 +3,9 @@ title: Présentation de la mesure d’audience
 shortTitle: Présentation
 description: Comprendre les usages des usagers grâce à la mesure d’audience intégrée au Système de Design de l’État, basée sur la solution Eulerian et déployée à l’échelle interministérielle.
 shortDescription: Mesure d’audience via Eulerian, API intégrée au DSFR.
-keywords: mesure d’audience, analytics, Eulerian, statistiques, API DSFR, trafic, navigation, performance, usagers, SIG
+keywords: mesure d’audience, analytics, Eulerian, statistiques, API DSFR, trafic, navigation, performance, usagers, dsfr-project
 excerpt: Le DSFR propose un système de mesure d’audience basé sur Eulerian pour comprendre et améliorer l’expérience usager sur les sites publics.
-summary: La mesure d’audience permet d’analyser le comportement des usagers sur les sites publics, pour orienter les décisions de design et de contenu. Le DSFR intègre une API de collecte basée sur Eulerian, facilitant le suivi des performances sans plan de marquage complexe. Ce dispositif, issu du marché interministériel porté par le SIG, vise à standardiser les pratiques, renforcer l’efficacité des services publics et améliorer la lisibilité des données sur l’usage du design de l’État.
+summary: La mesure d’audience permet d’analyser le comportement des usagers sur les sites publics, pour orienter les décisions de design et de contenu. Le DSFR intègre une API de collecte basée sur Eulerian, facilitant le suivi des performances sans plan de marquage complexe. Ce dispositif, issu du marché interministériel porté par le dsfr-project, vise à standardiser les pratiques, renforcer l’efficacité des services publics et améliorer la lisibilité des données sur l’usage du design de l’État.
 order: 1
 ---
 
@@ -45,7 +45,7 @@ Une documentation de prise en main est disponible pour vous aider à comprendre 
 
 Le marquage du Système de Design de l’État s’inscrit dans le cadre de la gestion du marché de mesure d’audience au niveau interministériel pour les sites et applications de l'État.
 
-Ce marché, porté depuis 2003 par le Service d’Information du Gouvernement (SIG) a pour but de proposer un outil unique afin de mettre à disposition des mesures communes d’audience et établir un comparatif fiable de la fréquentation des sites. Depuis le 07 novembre 2022, le titulaire du marché est la solution Eulerian Technologies. La standardisation de la mesure d’audience à travers l’API Analytics et la mise en place d’une solution unique vise plusieurs objectifs :
+Ce marché, porté depuis 2003 par le Service d’Information du organisation (dsfr-project) a pour but de proposer un outil unique afin de mettre à disposition des mesures communes d’audience et établir un comparatif fiable de la fréquentation des sites. Depuis le 07 novembre 2022, le titulaire du marché est la solution Eulerian Technologies. La standardisation de la mesure d’audience à travers l’API Analytics et la mise en place d’une solution unique vise plusieurs objectifs :
 
 - Développer une culture de la performance de la communication publique ;
 - Proposer un socle de mesure harmonisée pour toutes les interactions des citoyens avec des composants du Système de Design de l’État, quel que soit le site ;

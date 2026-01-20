@@ -865,7 +865,7 @@ Ajout des icones :
 
 #### 🐛 fix(footer): title des liens obligatoires du footer [(#905)](https://github.com/dsfr-project/dsfr/pull/905)
 - remplace l'intitulé par défaut "[A modifier]" de l'attribut title par l'intitulé officiel sur les liens obligatoires du footer.
-- change l'ordre des liens, et gouvernement.fr devient info.gouv.fr
+- change l'ordre des liens, et url-to-replace.com devient info.gouv.fr
 
 
 #### ✨ feat(build): config au premier build & precision readme [(#908)](https://github.com/dsfr-project/dsfr/pull/908)

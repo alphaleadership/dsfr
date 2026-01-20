@@ -49,7 +49,7 @@ Il est constitué d'un élément HTML `<header>` de classe `fr-header`, avec l'a
           - Le lien pointant vers l'accueil est alors positionné au niveau du logo de l'opérateur, il est automatiquement étendu à toute la zone du bloc marque.
           - L'attribut `title` du lien doit être renseigné sous la forme "Retour à l’accueil du site - [texte alternatif de l’image (nom de l'opérateur ou du site serviciel)] - République Française".
       - Et un bloc nom de service et description, optionnel, dans un élément HTML `<div>` de classe `fr-header__service`.
-            - Le lien `<a>` dont l'attribut `title` doit être renseigné sous la forme "Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)" est alors placé sur le paragraphe `<p>` défini par la classe `fr-header__service-title` contenant le "nom de service".
+            - Le lien `<a>` dont l'attribut `title` doit être renseigné sous la forme "Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité" est alors placé sur le paragraphe `<p>` défini par la classe `fr-header__service-title` contenant le "nom de service".
             - Une description, optionnelle, dans un paragraphe `<p>` défini par la classe `fr-header__service-tagline`.
     - Un bloc d'accès rapides, optionnel, dans un élément HTML `<div>` de classes `fr-header__tools` et pouvant contenir :
       - La liste de liens d'accès rapides, optionnelle, est placée dans un élément HTML `<div>` de classes `fr-header__tools-links`, il s'agit d'un élément HTML `<ul>` de classes `fr-btns-group` (voir [Groupes de boutons](../../../../button/_part/doc/code/index.md#groupes-de-boutons)) contenant des liens, comme par exemple la connexion à un espace sécurisé et limité à 3 accès rapides maximum.
@@ -79,7 +79,7 @@ Il est constitué d'un élément HTML `<header>` de classe `fr-header`, avec l'a
                 <div class="fr-header__brand fr-enlarge-link">
                     <div class="fr-header__brand-top">
                         <div class="fr-header__logo">
-                            <a href="/" title="Accueil - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                            <a href="/" title="Accueil - Nom de l'entité">
                                 <p class="fr-logo">
                                     Intitulé
                                     <br>officiel
@@ -179,7 +179,7 @@ Le composant en-tête peut être utilisé sans navigation.
                         </div>
                     </div>
                     <div class="fr-header__service">
-                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité">
                             <p class="fr-header__service-title">
                                 Nom du site / service
                             </p>
@@ -221,7 +221,7 @@ Le composant en-tête peut être utilisé avec une liste de raccourcis.
                         </div>
                     </div>
                     <div class="fr-header__service">
-                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité">
                             <p class="fr-header__service-title">
                                 Nom du site / service
                             </p>
@@ -285,7 +285,7 @@ Le composant en-tête peut être utilisé avec le selecteur de langues.
                         </div>
                     </div>
                     <div class="fr-header__service">
-                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité">
                             <p class="fr-header__service-title">
                                 Nom du site / service
                             </p>
@@ -357,7 +357,7 @@ Le composant en-tête peut être utilisé avec le selecteur de langues et param�
                         </div>
                     </div>
                     <div class="fr-header__service">
-                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité">
                             <p class="fr-header__service-title">
                                 Nom du site / service
                             </p>
@@ -603,7 +603,7 @@ Le composant en-tête peut être utilisé avec un badge "BETA" accolé au nom du
                         </div>
                     </div>
                     <div class="fr-header__service">
-                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                        <a href="/" title="Accueil - [À MODIFIER - Nom du site / service] - Nom de l'entité">
                             <p class="fr-header__service-title">
                                 Nom du site / service
                                 <span class="fr-badge fr-badge--sm fr-badge--green-emeraude">BETA</span>
@@ -639,7 +639,7 @@ Dans le cadre de l'utilisation du DSFR dans un contexte de Single-page applicati
                 <div class="fr-header__brand fr-enlarge-link">
                     <div class="fr-header__brand-top">
                         <div class="fr-header__logo">
-                            <a href="/" title="Accueil - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)">
+                            <a href="/" title="Accueil - Nom de l'entité">
                                 <p class="fr-logo">
                                     Intitulé
                                     <br>officiel

@@ -1621,7 +1621,7 @@
       description: "- remplace l'intitulé par défaut \"[A modifier]\" de l'attribut
         title par l'intitulé officiel sur les liens obligatoires du footer.\r
 
-        - change l'ordre des liens, et gouvernement.fr devient info.gouv.fr"
+        - change l'ordre des liens, et url-to-replace.com devient info.gouv.fr"
       isBreaking: false
       tickets:
         - DS-3760

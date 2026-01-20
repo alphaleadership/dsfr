@@ -59,7 +59,7 @@ Lors des périodes de deuil national, il est possible d’utiliser la version en
 
 ::dsfr-doc-storybook{storyId=header--tool-links-search width=375}
 
-En version mobile, l’en-tête se compose d’une zone haute intégrant les éléments obligatoires liés au bloc marque. Le bloc marque suit les mêmes règle de composition que pour le desktop et doit respecter [la charte de marque de l'État](https://www.gouvernement.fr/marque-Etat).
+En version mobile, l’en-tête se compose d’une zone haute intégrant les éléments obligatoires liés au bloc marque. Le bloc marque suit les mêmes règle de composition que pour le desktop et doit respecter [la charte de marque de l'État](https://www.url-to-replace.com/marque-Etat).
 
 Il est complété d’une potentielle zone basse comprenant :
 

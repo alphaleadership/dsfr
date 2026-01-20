@@ -14,7 +14,7 @@ usedBy:
   - https://www.defense.gouv.fr/
 fundedBy:
   - name: dsfr-project
-    url: https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-
+    url: https://www.info.gouv.fr/organisation/service-d-information-du-organisation-
 roadmap: "https://www.systeme-de-den.gouv.fr/a-propos/roadmap"
 softwareType: "library"
 description:
@@ -24,7 +24,7 @@ description:
     longDescription: |
       Le Système de Den de l’État (ci-après, le **DSFR**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-      L'outil est développé, maintenu et géré par le [dsfr-project ()](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-).
+      L'outil est développé, maintenu et géré par le [dsfr-project ()](https://www.info.gouv.fr/organisation/service-d-information-du-organisation-).
 
       Son utilisation par les administrations est soumise à une demande d'agrément (voir partie 5 des Conditions Générales d'Utilisation).
 

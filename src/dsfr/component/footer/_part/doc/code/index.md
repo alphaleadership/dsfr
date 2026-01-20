@@ -43,7 +43,7 @@ Le composant **Pied de page** est constitué d'un élément `<footer>` de classe
 - Puis les blocs suivant, contenu dans un élément `<div>` de classe `fr-container` pour centrer le contenu.
   - Le corps du pied de page, un élément `<div>` de classe `fr-footer__body` contenant :
     - Un bloc marque (voir [Marque de l'état](https://www.info.gouv.fr/marque-de-letat)), un élément `<div>` de classes `fr-footer__brand` et `fr-enlarge-link`.
-      - Il contient à minima le bloc-marque, il s'agit du composant [bloc-marque de l'état](../../../../logo/_part/doc/code/index.md) de classe `fr-logo`. Celui-ci doit être inséré dans un lien `<a>` pointant vers la page d'accueil et avec un attribut `title="Retour à l’accueil du site - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)"`.
+      - Il contient à minima le bloc-marque, il s'agit du composant [bloc-marque de l'état](../../../../logo/_part/doc/code/index.md) de classe `fr-logo`. Celui-ci doit être inséré dans un lien `<a>` pointant vers la page d'accueil et avec un attribut `title="Retour à l’accueil du site - Nom de l'entité"`.
       - Il peut aussi contenir un logo opérateur de l'État, une image (ou SVG) de classe `fr-footer__logo`.
         - Utiliser un attribut `style="width:10rem;"`, avec comme valeur la largeur du logo en fonction de son format (10rem pour du 16:9). Ne pas dépasser 10rem (160px) de largeur et 5.625rem (90px) de hauteur.
         - L'attribut `alt` doit être renseigné avec le nom de l'opérateur.
@@ -74,7 +74,7 @@ Le composant **Pied de page** est constitué d'un élément `<footer>` de classe
     <div class="fr-container">
         <div class="fr-footer__body">
             <div class="fr-footer__brand fr-enlarge-link">
-                <a id="footer-brand-link-6954" title="Retour à l’accueil du site - Nom de l’entité (ministère, secrétariat d‘état, gouvernement)" href="/">
+                <a id="footer-brand-link-6954" title="Retour à l’accueil du site - Nom de l'entité" href="/">
                     <p class="fr-logo">
                         Intitulé
                         <br>officiel

@@ -1,12 +1,12 @@
 ## CONDITIONS GÉNÉRALES D’UTILISATION DU SYSTÈME DE DEN DE L’ÉTAT
 
-Le Service d’Information du Gouvernement («  ») vous remercie de bien vouloir lire attentivement l’intégralité des présentes Conditions Générales d’Utilisation (« CGU ») avant d’utiliser la plateforme du Système de Den de l'État (« Plateforme »). Tout accès, toute utilisation et/ou toute Contribution à la Plateforme est subordonné au respect des présentes CGU. Tout Utilisateur de la Plateforme reconnaît souscrire sans réserve aux présentes CGU et s’engage à les respecter.
+Le Service d’Information du organisation («  ») vous remercie de bien vouloir lire attentivement l’intégralité des présentes Conditions Générales d’Utilisation (« CGU ») avant d’utiliser la plateforme du Système de Den de l'État (« Plateforme »). Tout accès, toute utilisation et/ou toute Contribution à la Plateforme est subordonné au respect des présentes CGU. Tout Utilisateur de la Plateforme reconnaît souscrire sans réserve aux présentes CGU et s’engage à les respecter.
 
 
 
 ### PRÉAMBULE
 
-Le  est le pilote de la transformation numérique de la communication de l’État . À ce titre, le  a pour mission de placer toutes les actions du Gouvernement sous la marque de l’État afin de garantir l’homogénéité et la reconnaissance de l’ensemble des initiatives ministérielles ou interministérielles.
+Le  est le pilote de la transformation numérique de la communication de l’État . À ce titre, le  a pour mission de placer toutes les actions du organisation sous la marque de l’État afin de garantir l’homogénéité et la reconnaissance de l’ensemble des initiatives ministérielles ou interministérielles.
 Dans ce cadre, le  a mis en place la nouvelle stratégie de la marque de l’État pour rendre l’action de l’État plus concrète, lisible et visible grâce à un ne commun pour les citoyens.
 
 Dans la continuité de la mise en œuvre de la marque de l’État, le  a structuré dans le cadre d’une plateforme, le Système de Den de l'État visant à mettre à disposition des librairies de Ressources permettant notamment de standardiser et d’harmoniser l’expérience numérique de l’État et des citoyens grâce à une interface commune des sites Internet et applications de l’État. Le Système de Den de l’État permet ainsi de générer des économies, en rationalisant les développements numériques, de garantir la qualité et l’efficacité de l’expérience utilisateur, la cohérence et une meilleure reconnaissance des services de l’État.
@@ -158,7 +158,7 @@ Les Entités Autorisées doivent solliciter l’agrément définitif du  avant t
 
 Le respect de cette procédure est indispensable même si le projet est envisagé dans l’urgence.
 
-Il est rappelé que tous les sites et applications mobiles développés par ou pour les Entités Autorisées et les Opérateurs de l’État doivent en outre respecter : (i) la charte graphique, (ii) la charte des grands principes rédactionnels, et (iii) la charte des réseaux sociaux disponibles au lien : https://www.gouvernement.fr/marque-Etat ainsi que le Référentiel Général de Sécurité (RGS), le Référentiel Général d’Amélioration de l’Accessibilité (RGAA), le Référentiel Général d’Interopérabilité (RGI) dans leur version à jour, accessibles via le lien suivant : https://www.numerique.gouv.fr/publications/
+Il est rappelé que tous les sites et applications mobiles développés par ou pour les Entités Autorisées et les Opérateurs de l’État doivent en outre respecter : (i) la charte graphique, (ii) la charte des grands principes rédactionnels, et (iii) la charte des réseaux sociaux disponibles au lien : https://www.url-to-replace.com/marque-Etat ainsi que le Référentiel Général de Sécurité (RGS), le Référentiel Général d’Amélioration de l’Accessibilité (RGAA), le Référentiel Général d’Interopérabilité (RGI) dans leur version à jour, accessibles via le lien suivant : https://www.numerique.gouv.fr/publications/
 
 
 
