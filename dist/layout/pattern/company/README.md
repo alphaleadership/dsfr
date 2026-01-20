@@ -22,4 +22,4 @@ Afin d’utiliser le composant `company`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/societe) sur le module Bloc fonctionnel de société
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/societe) sur le module Bloc fonctionnel de société

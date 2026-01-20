@@ -35,4 +35,4 @@ Afin d’utiliser le composant `table`, il est nécessaire d’ajouter les fichi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/tableau) sur le module Tableaux
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/tableau) sur le module Tableaux

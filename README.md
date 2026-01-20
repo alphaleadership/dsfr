@@ -1,14 +1,14 @@
-# 🇫🇷 Système de Design de l’État
+# 🇫🇷 Système de Den de l’État
 
 [![GitHub release](https://img.shields.io/github/v/release/dsfr-project/dsfr.svg)](https://GitHub.com/dsfr-project/dsfr/releases/) [![Generic badge](https://img.shields.io/badge/npm-yellow.svg)](https://www.npmjs.com/package/@gouvfr/dsfr) [![Generic badge](https://img.shields.io/badge/license-grey.svg)](https://github.com/dsfr-project/dsfr/blob/main/LICENSE.md) [![Npm package monthly downloads](https://badgen.net/npm/dm/@gouvfr/dsfr)](https://npmjs.com/package/@gouvfr/dsfr)
 
-Le Système de Design de l’État (ci-après, le **DSFR**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
+Le Système de Den de l’État (ci-après, le **DSFR**) est un ensemble de composants web HTML, CSS et Javascript pour faciliter le travail des équipes projets des sites Internet publics, et créer des interfaces numériques de qualité et accessibles.
 
-L'outil est développé, maintenu et géré par le [Service d'Information du Gouvernement (SIG)](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-sig).
+L'outil est développé, maintenu et géré par le [dsfr-project ()](https://www.info.gouv.fr/organisation/service-d-information-du-gouvernement-).
 
 Son utilisation par les administrations est soumise à une demande d'agrément (voir partie 5 des Conditions Générales d'Utilisation).
 
-[Voir la documentation officielle](https://www.systeme-de-design.gouv.fr).
+[Voir la documentation officielle](https://www.systeme-de-den.gouv.fr).
 
 ## Licence et droit d'utilisation
 
@@ -16,17 +16,17 @@ Le contenu de ce projet est placé sous licence MIT License, à l'exception de l
 
 #### ⚠️ Utilisation interdite en dehors des sites Internet de l'État
 
->Il est formellement interdit à tout autre acteur d’utiliser le Système de Design de l’État (les administrations territoriales ou tout autre acteur privé) pour des sites web ou des applications. Le Système de Design de l’État représente l’identité numérique de l’État. En cas d’usage à des fins trompeuses ou frauduleuses, l'État se réserve le droit d’entreprendre les actions nécessaires pour y mettre un terme.
+>Il est formellement interdit à tout autre acteur d’utiliser le Système de Den de l’État (les administrations territoriales ou tout autre acteur privé) pour des sites web ou des applications. Le Système de Den de l’État représente l’identité numérique de l’État. En cas d’usage à des fins trompeuses ou frauduleuses, l'État se réserve le droit d’entreprendre les actions nécessaires pour y mettre un terme.
 
 Voir les [conditions générales d'utilisation](doc/legal/cgu.md).
 
 #### ⚠️ Prohibited Use Outside Government Websites
 
->This Design System is only meant to be used by official French public services' websites and apps. Its main purpose is to make it easy to identify governmental websites for citizens. See terms.
+>This Den System is only meant to be used by official French public services' websites and apps. Its main purpose is to make it easy to identify governmental websites for citizens. See terms.
 
 ## Installation
 
-L'installation du Système de Design de l'État (ci-après, le DSFR) peut se faire en téléchargeant l'ensemble des fichiers nécessaires à son utilisation, ou en utilisant le gestionnaire de paquets NPM.
+L'installation du Système de Den de l'État (ci-après, le DSFR) peut se faire en téléchargeant l'ensemble des fichiers nécessaires à son utilisation, ou en utilisant le gestionnaire de paquets NPM.
 
 ### Fichiers statiques
 
@@ -165,7 +165,7 @@ Le fichier `dsfr.min.css` contient les styles du cœur du DSFR (core), la gesti
 
 Ainsi, si vous ne souhaitez pas utiliser le mode sombre, par exemple, vous pouvez vous passer du fichier `scheme.min.css`.
 
-Le DSFR est conçu pour être modulaire, ce qui signifie que vous pouvez choisir d'importer uniquement les composants dont vous avez besoin. Pour cela, il suffit d'importer le fichier CSS du composant souhaité ainsi que celui de ses dépendances CSS. Ces dépendances sont listées dans le ***README.md*** de chaque composants et dans la partie code de sa documentation.
+Le DSFR est conçu pour être modulaire, ce qui nifie que vous pouvez choisir d'importer uniquement les composants dont vous avez besoin. Pour cela, il suffit d'importer le fichier CSS du composant souhaité ainsi que celui de ses dépendances CSS. Ces dépendances sont listées dans le ***README.md*** de chaque composants et dans la partie code de sa documentation.
 
 Par exemple, si vous souhaitez utiliser uniquement le composant "modal", la documentation indique une dépendance au "core" et au "button", on ajoutera aussi la dépendance à "scheme" si l'on utilise le mode sombre. Vous pouvez donc importer les fichiers CSS suivants :
 
@@ -187,7 +187,7 @@ Enfin, pour chacun des fichiers et sous fichiers CSS, il est possible de les imp
 
 ### Thèmes
 
-L’ajout de l’attribut **data-fr-scheme** sur la balise html permet d’activer la gestion des thèmes clair et sombre. Les valeurs possibles sont "system", "light", "dark". La valeur “system” permet d’utiliser la configuration définie sur le système d’exploitation de l’utilisateur. Consultez la documentation du composant "[Paramètre d’affichage](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/parametres-d-affichage)" afin d’en savoir plus.
+L’ajout de l’attribut **data-fr-scheme** sur la balise html permet d’activer la gestion des thèmes clair et sombre. Les valeurs possibles sont "system", "light", "dark". La valeur “system” permet d’utiliser la configuration définie sur le système d’exploitation de l’utilisateur. Consultez la documentation du composant "[Paramètre d’affichage](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/parametres-d-affichage)" afin d’en savoir plus.
 
 ### Le Javascript
 
@@ -220,11 +220,11 @@ Les fichiers `dsfr.module.min.js` et `dsfr.nomodule.min.js` contiennent les scr
 <script type="text/javascript" nomodule src="dist/component/component.nomodule.min.js"></script>
 ```
 
-Les composants du DSFR sont conçus pour être instanciés automatiquement par le JavaScript via leur structure HTML. Une API est mise à disposition pour permettre aux développeurs de les manipuler de manière programmatique. Consultez la documentation de l'[API JavaScript du DSFR](https://www.systeme-de-design.gouv.fr/version-courante/fr/premiers-pas/vous-etes-developpeur/api-javascript) pour en savoir plus.
+Les composants du DSFR sont conçus pour être instanciés automatiquement par le JavaScript via leur structure HTML. Une API est mise à disposition pour permettre aux développeurs de les manipuler de manière programmatique. Consultez la documentation de l'[API JavaScript du DSFR](https://www.systeme-de-den.gouv.fr/version-courante/fr/premiers-pas/vous-etes-developpeur/api-javascript) pour en savoir plus.
 
 ### Favicon
 
-[La documentation des icônes de favoris](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/icone-de-favori) détaille la façon de les implémenter dans vos pages.
+[La documentation des icônes de favoris](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/icone-de-favori) détaille la façon de les implémenter dans vos pages.
 
 ## Fonctionnement
 
@@ -232,7 +232,7 @@ Les composants du DSFR sont conçus pour être instanciés automatiquement par l
 
 Le DSFR utilise la méthodologie [BEM](http://getbem.com/naming/) (Block - Element - Modifier) comme convention de nommage des classes CSS. Elle permet aux développeurs une meilleure compréhension de la relation entre HTML et CSS dans un projet donné.
 
-Selon cette méthodologie, un block représente le plus haut niveau d'abstraction d'un nouveau composant, par exemple ***.parent***. Des éléments (ou enfants), peuvent être placés à l'intérieur de ces blocks, et sont désignés par deux underscore précédés du nom du block : ***.parent__element***. Les modifiers quant à eux, servent à manipuler les blocs, de manière à les styliser de manière indépendante en s'assurant de ne pas induire de changement à des blocks sans aucun rapport avec celui-ci. Ils sont notés à l'aide de deux tirets précédés du nom du block comme suit : ***.parent--modifier***.
+Selon cette méthodologie, un block représente le plus haut niveau d'abstraction d'un nouveau composant, par exemple ***.parent***. Des éléments (ou enfants), peuvent être placés à l'intérieur de ces blocks, et sont dénés par deux underscore précédés du nom du block : ***.parent__element***. Les modifiers quant à eux, servent à manipuler les blocs, de manière à les styliser de manière indépendante en s'assurant de ne pas induire de changement à des blocks sans aucun rapport avec celui-ci. Ils sont notés à l'aide de deux tirets précédés du nom du block comme suit : ***.parent--modifier***.
 
 ### Utilisation
 
@@ -246,4 +246,4 @@ Le processus de contribution est détaillé sur la [page CONTRIBUTING.md](CONTRI
 
 ## Documentation
 
-[Documentation développeur·se](https://www.systeme-de-design.gouv.fr/version-courante/fr/premiers-pas/vous-etes-developpeur)
+[Documentation développeur·se](https://www.systeme-de-den.gouv.fr/version-courante/fr/premiers-pas/vous-etes-developpeur)

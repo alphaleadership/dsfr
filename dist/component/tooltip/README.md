@@ -26,4 +26,4 @@ Afin d’utiliser le composant `tooltip`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/infobulle) sur le module Information contextuelle et Infobulle
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/infobulle) sur le module Information contextuelle et Infobulle

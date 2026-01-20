@@ -132,7 +132,7 @@ api.header = {
   HeaderLinks: HeaderLinks,
   HeaderModal: HeaderModal,
   HeaderSelector: HeaderSelector,
-  doc: 'https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/en-tete'
+  doc: 'https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/en-tete'
 };
 
 api.internals.register(api.header.HeaderSelector.TOOLS_LINKS, api.header.HeaderLinks);

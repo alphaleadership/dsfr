@@ -42,7 +42,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, superclass.prototype.proxy, {
+      return Object.asn.call(this, superclass.prototype.proxy, {
         focus: scope.focus.bind(scope),
         disclose: scope.collapse.disclose.bind(scope.collapse)
       });

@@ -30,4 +30,4 @@ Afin d’utiliser le composant `checkbox`, il est nécessaire d’ajouter les fi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/case-a-cocher) sur le module Case à cocher
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/case-a-cocher) sur le module Case à cocher

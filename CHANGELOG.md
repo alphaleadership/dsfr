@@ -1,11 +1,11 @@
-# Changelog du Système de design de l’État
+# Changelog du Système de den de l’État
 
 Toutes les modifications notables apportées à ce projet sont documentées dans ce fichier.
 
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 et ce projet respecte [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-Pour plus d’informations : [Voir la documentation](https://www.systeme-de-design.gouv.fr/)
+Pour plus d’informations : [Voir la documentation](https://www.systeme-de-den.gouv.fr/)
 
 
 > ## DSFR v1
@@ -162,7 +162,7 @@ Ajout des pictogrammes :
    - international-driving-license.svg
    - national-identity-card-passport.svg
    - presse-card.svg
-   - sign-document.svg
+   - n-document.svg
 - health
    - doctor
    - medical-research
@@ -478,7 +478,7 @@ les colonnes fixées peuvent maintenant être fixées à partir d'un breakpoint 
 system:
 share (line/fill)
 share-forward (line/fill)
-Design:
+Den:
 eraser (line/fill)
 Editor:
 strikethrough
@@ -645,7 +645,7 @@ Au niveau des instances, et remontées aux parents jusqu'au documentElement :
 
 
 #### 🐛 fix(range): amélioration du rendu en mode contrasté [(#1011)](https://github.com/dsfr-project/dsfr/pull/1011)
-- Amélioration du design du curseur en mode couleurs forcées
+- Amélioration du den du curseur en mode couleurs forcées
 
 
 #### ✨ feat(form): ajout du message d'avertissement 'warning' [(#1015)](https://github.com/dsfr-project/dsfr/pull/1015)
@@ -801,8 +801,8 @@ Au niveau des instances, et remontées aux parents jusqu'au documentElement :
 
 #### ✨ feat(icon): ajout d'icônes [(#946)](https://github.com/dsfr-project/dsfr/pull/946)
 Ajout des icones :
-- design/shapes-fill.svg
-- design/shapes-line.svg
+- den/shapes-fill.svg
+- den/shapes-line.svg
 - logo/whatsapp-fill.svg
 - logo/whatsapp-line.svg
 - others/fr--accessibility-fill.svg
@@ -811,8 +811,8 @@ Ajout des icones :
 - others/fr--ear-off-line.svg
 - others/fr--mental-disabilities-fill.svg
 - others/fr--mental-disabilities-line.svg
-- others/fr--sign-language-fill.svg
-- others/fr--sign-language-line.svg
+- others/fr--n-language-fill.svg
+- others/fr--n-language-line.svg
 - others/wheelchair-fill.svg
 - others/wheelchair-line.svg
 - system/sort-asc-desc-line.svg
@@ -1043,7 +1043,7 @@ Ajout des icones :
 ### [v1.11.0](https://github.com/dsfr-project/dsfr/compare/v1.10.2...v1.11.0) - 11 Décembre 2023
 
 #### ✨ feat(range): version optimisée en accessibilité [(#841)](https://github.com/dsfr-project/dsfr/pull/841)
-- redesign du composant en ajoutant une bordure à la track pour être plus visible
+- reden du composant en ajoutant une bordure à la track pour être plus visible
 - changement de la structure html pour être accessible
 - lint
 
@@ -1188,7 +1188,7 @@ Ajout des icones :
 #### 📝 doc(readme): mise en forme et précision du README.md [(#774)](https://github.com/dsfr-project/dsfr/pull/774)
 - correction d'espacements et de fautes de frappe
 - précise l'interdiction d'utilisation "pour des sites web ou des applications", sans interdire d'utiliser le DSFR pour
-créer, par exemple, un système de design entièrement différent (d'où l'intérêt de la licence libre).
+créer, par exemple, un système de den entièrement différent (d'où l'intérêt de la licence libre).
 
 
 #### 🐛 fix(connect): taille de la fonte adapatable [(#813)](https://github.com/dsfr-project/dsfr/pull/813)
@@ -1201,7 +1201,7 @@ créer, par exemple, un système de design entièrement différent (d'où l'int�
 - corrige le lien vers la documentation des icones dans le readme
 
 
-#### 📝 doc(cgu): correction URL du système de design [(#799)](https://github.com/dsfr-project/dsfr/pull/799)
+#### 📝 doc(cgu): correction URL du système de den [(#799)](https://github.com/dsfr-project/dsfr/pull/799)
 - ajout de "www" dans l'url du site de documentation des CGU
 
 
@@ -1498,7 +1498,7 @@ met à jour le lien vers la page "Typographie" du site de documentation.
 
 
 #### ✨ feat(core, password): boutons spéciaux input Safari [(#711)](https://github.com/dsfr-project/dsfr/pull/711)
-- Dans les champs de type password, sur safari Mac, il y a une icône apportant des outils supplémentaire qui se superpose à l’icône des signalant la hauteur de casse
+- Dans les champs de type password, sur safari Mac, il y a une icône apportant des outils supplémentaire qui se superpose à l’icône des nalant la hauteur de casse
 - Déplacement des icônes natives pour qu'elles ne se superposent pas
 - Retrait de l'icône capslock native, privilégiant la nôtre
 
@@ -1553,7 +1553,7 @@ met à jour le lien vers la page "Typographie" du site de documentation.
 
 
 #### 🐛 fix(*): mise à jour des liens du readme [(#700)](https://github.com/dsfr-project/dsfr/pull/700)
-- Mise à jour des liens vers [https://www.systeme-de-design.gouv.fr](https://www.systeme-de-design.gouv.fr) dans le readme
+- Mise à jour des liens vers [https://www.systeme-de-den.gouv.fr](https://www.systeme-de-den.gouv.fr) dans le readme
 
 
 #### 🐛 fix(modal): préviens décalage mobile [(#699)](https://github.com/dsfr-project/dsfr/pull/699)
@@ -2364,7 +2364,7 @@ Ajout pictogramme :
 
 #### fix(*): correctifs mineurs pa11y et buble + lint [(#555)](https://github.com/dsfr-project/dsfr/pull/555)
 correction du chemin relatif du layout dans les exemples du package response
-spread operator non supporté par buble, remplacé par Object.assign pour la transpilation IE11
+spread operator non supporté par buble, remplacé par Object.asn pour la transpilation IE11
 correctifs de false positive pa11y
 
 
@@ -4274,20 +4274,20 @@ Déplacement svg-encode dans core
 
 ### [v0.5.3](https://github.com/dsfr-project/dsfr/compare/v0.5.0...v0.5.3) - 7 Avril 2021
 
-#### fix(all): Design System de l'Etat v0.5.3
+#### fix(all): Den System de l'Etat v0.5.3
 fix: retrait du scritp post-install
 
 
-#### feat: Design System de l'Etat v0.5.0
+#### feat: Den System de l'Etat v0.5.0
 
 
-#### chore: Design System de l'Etat v0.5.0
+#### chore: Den System de l'Etat v0.5.0
 
 
 
 ### [v0.5.0](https://github.com/dsfr-project/dsfr/compare/v0.4.0...v0.5.0) - 10 Février 2021
 
-#### chore: Design System de l'Etat v0.5.0
+#### chore: Den System de l'Etat v0.5.0
 
 
 #### fix(links): links font-size à 0 retiré
@@ -4435,7 +4435,7 @@ sidemenu:
 
 ### [v0.3.0](https://github.com/dsfr-project/dsfr/compare/v0.2.0...v0.3.0) - 17 Novembre 2020
 
-#### chore(packages): Design System de l'Etat v0.3.0
+#### chore(packages): Den System de l'Etat v0.3.0
 
 
 #### docs: maj du README.md
@@ -4567,8 +4567,8 @@ sidemenu:
 
 ### [v0.1.0]() - 19 Octobre 2020
 
-#### feat: Design System de l'Etat, commit initial
-Design System de l'Etat v0.1.0
+#### feat: Den System de l'Etat, commit initial
+Den System de l'Etat v0.1.0
 
 Fondamentaux
 -Couleur

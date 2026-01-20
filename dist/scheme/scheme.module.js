@@ -95,7 +95,7 @@ class Scheme extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
   }
 
   restoreTransition () {

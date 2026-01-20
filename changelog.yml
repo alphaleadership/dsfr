@@ -493,7 +493,7 @@
         system:
         share (line/fill)
         share-forward (line/fill)
-        Design:
+        Den:
         eraser (line/fill)
         Editor:
         strikethrough
@@ -987,7 +987,7 @@
       type: fix
       scopes:
         - range
-      description: "- Amélioration du design du curseur en mode couleurs forcées"
+      description: "- Amélioration du den du curseur en mode couleurs forcées"
       isBreaking: false
       tickets:
         - DS-3808
@@ -1454,9 +1454,9 @@
         - icon
       description: "Ajout des icones :\r
 
-        - design/shapes-fill.svg\r
+        - den/shapes-fill.svg\r
 
-        - design/shapes-line.svg\r
+        - den/shapes-line.svg\r
 
         - logo/whatsapp-fill.svg\r
 
@@ -1474,9 +1474,9 @@
 
         - others/fr--mental-disabilities-line.svg\r
 
-        - others/fr--sign-language-fill.svg\r
+        - others/fr--n-language-fill.svg\r
 
-        - others/fr--sign-language-line.svg\r
+        - others/fr--n-language-line.svg\r
 
         - others/wheelchair-fill.svg\r
 
@@ -2229,7 +2229,7 @@
       type: feat
       scopes:
         - range
-      description: "- redesign du composant en ajoutant une bordure à la track pour
+      description: "- reden du composant en ajoutant une bordure à la track pour
         être plus visible\r
 
         - changement de la structure html pour être accessible\r
@@ -2680,7 +2680,7 @@
         - précise l'interdiction d'utilisation \"pour des sites web ou des
         applications\", sans interdire d'utiliser le DSFR pour\r
 
-        créer, par exemple, un système de design entièrement différent (d'où
+        créer, par exemple, un système de den entièrement différent (d'où
         l'intérêt de la licence libre)."
       isBreaking: false
       gitmojis:
@@ -2730,7 +2730,7 @@
       gitmojis:
         - 📝
       tag: v1.11.0
-      title: correction URL du système de design
+      title: correction URL du système de den
       pull: https://github.com/dsfr-project/dsfr/pull/799
     - id: "797"
       type: fix
@@ -3645,7 +3645,7 @@
         - password
       description: "- Dans les champs de type password, sur safari Mac, il y a une
         icône apportant des outils supplémentaire qui se superpose à l’icône des
-        signalant la hauteur de casse\r
+        nalant la hauteur de casse\r
 
         - Déplacement des icônes natives pour qu'elles ne se superposent pas\r
 
@@ -3828,7 +3828,7 @@
       scopes:
         - "*"
       description: "- Mise à jour des liens vers
-        [https://www.systeme-de-design.gouv.fr](https://www.systeme-de-design.g\
+        [https://www.systeme-de-den.gouv.fr](https://www.systeme-de-den.g\
         ouv.fr) dans le readme"
       isBreaking: false
       gitmojis:
@@ -6192,7 +6192,7 @@
       description: "correction du chemin relatif du layout dans les exemples du
         package response\r
 
-        spread operator non supporté par buble, remplacé par Object.assign pour
+        spread operator non supporté par buble, remplacé par Object.asn pour
         la transpilation IE11\r
 
         correctifs de false positive pa11y"

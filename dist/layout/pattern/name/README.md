@@ -22,4 +22,4 @@ Afin d’utiliser le composant `name`, il est nécessaire d’ajouter les fichie
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/nom-et-prenom) sur le module Bloc fonctionnel de nom et prénom
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/nom-et-prenom) sur le module Bloc fonctionnel de nom et prénom

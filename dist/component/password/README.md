@@ -36,4 +36,4 @@ Afin d’utiliser le composant `password`, il est nécessaire d’ajouter les fi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/mot-de-passe) sur le module Mot de passe
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/mot-de-passe) sur le module Mot de passe

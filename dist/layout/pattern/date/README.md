@@ -22,4 +22,4 @@ Afin d’utiliser le composant `date`, il est nécessaire d’ajouter les fichie
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/date-unique) sur le module Bloc fonctionnel de date unique
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/date-unique) sur le module Bloc fonctionnel de date unique

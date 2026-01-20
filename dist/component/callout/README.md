@@ -23,4 +23,4 @@ Afin d’utiliser le composant `callout`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/mise-en-avant) sur le module Mise en avant
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/mise-en-avant) sur le module Mise en avant

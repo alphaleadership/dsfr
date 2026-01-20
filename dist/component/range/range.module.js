@@ -479,7 +479,7 @@ class RangeInput extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
   }
 
   _enablePointer (pointerId) {

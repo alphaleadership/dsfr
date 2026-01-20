@@ -25,4 +25,4 @@ Afin d’utiliser le composant `unexpected`, il est nécessaire d’ajouter les 
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/pages-types/page-d-erreurs) sur le module Modèle de page erreur inattendue
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/pages-types/page-d-erreurs) sur le module Modèle de page erreur inattendue

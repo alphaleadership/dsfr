@@ -22,4 +22,4 @@ Afin d’utiliser le composant `email`, il est nécessaire d’ajouter les fichi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/email) sur le module Bloc fonctionnel de demande d'email
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/email) sur le module Bloc fonctionnel de demande d'email

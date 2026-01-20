@@ -1,9 +1,9 @@
 
 ## CESSION DE DROITS D’AUTEUR DE CONTRIBUTEUR 
 
-Le présent acte de cession de droits d’auteur (l’ « Acte de cession ») est conclu par le contributeur (le « Contributeur ») au profit de l’État. L’État et le Contributeur étant ci-après désignés individuellement la « **Partie** » et collectivement les « **Parties** ».
+Le présent acte de cession de droits d’auteur (l’ « Acte de cession ») est conclu par le contributeur (le « Contributeur ») au profit de l’État. L’État et le Contributeur étant ci-après dénés individuellement la « **Partie** » et collectivement les « **Parties** ».
 
-Le Contributeur a été amené à réaliser un composant informatique ou un composant design, fourni à titre de Contribution au Système de Design de l’État (la « Plateforme ») et validé par l’équipe qui en assure la gestion. Le Contributeur accepte d’en céder les droits de propriété intellectuelle y afférents à l’État comme suit : 
+Le Contributeur a été amené à réaliser un composant informatique ou un composant den, fourni à titre de Contribution au Système de Den de l’État (la « Plateforme ») et validé par l’équipe qui en assure la gestion. Le Contributeur accepte d’en céder les droits de propriété intellectuelle y afférents à l’État comme suit : 
 
 
 
@@ -15,7 +15,7 @@ Au titre du présent Acte de cession, le Contributeur cède à l’État l’ens
 
 ### ARTICLE 2 – DROITS DE PROPRIÉTÉ INTELLECTUELLE
 
-Les droits de propriété intellectuelle relatifs à la Contribution sont cédés en pleine propriété à l’État à titre exclusif, dès la signature des présentes, à savoir : 
+Les droits de propriété intellectuelle relatifs à la Contribution sont cédés en pleine propriété à l’État à titre exclusif, dès la nature des présentes, à savoir : 
 
 #### Le droit de reproduction, à savoir : 
 

@@ -1598,7 +1598,7 @@ class Action {
 
     if (this._reference) layer.push('actionref', this._reference);
 
-    layer.push.apply(layer, getParametersLayer(Object.assign(this._parameters, data || {})));
+    layer.push.apply(layer, getParametersLayer(Object.asn(this._parameters, data || {})));
     return layer;
   }
 
@@ -2052,7 +2052,7 @@ analytics.PushType = PushType;
 
 /**
  * Copy properties from multiple sources including accessors.
- * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/assign#copier_des_accesseurs
+ * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/asn#copier_des_accesseurs
  *
  * @param {object} [target] - Target object to copy into
  * @param {...objects} [sources] - Multiple objects
@@ -2071,9 +2071,9 @@ analytics.PushType = PushType;
  *          return a-value;
  *        }
  *     };
- *     completeAssign(obj1, obj2)
+ *     completeAsn(obj1, obj2)
  */
-const completeAssign = (target, ...sources) => {
+const completeAsn = (target, ...sources) => {
   sources.forEach(source => {
     const descriptors = Object.keys(source).reduce((descriptors, key) => {
       descriptors[key] = Object.getOwnPropertyDescriptor(source, key);
@@ -2091,7 +2091,7 @@ const completeAssign = (target, ...sources) => {
   return target;
 };
 
-api.analytics = completeAssign(analytics, {});
+api.analytics = completeAsn(analytics, {});
 
 const Type$1 = {
   // impression
@@ -2660,7 +2660,7 @@ class Actionee extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxy, proxyAccessors);
   }
 
   get data () {
@@ -2799,7 +2799,7 @@ class Actionee extends api.core.Instance {
   act (data = {}) {
     if (this._actionElement !== undefined) {
       this._data.component_value = this.value;
-      this._actionElement.act(Object.assign(this._data, data));
+      this._actionElement.act(Object.asn(this._data, data));
     }
   }
 
@@ -2972,7 +2972,7 @@ class ComponentActionee extends Actionee {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
   }
 
   setDiscloseType () {

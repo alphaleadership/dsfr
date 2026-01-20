@@ -1,6 +1,6 @@
 # content
 
-Les médias désignent vos contenus photos et vidéos. Lorsqu’ils sont intégré à une page de contenu, il est recommandé de suivre les règles décrites dans la documentation.
+Les médias dénent vos contenus photos et vidéos. Lorsqu’ils sont intégré à une page de contenu, il est recommandé de suivre les règles décrites dans la documentation.
 
 ## Dépendances
 ```shell
@@ -25,4 +25,4 @@ Afin d’utiliser le composant `content`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/contenu-medias) sur le module Contenu médias
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/contenu-medias) sur le module Contenu médias

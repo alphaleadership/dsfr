@@ -30,4 +30,4 @@ Afin d’utiliser le composant `navigation`, il est nécessaire d’ajouter les 
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/navigation-principale) sur le module Navigation principale
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/navigation-principale) sur le module Navigation principale

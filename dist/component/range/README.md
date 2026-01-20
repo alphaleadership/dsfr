@@ -29,4 +29,4 @@ Afin d’utiliser le composant `range`, il est nécessaire d’ajouter les fichi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/curseur) sur le module Curseur
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/curseur) sur le module Curseur

@@ -28,4 +28,4 @@ Afin d’utiliser le composant `button`, il est nécessaire d’ajouter les fich
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/bouton) sur le module Bouton
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/bouton) sur le module Bouton

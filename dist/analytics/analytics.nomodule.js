@@ -1656,7 +1656,7 @@
 
     if (this._reference) { layer.push('actionref', this._reference); }
 
-    layer.push.apply(layer, getParametersLayer(Object.assign(this._parameters, data || {})));
+    layer.push.apply(layer, getParametersLayer(Object.asn(this._parameters, data || {})));
     return layer;
   };
 
@@ -2122,7 +2122,7 @@
 
   /**
    * Copy properties from multiple sources including accessors.
-   * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/assign#copier_des_accesseurs
+   * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/asn#copier_des_accesseurs
    *
    * @param {object} [target] - Target object to copy into
    * @param {...objects} [sources] - Multiple objects
@@ -2141,9 +2141,9 @@
    *          return a-value;
    *        }
    *     };
-   *     completeAssign(obj1, obj2)
+   *     completeAsn(obj1, obj2)
    */
-  var completeAssign = function (target) {
+  var completeAsn = function (target) {
     var sources = [], len = arguments.length - 1;
     while ( len-- > 0 ) sources[ len ] = arguments[ len + 1 ];
 
@@ -2164,7 +2164,7 @@
     return target;
   };
 
-  api.analytics = completeAssign(analytics, {});
+  api.analytics = completeAsn(analytics, {});
 
   var Type$1 = {
     // impression
@@ -2770,7 +2770,7 @@
         }
       };
 
-      return api.internals.property.completeAssign.call(this, superclass.prototype.proxy, proxy, proxyAccessors);
+      return api.internals.property.completeAsn.call(this, superclass.prototype.proxy, proxy, proxyAccessors);
     };
 
     prototypeAccessors.data.get = function () {
@@ -2911,7 +2911,7 @@
 
       if (this._actionElement !== undefined) {
         this._data.component_value = this.value;
-        this._actionElement.act(Object.assign(this._data, data));
+        this._actionElement.act(Object.asn(this._data, data));
       }
     };
 
@@ -3114,7 +3114,7 @@
         }
       };
 
-      return api.internals.property.completeAssign.call(this, Actionee.prototype.proxy, proxyAccessors);
+      return api.internals.property.completeAsn.call(this, Actionee.prototype.proxy, proxyAccessors);
     };
 
     ComponentActionee.prototype.setDiscloseType = function setDiscloseType () {

@@ -28,4 +28,4 @@ Afin d’utiliser le composant `sidemenu`, il est nécessaire d’ajouter les fi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/menu-lateral) sur le module Menu latéral
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/menu-lateral) sur le module Menu latéral

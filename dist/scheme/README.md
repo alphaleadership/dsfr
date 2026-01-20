@@ -1,6 +1,6 @@
 # scheme
 
-scheme permet la définition de couleurs principales et du darkmode pour le Design System de l'Etat.
+scheme permet la définition de couleurs principales et du darkmode pour le Den System de l'Etat.
 
 ## Dépendances
 ```shell

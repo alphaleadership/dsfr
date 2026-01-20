@@ -1544,7 +1544,7 @@
 
   /**
    * Copy properties from multiple sources including accessors.
-   * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/assign#copier_des_accesseurs
+   * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/asn#copier_des_accesseurs
    *
    * @param {object} [target] - Target object to copy into
    * @param {...objects} [sources] - Multiple objects
@@ -1563,9 +1563,9 @@
    *          return a-value;
    *        }
    *     };
-   *     completeAssign(obj1, obj2)
+   *     completeAsn(obj1, obj2)
    */
-  var completeAssign = function (target) {
+  var completeAsn = function (target) {
     var sources = [], len = arguments.length - 1;
     while ( len-- > 0 ) sources[ len ] = arguments[ len + 1 ];
 
@@ -1587,7 +1587,7 @@
   };
 
   var property = {
-    completeAssign: completeAssign
+    completeAsn: completeAsn
   };
 
   /**
@@ -1836,7 +1836,7 @@
       }
     };
 
-    return completeAssign(proxy, proxyAccessors);
+    return completeAsn(proxy, proxyAccessors);
   };
 
   Instance.prototype.log = function log () {
@@ -2493,7 +2493,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      var proxy = Object.assign.call(this, Instance.prototype.proxy, {
+      var proxy = Object.asn.call(this, Instance.prototype.proxy, {
         disclose: scope.disclose.bind(scope),
         focus: scope.focus.bind(scope)
       });
@@ -2519,7 +2519,7 @@
         }
       };
 
-      return completeAssign(proxy, proxyAccessors);
+      return completeAsn(proxy, proxyAccessors);
     };
 
     prototypeAccessors.buttons.get = function () {
@@ -2755,7 +2755,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, Instance.prototype.proxy, {
+      return Object.asn.call(this, Instance.prototype.proxy, {
         focus: scope.focus.bind(scope)
       });
     };
@@ -2882,7 +2882,7 @@
         }
       };
 
-      return completeAssign.call(this, Instance.prototype.proxy, proxyAccessors);
+      return completeAsn.call(this, Instance.prototype.proxy, proxyAccessors);
     };
 
     DisclosuresGroup.prototype.validate = function validate (member) {
@@ -3343,7 +3343,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      var proxy = Object.assign.call(this, Instance.prototype.proxy, {
+      var proxy = Object.asn.call(this, Instance.prototype.proxy, {
         toggle: scope.toggle.bind(scope)
       });
 
@@ -3356,7 +3356,7 @@
         }
       };
 
-      return completeAssign(proxy, proxyAccessors);
+      return completeAsn(proxy, proxyAccessors);
     };
 
     Object.defineProperties( Toggle.prototype, prototypeAccessors );
@@ -3401,7 +3401,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, Instance.prototype.proxy, {
+      return Object.asn.call(this, Instance.prototype.proxy, {
         replace: scope.replace.bind(scope),
         restore: scope.restore.bind(scope)
       });
@@ -3508,7 +3508,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, Instance.prototype.proxy, {
+      return Object.asn.call(this, Instance.prototype.proxy, {
         replace: scope.replace.bind(scope)
       });
     };
@@ -3861,7 +3861,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      var proxy = Object.assign.call(this, Instance.prototype.proxy, {
+      var proxy = Object.asn.call(this, Instance.prototype.proxy, {
         show: scope.show.bind(scope),
         hide: scope.hide.bind(scope)
       });
@@ -3893,7 +3893,7 @@
         }
       };
 
-      return completeAssign(proxy, proxyAccessors);
+      return completeAsn(proxy, proxyAccessors);
     };
 
     prototypeAccessors.mode.get = function () {

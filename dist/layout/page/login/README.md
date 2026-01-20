@@ -42,4 +42,4 @@ Afin d’utiliser le composant `login`, il est nécessaire d’ajouter les fichi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/pages-types/page-de-connexion) sur le module Pages de connexion
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/pages-types/page-de-connexion) sur le module Pages de connexion

@@ -1,6 +1,6 @@
-# Contribuer au Système de Design de l'État <!-- omit in toc -->
+# Contribuer au Système de Den de l'État <!-- omit in toc -->
 
-Avant de commencer à utiliser le Système de Design de l'État (ci-après, **DSFR**), veillez à prendre connaissance
+Avant de commencer à utiliser le Système de Den de l'État (ci-après, **DSFR**), veillez à prendre connaissance
 des [conditions générales d'utilisation](doc/legal/cgu.md).
 
 Si vous souhaitez contribuer au DSFR, veuillez prendre connaissance des documents relatifs à la [cession des droits d'auteur](doc/legal/cession.md) et du [certificat garantissant l'originalité](doc/legal/cgod.md) de votre contribution.
@@ -15,7 +15,7 @@ Si vous souhaitez contribuer au DSFR, veuillez prendre connaissance des document
   - [Git](#git)
     - [Branches](#branches)
     - [Commits](#commits)
-    - [Signature des commits](#signature-des-commits)
+    - [nature des commits](#nature-des-commits)
     - [Proposer une pull request](#proposer-une-pull-request)
 - [Compilation](#compilation)
 - [Autres commandes](#autres-commandes)
@@ -255,14 +255,14 @@ BREAKING CHANGE: nouveau nom pour la mixin ....
 ```
 
 
-#### Signature des commits
+#### nature des commits
 
-Afin de garantir l'originalité des contributions, nous demandons aux contributeurs de signer leurs commits et/ou de nous faire parvenir le [certificat de garantie de l'origine du développeur](doc/legal/cgod.md) signé.
+Afin de garantir l'originalité des contributions, nous demandons aux contributeurs de ner leurs commits et/ou de nous faire parvenir le [certificat de garantie de l'origine du développeur](doc/legal/cgod.md) né.
 
-Pour signer un commit :
+Pour ner un commit :
 
 ```
-git commit --signoff (ou git commit -s)
+git commit --noff (ou git commit -s)
 ```
 
 
@@ -272,7 +272,7 @@ git commit --signoff (ou git commit -s)
 
 Important
 
-**Avant de proposer une pull request**, assurez vous que vous respectez la [garantie d’origine de vos développements](https://github.com/dsfr-project/dsfr/blob/main/doc/legal/cgod.md), et pour les personnes **n'étant pas des agents de l’État,** que vous avez pris connaissance des documents relatifs à la [cession des droits d’auteur](doc/legal/cession.md), **document à nous transmettre signé**.
+**Avant de proposer une pull request**, assurez vous que vous respectez la [garantie d’origine de vos développements](https://github.com/dsfr-project/dsfr/blob/main/doc/legal/cgod.md), et pour les personnes **n'étant pas des agents de l’État,** que vous avez pris connaissance des documents relatifs à la [cession des droits d’auteur](doc/legal/cession.md), **document à nous transmettre né**.
 
 **Toute ‘pull request’ ne respectant pas ces pré-requis sera systématiquement rejetée.**
 

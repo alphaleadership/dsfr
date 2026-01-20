@@ -514,34 +514,34 @@
     background-image: url("../../../icons/device/shut-down-line.svg");
   }
 
-  .fr-icon-signal-wifi-error-fill::before,
-  .fr-icon-signal-wifi-error-fill::after {
-    background-image: url("../../../icons/device/signal-wifi-error-fill.svg");
+  .fr-icon-nal-wifi-error-fill::before,
+  .fr-icon-nal-wifi-error-fill::after {
+    background-image: url("../../../icons/device/nal-wifi-error-fill.svg");
   }
 
-  .fr-icon-signal-wifi-error-line::before,
-  .fr-icon-signal-wifi-error-line::after {
-    background-image: url("../../../icons/device/signal-wifi-error-line.svg");
+  .fr-icon-nal-wifi-error-line::before,
+  .fr-icon-nal-wifi-error-line::after {
+    background-image: url("../../../icons/device/nal-wifi-error-line.svg");
   }
 
-  .fr-icon-signal-wifi-fill::before,
-  .fr-icon-signal-wifi-fill::after {
-    background-image: url("../../../icons/device/signal-wifi-fill.svg");
+  .fr-icon-nal-wifi-fill::before,
+  .fr-icon-nal-wifi-fill::after {
+    background-image: url("../../../icons/device/nal-wifi-fill.svg");
   }
 
-  .fr-icon-signal-wifi-line::before,
-  .fr-icon-signal-wifi-line::after {
-    background-image: url("../../../icons/device/signal-wifi-line.svg");
+  .fr-icon-nal-wifi-line::before,
+  .fr-icon-nal-wifi-line::after {
+    background-image: url("../../../icons/device/nal-wifi-line.svg");
   }
 
-  .fr-icon-signal-wifi-off-fill::before,
-  .fr-icon-signal-wifi-off-fill::after {
-    background-image: url("../../../icons/device/signal-wifi-off-fill.svg");
+  .fr-icon-nal-wifi-off-fill::before,
+  .fr-icon-nal-wifi-off-fill::after {
+    background-image: url("../../../icons/device/nal-wifi-off-fill.svg");
   }
 
-  .fr-icon-signal-wifi-off-line::before,
-  .fr-icon-signal-wifi-off-line::after {
-    background-image: url("../../../icons/device/signal-wifi-off-line.svg");
+  .fr-icon-nal-wifi-off-line::before,
+  .fr-icon-nal-wifi-off-line::after {
+    background-image: url("../../../icons/device/nal-wifi-off-line.svg");
   }
 
   .fr-icon-sim-card-2-fill::before,

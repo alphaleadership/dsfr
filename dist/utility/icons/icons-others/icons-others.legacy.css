@@ -44,14 +44,14 @@
     background-image: url("../../../icons/others/fr--mental-disabilities-line.svg");
   }
 
-  .fr-icon-sign-language-fill::before,
-  .fr-icon-sign-language-fill::after {
-    background-image: url("../../../icons/others/fr--sign-language-fill.svg");
+  .fr-icon-n-language-fill::before,
+  .fr-icon-n-language-fill::after {
+    background-image: url("../../../icons/others/fr--n-language-fill.svg");
   }
 
-  .fr-icon-sign-language-line::before,
-  .fr-icon-sign-language-line::after {
-    background-image: url("../../../icons/others/fr--sign-language-line.svg");
+  .fr-icon-n-language-line::before,
+  .fr-icon-n-language-line::after {
+    background-image: url("../../../icons/others/fr--n-language-line.svg");
   }
 
   .fr-icon-leaf-fill::before,

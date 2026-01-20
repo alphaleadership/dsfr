@@ -28,4 +28,4 @@ Afin d’utiliser le composant `tab`, il est nécessaire d’ajouter les fichier
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/onglet) sur le module Onglets
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/onglet) sur le module Onglets

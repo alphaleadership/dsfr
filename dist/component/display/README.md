@@ -38,4 +38,4 @@ Afin d’utiliser le composant `display`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/parametre-d-affichage) sur le module Paramètre d'affichage
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/parametre-d-affichage) sur le module Paramètre d'affichage

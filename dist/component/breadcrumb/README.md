@@ -28,4 +28,4 @@ Afin d’utiliser le composant `breadcrumb`, il est nécessaire d’ajouter les 
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/fil-d-ariane) sur le module Fil d'Ariane
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/fil-d-ariane) sur le module Fil d'Ariane

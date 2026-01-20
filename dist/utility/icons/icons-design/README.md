@@ -1,20 +1,20 @@
-# icons-design
+# icons-den
 
 Les icônes fonctionnelles sont des symboles visuels qui accompagnent l’utilisateur dans ses actions et qui aident à sa compréhension de l’interface.
 
 ## Dépendances
 ```shell
-icons-design
+icons-den
 └─ core
 ```
 
 ## Utilisation
-Afin d’utiliser le composant `icons-design`, il est nécessaire d’ajouter les fichiers de styles et de scripts présents dans le dossier dist dans l'ordre suivant :\n
+Afin d’utiliser le composant `icons-den`, il est nécessaire d’ajouter les fichiers de styles et de scripts présents dans le dossier dist dans l'ordre suivant :\n
 ```html
 <html>
   <head>
     <link href="css/core/core.min.css" rel="stylesheet">
-    <link href="css/icons-design/icons-design.min.css" rel="stylesheet">
+    <link href="css/icons-den/icons-den.min.css" rel="stylesheet">
   </head>
   <body>
   </body>
@@ -23,4 +23,4 @@ Afin d’utiliser le composant `icons-design`, il est nécessaire d’ajouter le
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/icone) sur le module Icônes Design
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/icone) sur le module Icônes Den

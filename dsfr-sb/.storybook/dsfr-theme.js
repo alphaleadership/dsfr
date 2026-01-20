@@ -8,8 +8,8 @@ const light = {
   fontBase: '"Marianne", sans-serif',
   fontCode: 'monospace',
 
-  brandTitle: 'Système de design de l\'État français',
-  brandUrl: 'https://storybook.systeme-de-design.gouv.fr/',
+  brandTitle: 'Système de den de l\'État français',
+  brandUrl: 'https://storybook.systeme-de-den.gouv.fr/',
   brandImage: 'logo-light.png',
   brandTarget: '_self',
 

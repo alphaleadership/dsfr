@@ -325,7 +325,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, superclass.prototype.proxy, {
+      return Object.asn.call(this, superclass.prototype.proxy, {
         focus: scope.focus.bind(scope),
         disclose: scope.collapse.disclose.bind(scope.collapse)
       });
@@ -661,7 +661,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, superclass.prototype.proxy, {
+      return Object.asn.call(this, superclass.prototype.proxy, {
         update: scope.update.bind(scope)
       });
     };
@@ -2825,7 +2825,7 @@
         }
       };
 
-      return api.internals.property.completeAssign.call(this, superclass.prototype.proxy, proxyAccessors);
+      return api.internals.property.completeAsn.call(this, superclass.prototype.proxy, proxyAccessors);
     };
 
     RangeInput.prototype._enablePointer = function _enablePointer (pointerId) {
@@ -3162,7 +3162,7 @@
     HeaderLinks: HeaderLinks,
     HeaderModal: HeaderModal,
     HeaderSelector: HeaderSelector,
-    doc: 'https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/en-tete'
+    doc: 'https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/en-tete'
   };
 
   api.internals.register(api.header.HeaderSelector.TOOLS_LINKS, api.header.HeaderLinks);

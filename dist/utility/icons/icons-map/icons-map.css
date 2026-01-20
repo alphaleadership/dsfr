@@ -246,16 +246,16 @@
   mask-image: url("../../../icons/map/ship-2-line.svg");
 }
 
-.fr-icon-signal-tower-fill::before,
-.fr-icon-signal-tower-fill::after {
-  -webkit-mask-image: url("../../../icons/map/signal-tower-fill.svg");
-  mask-image: url("../../../icons/map/signal-tower-fill.svg");
+.fr-icon-nal-tower-fill::before,
+.fr-icon-nal-tower-fill::after {
+  -webkit-mask-image: url("../../../icons/map/nal-tower-fill.svg");
+  mask-image: url("../../../icons/map/nal-tower-fill.svg");
 }
 
-.fr-icon-signal-tower-line::before,
-.fr-icon-signal-tower-line::after {
-  -webkit-mask-image: url("../../../icons/map/signal-tower-line.svg");
-  mask-image: url("../../../icons/map/signal-tower-line.svg");
+.fr-icon-nal-tower-line::before,
+.fr-icon-nal-tower-line::after {
+  -webkit-mask-image: url("../../../icons/map/nal-tower-line.svg");
+  mask-image: url("../../../icons/map/nal-tower-line.svg");
 }
 
 .fr-icon-suitcase-2-fill::before,
@@ -543,14 +543,14 @@
     background-image: url("../../../icons/map/ship-2-line.svg");
   }
 
-  .fr-icon-signal-tower-fill::before,
-  .fr-icon-signal-tower-fill::after {
-    background-image: url("../../../icons/map/signal-tower-fill.svg");
+  .fr-icon-nal-tower-fill::before,
+  .fr-icon-nal-tower-fill::after {
+    background-image: url("../../../icons/map/nal-tower-fill.svg");
   }
 
-  .fr-icon-signal-tower-line::before,
-  .fr-icon-signal-tower-line::after {
-    background-image: url("../../../icons/map/signal-tower-line.svg");
+  .fr-icon-nal-tower-line::before,
+  .fr-icon-nal-tower-line::after {
+    background-image: url("../../../icons/map/nal-tower-line.svg");
   }
 
   .fr-icon-suitcase-2-fill::before,

@@ -30,4 +30,4 @@ Afin d’utiliser le composant `segmented`, il est nécessaire d’ajouter les f
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/controle-segmente) sur le module Contrôle segmenté
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/controle-segmente) sur le module Contrôle segmenté

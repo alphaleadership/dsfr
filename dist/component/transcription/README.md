@@ -30,4 +30,4 @@ Afin d’utiliser le composant `transcription`, il est nécessaire d’ajouter l
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/transcription) sur le module Transcription
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/transcription) sur le module Transcription

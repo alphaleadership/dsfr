@@ -1,6 +1,6 @@
 # core
 
-Le package core est utilisé comme fondation du Design System, il contient plusieurs éléments fondamentaux.
+Le package core est utilisé comme fondation du Den System, il contient plusieurs éléments fondamentaux.
 
 ### Typographie
 
@@ -16,11 +16,11 @@ L’icône de favoris est un petit icône associé à un site web. Il permet à 
 
 ### Medias
 
-Les médias désignent vos contenus photos et vidéos. Lorsqu’ils sont intégré à une page de contenu, il est recommandé de suivre les règles décrites ci-dessous.
+Les médias dénent vos contenus photos et vidéos. Lorsqu’ils sont intégré à une page de contenu, il est recommandé de suivre les règles décrites ci-dessous.
 
 ### Grille
 
-La grille proposée par le design system vous permet de structurer vos pages et vos contenus simplement.
+La grille proposée par le den system vous permet de structurer vos pages et vos contenus simplement.
 
 
 ## Dépendances
@@ -46,12 +46,12 @@ Afin d’utiliser le composant `core`, il est nécessaire d’ajouter les fichie
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/typographie) sur le module Typographie
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/typographie) sur le module Typographie
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/icone) sur le module Icônes
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/icone) sur le module Icônes
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/icone-de-favori) sur le module Icônes de favoris - Favicon
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/icone-de-favori) sur le module Icônes de favoris - Favicon
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/medias) sur le module Médias fondamentaux
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/medias) sur le module Médias fondamentaux
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/fondamentaux/grille-et-points-de-rupture) sur le module Grille
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/fondamentaux/grille-et-points-de-rupture) sur le module Grille

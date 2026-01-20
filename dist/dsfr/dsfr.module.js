@@ -1331,7 +1331,7 @@ const selector = {
 
 /**
  * Copy properties from multiple sources including accessors.
- * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/assign#copier_des_accesseurs
+ * source : https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Global_Objects/Object/asn#copier_des_accesseurs
  *
  * @param {object} [target] - Target object to copy into
  * @param {...objects} [sources] - Multiple objects
@@ -1350,9 +1350,9 @@ const selector = {
  *          return a-value;
  *        }
  *     };
- *     completeAssign(obj1, obj2)
+ *     completeAsn(obj1, obj2)
  */
-const completeAssign = (target, ...sources) => {
+const completeAsn = (target, ...sources) => {
   sources.forEach(source => {
     const descriptors = Object.keys(source).reduce((descriptors, key) => {
       descriptors[key] = Object.getOwnPropertyDescriptor(source, key);
@@ -1371,7 +1371,7 @@ const completeAssign = (target, ...sources) => {
 };
 
 const property = {
-  completeAssign: completeAssign
+  completeAsn: completeAsn
 };
 
 /**
@@ -1614,7 +1614,7 @@ class Instance {
       }
     };
 
-    return completeAssign(proxy, proxyAccessors);
+    return completeAsn(proxy, proxyAccessors);
   }
 
   log (...values) {
@@ -2214,7 +2214,7 @@ class Disclosure extends Instance {
 
   get proxy () {
     const scope = this;
-    const proxy = Object.assign(super.proxy, {
+    const proxy = Object.asn(super.proxy, {
       disclose: scope.disclose.bind(scope),
       focus: scope.focus.bind(scope)
     });
@@ -2240,7 +2240,7 @@ class Disclosure extends Instance {
       }
     };
 
-    return completeAssign(proxy, proxyAccessors);
+    return completeAsn(proxy, proxyAccessors);
   }
 
   get buttons () {
@@ -2456,7 +2456,7 @@ class DisclosureButton extends Instance {
 
   get proxy () {
     const scope = this;
-    return Object.assign(super.proxy, {
+    return Object.asn(super.proxy, {
       focus: scope.focus.bind(scope)
     });
   }
@@ -2569,7 +2569,7 @@ class DisclosuresGroup extends Instance {
       }
     };
 
-    return completeAssign(super.proxy, proxyAccessors);
+    return completeAsn(super.proxy, proxyAccessors);
   }
 
   validate (member) {
@@ -2940,7 +2940,7 @@ class Toggle extends Instance {
 
   get proxy () {
     const scope = this;
-    const proxy = Object.assign(super.proxy, {
+    const proxy = Object.asn(super.proxy, {
       toggle: scope.toggle.bind(scope)
     });
 
@@ -2953,7 +2953,7 @@ class Toggle extends Instance {
       }
     };
 
-    return completeAssign(proxy, proxyAccessors);
+    return completeAsn(proxy, proxyAccessors);
   }
 }
 
@@ -2982,7 +2982,7 @@ class InjectSvg extends Instance {
 
   get proxy () {
     const scope = this;
-    return Object.assign(super.proxy, {
+    return Object.asn(super.proxy, {
       replace: scope.replace.bind(scope),
       restore: scope.restore.bind(scope)
     });
@@ -3071,7 +3071,7 @@ class Artwork extends Instance {
 
   get proxy () {
     const scope = this;
-    return Object.assign(super.proxy, {
+    return Object.asn(super.proxy, {
       replace: scope.replace.bind(scope)
     });
   }
@@ -3361,7 +3361,7 @@ class Placement extends Instance {
 
   get proxy () {
     const scope = this;
-    const proxy = Object.assign(super.proxy, {
+    const proxy = Object.asn(super.proxy, {
       show: scope.show.bind(scope),
       hide: scope.hide.bind(scope)
     });
@@ -3393,7 +3393,7 @@ class Placement extends Instance {
       }
     };
 
-    return completeAssign(proxy, proxyAccessors);
+    return completeAsn(proxy, proxyAccessors);
   }
 
   get mode () {
@@ -3864,7 +3864,7 @@ class Scheme extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
   }
 
   restoreTransition () {
@@ -4199,7 +4199,7 @@ class Breadcrumb extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.assign(super.proxy, {
+    return Object.asn(super.proxy, {
       focus: scope.focus.bind(scope),
       disclose: scope.collapse.disclose.bind(scope.collapse)
     });
@@ -4460,7 +4460,7 @@ class ToggleStatusLabel extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.assign(super.proxy, {
+    return Object.asn(super.proxy, {
       update: scope.update.bind(scope)
     });
   }
@@ -6274,7 +6274,7 @@ class RangeInput extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
+    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
   }
 
   _enablePointer (pointerId) {
@@ -6534,7 +6534,7 @@ api.header = {
   HeaderLinks: HeaderLinks,
   HeaderModal: HeaderModal,
   HeaderSelector: HeaderSelector,
-  doc: 'https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/en-tete'
+  doc: 'https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/en-tete'
 };
 
 api.internals.register(api.header.HeaderSelector.TOOLS_LINKS, api.header.HeaderLinks);

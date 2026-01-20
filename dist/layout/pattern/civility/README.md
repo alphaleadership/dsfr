@@ -22,4 +22,4 @@ Afin d’utiliser le composant `civility`, il est nécessaire d’ajouter les fi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/civilite) sur le module Bloc fonctionnel de civilité
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/civilite) sur le module Bloc fonctionnel de civilité

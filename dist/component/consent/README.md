@@ -38,4 +38,4 @@ Afin d’utiliser le composant `consent`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/gestionnaire-de-consentement) sur le module Gestionnaire de consentement
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/gestionnaire-de-consentement) sur le module Gestionnaire de consentement

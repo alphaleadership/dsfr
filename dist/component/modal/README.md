@@ -30,4 +30,4 @@ Afin d’utiliser le composant `modal`, il est nécessaire d’ajouter les fichi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/modale) sur le module Modale
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/modale) sur le module Modale

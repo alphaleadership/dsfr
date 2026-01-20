@@ -22,4 +22,4 @@ Afin d’utiliser le composant `address`, il est nécessaire d’ajouter les fic
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/adresse-postale) sur le module Bloc fonctionnel d'adresse postale
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/adresse-postale) sur le module Bloc fonctionnel d'adresse postale

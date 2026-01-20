@@ -62,7 +62,7 @@
 
     prototypeAccessors.proxy.get = function () {
       var scope = this;
-      return Object.assign.call(this, superclass.prototype.proxy, {
+      return Object.asn.call(this, superclass.prototype.proxy, {
         update: scope.update.bind(scope)
       });
     };

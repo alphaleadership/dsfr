@@ -559,7 +559,7 @@
         }
       };
 
-      return api.internals.property.completeAssign.call(this, superclass.prototype.proxy, proxyAccessors);
+      return api.internals.property.completeAsn.call(this, superclass.prototype.proxy, proxyAccessors);
     };
 
     RangeInput.prototype._enablePointer = function _enablePointer (pointerId) {

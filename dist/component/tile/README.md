@@ -30,4 +30,4 @@ Afin d’utiliser le composant `tile`, il est nécessaire d’ajouter les fichie
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/tuile) sur le module Tuile
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/tuile) sur le module Tuile

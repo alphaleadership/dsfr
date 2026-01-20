@@ -46,4 +46,4 @@ Afin d’utiliser le composant `register`, il est nécessaire d’ajouter les fi
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/pages-types/page-de-connexion/page-de-creation-de-compte) sur le module Pages de création de compte
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/pages-types/page-de-connexion/page-de-creation-de-compte) sur le module Pages de création de compte

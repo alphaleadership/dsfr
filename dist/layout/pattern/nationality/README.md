@@ -22,4 +22,4 @@ Afin d’utiliser le composant `nationality`, il est nécessaire d’ajouter les
 
 ## Documentation
 
-Consulter [la documentation](https://www.systeme-de-design.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/nationalite) sur le module Bloc fonctionnel de nationalité
+Consulter [la documentation](https://www.systeme-de-den.gouv.fr/version-courante/fr/modeles/blocs-fonctionnels/nationalite) sur le module Bloc fonctionnel de nationalité
