@@ -24,7 +24,7 @@ fieldset:
   representative: Représentant moral de l'entreprise
 directory:
   label: Annuaire des entreprises
-  href: https://annuaire-entreprises.data.gouv.fr/
+  href: https://annuaire-entreprises./
 sample:
   siret: Demande d'un numéro de SIRET
   address: Demande d’une adresse de siège social

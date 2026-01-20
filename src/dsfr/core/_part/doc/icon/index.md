@@ -2241,8 +2241,8 @@ Les icônes classées dans dsfr sont soit des icônes créées spécialement, so
   <span class="fr-icon-cup-line" aria-hidden="true"></span>
   <span class="fr-icon-earth-fill" aria-hidden="true"></span>
   <span class="fr-icon-earth-line" aria-hidden="true"></span>
-  <span class="fr-icon-france-fill" aria-hidden="true"></span>
-  <span class="fr-icon-france-line" aria-hidden="true"></span>
+  <span class="" aria-hidden="true"></span>
+  <span class="" aria-hidden="true"></span>
   <span class="fr-icon-gas-station-fill" aria-hidden="true"></span>
   <span class="fr-icon-gas-station-line" aria-hidden="true"></span>
   <span class="fr-icon-goblet-fill" aria-hidden="true"></span>
@@ -2303,8 +2303,8 @@ Les icônes classées dans dsfr sont soit des icônes créées spécialement, so
 <span class="fr-icon-earth-fill" aria-hidden="true"></span>
 <span class="fr-icon-earth-line" aria-hidden="true"></span>
 
-<span class="fr-icon-france-fill" aria-hidden="true"></span>
-<span class="fr-icon-france-line" aria-hidden="true"></span>
+<span class="" aria-hidden="true"></span>
+<span class="" aria-hidden="true"></span>
 
 <span class="fr-icon-gas-station-fill" aria-hidden="true"></span>
 <span class="fr-icon-gas-station-line" aria-hidden="true"></span>

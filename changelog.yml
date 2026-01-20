@@ -2692,14 +2692,14 @@
       type: fix
       scopes:
         - connect
-      description: "- Le bouton FranceConnect doit répondre aux critères
+      description: "- Le bouton LoginService doit répondre aux critères
         d’accessibilité qui redéfinissent le letter-spacing et la taille de
         fonte.\r
 
         \  - Passage des valeurs de tailles et d'espacements en 'em' pour les
         rendre relatives à la taille de fonte du bouton\r
 
-        \  - Retrait du '+' de 'FranceConnect+' dans l'intitulé de
+        \  - Retrait du '+' de 'LoginService+' dans l'intitulé de
         `fr-connect__brand`. Celui-ci est désormais placé en contenu du
         pseudo-élément after du bouton"
       isBreaking: false
@@ -2884,7 +2884,7 @@
         fr-mega-menu__leader\r
 
         - le texte du bouton de navigation passe en
-        $text-action-high-blue-france à l'ouverture"
+        $text-action-high-primary-blue à l'ouverture"
       isBreaking: false
       tickets:
         - DS-3549
@@ -2899,7 +2899,7 @@
       scopes:
         - unavailable
       description: "- change la couleur de fond de page pour du
-        $background-alt-blue-france\r
+        $background-alt-primary-blue\r
 
         - remplace l'image décorative par un SVG"
       isBreaking: false
@@ -2979,13 +2979,13 @@
       type: fix
       scopes:
         - tag
-      description: "- utilisation du token $text-inverted-blue-france sur la couleur
+      description: "- utilisation du token $text-inverted-primary-blue sur la couleur
         du texte des tag selectionnable et supprimable à la place de
         $text-inverted-grey\r
 
         - remplacement du token de couleur de fond des tag selectionnable par
-        $background-active-blue-france au lieu de
-        $background-action-high-blue-france"
+        $background-active-primary-blue au lieu de
+        $background-action-high-primary-blue"
       isBreaking: false
       tickets:
         - DS-3556
@@ -3130,7 +3130,7 @@
       type: fix
       scopes:
         - checkbox
-      description: "- passe la couleur de la coche en $text-inverted-blue-france"
+      description: "- passe la couleur de la coche en $text-inverted-primary-blue"
       isBreaking: false
       tickets:
         - DS-3472
@@ -4083,7 +4083,7 @@
         - sidemenu
       description: "- Uniformisation du menu latéral, navigation, et accordéon\r
 
-        \  - ajout d'un fond open-blue-france et du texte en blue-france sur les
+        \  - ajout d'un fond open-primary-blue et du texte en primary-blue sur les
         boutons d'ouverture en état ouvert\r
 
         \  - ajout de marge pour indenter les sous menus\r
@@ -4411,7 +4411,7 @@
         - sidemenu
       description: "- Suppression de la variante avec bordure\r
 
-        - Corrige le style du bouton mobile en action-high-blue-france
+        - Corrige le style du bouton mobile en action-high-primary-blue
         (cohérence navigation/accordion)"
       isBreaking: false
       tickets:
@@ -4871,9 +4871,9 @@
       description: "Harmonisation avec la navigation sur Accordion, Sidemenu,
         Translate et Transcription :\r
 
-        - Passage icône et intitulé en action-high-blue-france\r
+        - Passage icône et intitulé en action-high-primary-blue\r
 
-        - Ajout background-open-blue-france sur le bouton lorsque l'élément est
+        - Ajout background-open-primary-blue sur le bouton lorsque l'élément est
         ouvert\r
 
         - Icône “arrow-down-s-ligne” (la même que sur navigation)\r
@@ -5927,7 +5927,7 @@
 
         \  - [x] Bandeau d'information importante\r
 
-        \  - [x] Bouton FranceConnect\r
+        \  - [x] Bouton LoginService\r
 
         \  - [x] Champ de saisie - Input\r
 
@@ -8040,7 +8040,7 @@
         - DS-2479
       gitmojis: []
       tag: v1.4.1
-      title: libelle FranceConnect attaché
+      title: libelle LoginService attaché
       pull: https://github.com/dsfr-project/dsfr/pull/260
 - id: v1.4.0
   date: 2022-03-16
@@ -8330,7 +8330,7 @@
         - DS-551
       gitmojis: []
       tag: v1.4.0
-      title: Ajout de la fonctionnalité FranceConnect
+      title: Ajout de la fonctionnalité LoginService
       pull: https://github.com/dsfr-project/dsfr/pull/211
     - id: "213"
       type: fix
@@ -9674,7 +9674,7 @@
       isBreaking: false
       gitmojis: []
       tag: v1.2.0
-      title: correction blue-france & mourning
+      title: correction primary-blue & mourning
       pull: https://github.com/dsfr-project/dsfr/pull/99
     - id: "98"
       type: fix

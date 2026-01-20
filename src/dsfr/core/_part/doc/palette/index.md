@@ -100,13 +100,13 @@ Les correspondances suivantes sont intégrées en code, en tant que sous-couche 
 
 | Correspondance | Thème clair | Thème sombre |
 |----------------|-------------|--------------|
-| **strong**     | `$blue-france-sun-113` | `$blue-france-625` |
-| **softest**    | `$blue-france-850` | `$blue-france-200` |
-| **light**      | `$blue-france-925` | `$blue-france-125` |
-| **lighter**    | `$blue-france-950` | `$blue-france-100` |
-| **lightest**   | `$blue-france-975` | `$blue-france-75` |
-| **main**       | `$blue-france-main-525` | `$blue-france-main-525` |
-| **inverted**    | `$blue-france-975` | `$blue-france-113` |
+| **strong**     | `$primary-blue-sun-113` | `$primary-blue-625` |
+| **softest**    | `$primary-blue-850` | `$primary-blue-200` |
+| **light**      | `$primary-blue-925` | `$primary-blue-125` |
+| **lighter**    | `$primary-blue-950` | `$primary-blue-100` |
+| **lightest**   | `$primary-blue-975` | `$primary-blue-75` |
+| **main**       | `$primary-blue-main-525` | `$primary-blue-main-525` |
+| **inverted**    | `$primary-blue-975` | `$primary-blue-113` |
 
 ::::
 
@@ -120,7 +120,7 @@ Les correspondances suivantes sont intégrées en code, en tant que sous-couche 
 | **lighter**    | `$red-neutral-950` | `$red-neutral-100` |
 | **lightest**   | `$red-neutral-975` | `$red-neutral-75` |
 | **main**       | `$red-neutral-main-472` | `$red-neutral-main-472` |
-| **inverted**    | `$blue-france-975` | `$blue-france-113` |
+| **inverted**    | `$primary-blue-975` | `$primary-blue-113` |
 
 ::::
 

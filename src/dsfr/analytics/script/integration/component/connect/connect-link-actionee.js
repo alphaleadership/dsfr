@@ -16,7 +16,7 @@ class ConnectLinkActionee extends ComponentActionee {
   }
 
   get label () {
-    return this.getFirstText() || 'qu\'est-ce que FranceConnect ?';
+    return this.getFirstText() || 'qu\'est-ce que LoginService ?';
   }
 
   get component () {

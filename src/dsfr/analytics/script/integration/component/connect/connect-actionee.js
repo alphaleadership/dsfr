@@ -16,8 +16,8 @@ class ConnectActionee extends ComponentActionee {
   }
 
   get label () {
-    if (this.node.classList.contains('fr-connect--plus')) return 'FranceConnect+';
-    return 'FranceConnect';
+    if (this.node.classList.contains('fr-connect--plus')) return 'LoginService+';
+    return 'LoginService';
   }
 
   get component () {

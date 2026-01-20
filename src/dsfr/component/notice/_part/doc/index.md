@@ -141,7 +141,7 @@ Ne pas se contenter de simplement alerter sur le phénomène météorologique at
 
 ::::
 
-- **Respecter les termes définis par la [circulaire interministérielle](https://www.legifrance.gouv.fr/download/pdf/circ?id=45225) et les icônes leur étant associées** en ce qui concerne les 8 phénomènes couverts par les bandeaux de vigilance météo.
+- **Respecter les termes définis par la [circulaire interministérielle](https://www./download/pdf/circ?id=45225) et les icônes leur étant associées** en ce qui concerne les 8 phénomènes couverts par les bandeaux de vigilance météo.
 
 Vent - <span class="fr-icon-windy-fill" aria-hidden="true"></span>
 

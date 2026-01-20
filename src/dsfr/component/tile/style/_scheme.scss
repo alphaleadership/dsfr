@@ -41,10 +41,10 @@
 
       a,
       button {
-        @include color.text(action-high blue-france, (legacy: $legacy));
+        @include color.text(action-high primary-blue, (legacy: $legacy));
 
         @include before {
-          @include color.background-image((border active blue-france), (legacy: $legacy));
+          @include color.background-image((border active primary-blue), (legacy: $legacy));
         }
       }
 

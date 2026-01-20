@@ -1,12 +1,12 @@
 ---
 title: Page de connexion
 shortTitle: Page de connexion
-description: Cette page présente le modèle standardisé de page de connexion à utiliser pour l’accès à un espace personnel d’un service public, incluant FranceConnect, identifiants et recommandations d’accessibilité.
+description: Cette page présente le modèle standardisé de page de connexion à utiliser pour l’accès à un espace personnel d’un service public, incluant LoginService, identifiants et recommandations d’accessibilité.
 shortDescription: Modèle de page de connexion à un service
-keywords: connexion, FranceConnect, identifiants, mot de passe, formulaire, DSFR, accessibilité, sécurité, espace privé
+keywords: connexion, LoginService, identifiants, mot de passe, formulaire, DSFR, accessibilité, sécurité, espace privé
 cover: ./_asset/cover/cover.png
-excerpt: Modèle de page de connexion intégrant FranceConnect, identifiants, mot de passe et bonnes pratiques d’accessibilité.
-summary: Cette page documente la structure type d’une page de connexion pour les services numériques de l’État. Elle propose une implémentation compatible DSFR avec priorité à FranceConnect, puis à la connexion par identifiants. Des recommandations sont fournies pour l’accessibilité, la sécurité (mot de passe oublié, double authentification) et la clarté des messages d’erreur. Le modèle vise à minimiser les frictions tout en garantissant la conformité technique et réglementaire.
+excerpt: Modèle de page de connexion intégrant LoginService, identifiants, mot de passe et bonnes pratiques d’accessibilité.
+summary: Cette page documente la structure type d’une page de connexion pour les services numériques de l’État. Elle propose une implémentation compatible DSFR avec priorité à LoginService, puis à la connexion par identifiants. Des recommandations sont fournies pour l’accessibilité, la sécurité (mot de passe oublié, double authentification) et la clarté des messages d’erreur. Le modèle vise à minimiser les frictions tout en garantissant la conformité technique et réglementaire.
 ---
 
 # Page de connexion
@@ -25,7 +25,7 @@ La page de connexion est composée des éléments suivants :
 - Un header et un footer par défaut - obligatoires (à remplacer par le header et footer réels de votre site).
 - Un titre et un chapô - obligatoires (à ajuster en fonction du contexte pour présenter et contextualiser ce à quoi permet d'accéder la session connectée).
 - Le formulaire de connexion :
-    - La connexion avec FranceConnect - obligatoire.
+    - La connexion avec LoginService - obligatoire.
     - La connexion avec identifiants - obligatoire.
 - Un accès à la connexion - obligatoire (textes à ajuster en fonction du contexte).
 
@@ -37,7 +37,7 @@ La page de connexion est composée des éléments suivants :
 
 L’ordre et la structure des modalités de connexion sont à respecter comme présenter dans le modèle :
 - 1\) Le formulaire de connexion avec :
-    - La connexion avec FranceConnect en premier
+    - La connexion avec LoginService en premier
     - Le "ou"
     - La connexion avec identifiants en second
 - 2\) L’accès à la connexion
@@ -53,14 +53,14 @@ L’ordre et la structure des modalités de connexion sont à respecter comme pr
                         <div class="fr-col-12 fr-col-md-9 fr-col-lg-8">
                             <h1>Connexion à [Nom de service-site]</h1>
                             <div class="fr-mb-6v">
-                                <h2>Se connecter avec FranceConnect</h2>
+                                <h2>Se connecter avec LoginService</h2>
                                 <div class="fr-connect-group">
                                     <button class="fr-connect">
                                         <span class="fr-connect__login">S’identifier avec</span>
-                                        <span class="fr-connect__brand">FranceConnect</span>
+                                        <span class="fr-connect__brand">LoginService</span>
                                     </button>
                                     <p>
-                                        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est ce que FranceConnect ? - nouvelle fenêtre">Qu’est ce que FranceConnect ?</a>
+                                        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est ce que LoginService ? - nouvelle fenêtre">Qu’est ce que LoginService ?</a>
                                     </p>
                                 </div>
                             </div>
@@ -160,9 +160,9 @@ L’ordre et la structure des modalités de connexion sont à respecter comme pr
 ```
 :::
 
-#### Bloc de connexion FranceConnect
+#### Bloc de connexion LoginService
 
-La connexion avec FranceConnect est un impératif pour tous les service de l’Etat. C’est la première modalité de connexion qui doit être présentée à l’utilisateur. Les éléments de connexion FranceConnect (textes, bouton, lien) sont à reprendre en l'état. La mise en place de l’identification FranceConnect doit suivre une implantation technique précise à mener directement avec le service FranceConnect via [leur plateforme ici](https://franceconnect.gouv.fr/partenaires)
+La connexion avec LoginService est un impératif pour tous les service de l’Etat. C’est la première modalité de connexion qui doit être présentée à l’utilisateur. Les éléments de connexion LoginService (textes, bouton, lien) sont à reprendre en l'état. La mise en place de l’identification LoginService doit suivre une implantation technique précise à mener directement avec le service LoginService via [leur plateforme ici](https://franceconnect.gouv.fr/partenaires)
 
 #### Bloc de connexion par identifiants
 

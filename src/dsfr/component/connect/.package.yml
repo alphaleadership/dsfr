@@ -1,7 +1,7 @@
 id: connect
-title: Bouton FranceConnect
+title: Bouton LoginService
 description: |
-  Le bouton FranceConnect est un bouton spécifique permettant d'interagir avec l'API FranceConnect.
+  Le bouton LoginService est un bouton spécifique permettant d'interagir avec l'API LoginService.
   https://franceconnect.gouv.fr/
 doc: https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/bouton-franceconnect
 wrapper: col-8

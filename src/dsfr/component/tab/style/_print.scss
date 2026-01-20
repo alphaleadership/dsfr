@@ -12,7 +12,7 @@
     background-image: none !important;
 
     &[aria-selected=true] {
-      border-top: 2px solid var(--border-active-blue-france);
+      border-top: 2px solid var(--border-active-primary-blue);
       border-bottom: none;
     }
   }

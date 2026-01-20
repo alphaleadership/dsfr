@@ -11,7 +11,7 @@ import yaml from 'yaml';
 const linkArgTypes = {
   linkLabel: {
     control: 'text',
-    description: 'Libellé du lien "Qu\'est-ce que FranceConnect ?"',
+    description: 'Libellé du lien "Qu\'est-ce que LoginService ?"',
     type: {
       value: 'string'
     },
@@ -19,7 +19,7 @@ const linkArgTypes = {
   },
   linkHref: {
     control: 'text',
-    description: 'URL du lien "Qu\'est-ce que FranceConnect ?"',
+    description: 'URL du lien "Qu\'est-ce que LoginService ?"',
     type: {
       value: 'string'
     },
@@ -40,9 +40,9 @@ const connectArgTypes = {
     control: {
       type: 'select',
       labels: {
-        default: 'FranceConnect',
+        default: 'LoginService',
         // agent: 'AgentConnect',
-        plus: 'FranceConnect+'
+        plus: 'LoginService+'
       }
     },
     description: 'Variation de bouton franceConnect',
@@ -78,7 +78,7 @@ const connectArgTypes = {
 
 const connectArgs = {
   variant: 'default',
-  linkLabel: 'Qu\'est-ce que FranceConnect ?',
+  linkLabel: 'Qu\'est-ce que LoginService ?',
   linkHref: 'https://franceconnect.gouv.fr',
   markup: 'button',
   lang: 'fr',
@@ -88,7 +88,7 @@ const connectArgs = {
 
 const connectPlusArgs = {
   type: 'plus',
-  linkLabel: 'Qu\'est-ce que FranceConnect+ ?',
+  linkLabel: 'Qu\'est-ce que LoginService+ ?',
   linkHref: 'https://franceconnect.gouv.fr/france-connect-plus',
   id: 'france-connect-plus'
 };
@@ -133,7 +133,7 @@ const connectProps = (args) => {
     //   connect.brand = 'AgentConnect';
     //   break;
     default:
-      connect.brand = 'FranceConnect';
+      connect.brand = 'LoginService';
   }
 
   const link = {

@@ -1,5 +1,5 @@
 default:
   login: Sign in with
-  link: What is FranceConnect?
+  link: What is LoginService?
 plus:
-  link: What is FranceConnect+?
+  link: What is LoginService+?

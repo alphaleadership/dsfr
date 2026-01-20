@@ -13,7 +13,7 @@
       @include elevation.elevate(overlap, (background: #{'&__list'}, legacy: $legacy));
 
       &__list {
-        @include color.background-image(open blue-france, (legacy:$legacy));
+        @include color.background-image(open primary-blue, (legacy:$legacy));
 
         & > *:first-child,
         & > *:hover,

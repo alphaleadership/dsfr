@@ -65,22 +65,22 @@ Aussi, l’utilisation de radius est restreint. Néanmoins la fin des lignes et 
 Sur les trois couleurs présentes dans les pictogrammes, seule une demeure personnalisable avec la palette de couleurs d’illustration :
 
 - **Couleur dominante** : couleur primaire marquant l’identité de l'État. Elle véhicule l’image de marque et attire l’attention de l’utilisateur sur un élément particulier. Occupant environ 60% de la surface du pictogramme, la personnalisation de cette couleur n’est pas autorisée.
-Token de décision : `$artwork-major-blue-france`
-Thème clair : `$blue-france-113` / Thème sombre : `$blue-france-625`
-- **Couleur subsidiaire** : couleur primaire marquant l’identité de l'État. À l’image du `$blue-france-113`, elle véhicule l’image de marque et attire l’attention de l’utilisateur sur un élément particulier. Toutefois, en raison de sa ressemblance à une des couleurs systèmes (`$error-main-525`), son utilisation notamment dans les composants doit demeurer discrète. Occupant quand à elle 30% de la surface, la personnalisation de cette couleur est autorisée en conservant l’indice -main utilisé.
+Token de décision : `$artwork-major-primary-blue`
+Thème clair : `$primary-blue-113` / Thème sombre : `$primary-blue-625`
+- **Couleur subsidiaire** : couleur primaire marquant l’identité de l'État. À l’image du `$primary-blue-113`, elle véhicule l’image de marque et attire l’attention de l’utilisateur sur un élément particulier. Toutefois, en raison de sa ressemblance à une des couleurs systèmes (`$error-main-525`), son utilisation notamment dans les composants doit demeurer discrète. Occupant quand à elle 30% de la surface, la personnalisation de cette couleur est autorisée en conservant l’indice -main utilisé.
 Token de décision : `$artwork-minor-red-neutral`
 Thème clair et sombre : `$red-neutral-main-472`
-- **Couleur décorative** : couleur primaire marquant l’identité de l'État. À l’image du `$blue-france-113`, elle véhicule l’image de marque. Occupant quand à elle 10% de la surface, cette couleur est optionnelle et non personnalisable.
-Token de décision : `$artwork-decorative-blue-france`
-Thème clair : `$blue-france-950` / Thème sombre : `$blue-france-100`
+- **Couleur décorative** : couleur primaire marquant l’identité de l'État. À l’image du `$primary-blue-113`, elle véhicule l’image de marque. Occupant quand à elle 10% de la surface, cette couleur est optionnelle et non personnalisable.
+Token de décision : `$artwork-decorative-primary-blue`
+Thème clair : `$primary-blue-950` / Thème sombre : `$primary-blue-100`
 
 ::::fr-table[La personnalisation]{valign=top vheaders=vertical caption=false}
 
 | Description de l’usage | Token | Valeur(s) autorisée(s) |
 |-----------------------|-------|-----------------------|
-| Couleur dominante (60%) | `$artwork-major-blue-france` | Non personnalisable |
+| Couleur dominante (60%) | `$artwork-major-primary-blue` | Non personnalisable |
 | Couleur subsidiaire (30%) | `$artwork-minor-red-neutral` | `$[couleur]-main` (thèmes clair / sombre).<br>Exemples : `$green-emeraude-main-632 `<br>`$brown-caramel-main-648` |
-| Couleur décorative (10%) | `$artwork-decorative-blue-france` | Non personnalisable,<br>Optionnelle |
+| Couleur décorative (10%) | `$artwork-decorative-primary-blue` | Non personnalisable,<br>Optionnelle |
 
 ::::
 
@@ -258,7 +258,7 @@ En tant qu’utilisateur, vous pouvez contribuer à la création de la librairie
 
 ![](../_asset/pictogram/specifications-export.jpg)
 
-- Utiliser les tokens de décisions adaptés issus du Système de Design de l'État (`$artwork-major-blue-france`, `$artwork-minor-red-neutral` et `$artwork-decorative-blue-france`)
+- Utiliser les tokens de décisions adaptés issus du Système de Design de l'État (`$artwork-major-primary-blue`, `$artwork-minor-red-neutral` et `$artwork-decorative-primary-blue`)
 
 #### L’envoi du fichier
 

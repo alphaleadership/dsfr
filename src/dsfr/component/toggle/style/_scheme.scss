@@ -12,30 +12,30 @@
       @include color.text(label grey, (legacy:$legacy));
 
       @include before {
-        @include color.text(active blue-france, (legacy:$legacy));
-        @include color.data-uri-svg(border action-high blue-france, (legacy: $legacy), $toggle-unchecked-svg);
+        @include color.text(active primary-blue, (legacy:$legacy));
+        @include color.data-uri-svg(border action-high primary-blue, (legacy: $legacy), $toggle-unchecked-svg);
       }
 
       @include after {
-        @include color.text(active blue-france, (legacy:$legacy));
-        @include color.box-shadow(action-high blue-france, (legacy:$legacy), all-1-in);
+        @include color.text(active primary-blue, (legacy:$legacy));
+        @include color.box-shadow(action-high primary-blue, (legacy:$legacy), all-1-in);
         @include color.background(default grey, (legacy:$legacy));
       }
     }
 
     input[type="checkbox"] {
-      @include color.box-shadow(action-high blue-france, (legacy:$legacy), all-1-in);
+      @include color.box-shadow(action-high primary-blue, (legacy:$legacy), all-1-in);
 
       &:checked {
-        @include color.background(active blue-france, (legacy:$legacy));
+        @include color.background(active primary-blue, (legacy:$legacy));
 
         ~ #{ns(toggle__label)} {
           @include before {
-            @include color.data-uri-svg((border active blue-france) (border active blue-france), (legacy: $legacy), $toggle-checked-svg);
+            @include color.data-uri-svg((border active primary-blue) (border active primary-blue), (legacy: $legacy), $toggle-checked-svg);
           }
 
           @include after {
-            @include color.data-uri-svg(active blue-france, (legacy: $legacy), $toggle-svg);
+            @include color.data-uri-svg(active primary-blue, (legacy: $legacy), $toggle-svg);
           }
         }
       }
@@ -108,7 +108,7 @@
       &:checked {
         ~ #{ns(toggle__label)} {
           @include before {
-            @include color.data-uri-svg((border plain error) (active blue-france), (legacy: $legacy), $toggle-checked-svg);
+            @include color.data-uri-svg((border plain error) (active primary-blue), (legacy: $legacy), $toggle-checked-svg);
           }
         }
       }
@@ -134,7 +134,7 @@
       &:checked {
         ~ #{ns(toggle__label)} {
           @include before {
-            @include color.data-uri-svg((border plain success) (active blue-france), (legacy: $legacy), $toggle-checked-svg);
+            @include color.data-uri-svg((border plain success) (active primary-blue), (legacy: $legacy), $toggle-checked-svg);
           }
         }
       }

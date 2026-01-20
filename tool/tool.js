@@ -411,7 +411,7 @@ yargs
   )
   .command(
     'standalone',
-    'compilation pour la version standalone de FranceConnect',
+    'compilation pour la version standalone de LoginService',
     standaloneBuilder,
     standaloneHandler
   )

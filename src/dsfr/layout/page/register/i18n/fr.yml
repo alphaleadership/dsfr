@@ -10,8 +10,8 @@ steps:
   identity: Renseigner une identité
   address: Saisir des coordonnées
 connect:
-  title: Se créer un compte avec FranceConnect
-  desc: FranceConnect est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.
+  title: Se créer un compte avec LoginService
+  desc: LoginService est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.
 login:
   legend: Se créer un compte en choisissant un identifiant
   desc: Description — Lorem ipsum dolor sit amet, consectetur adipiscing elit.

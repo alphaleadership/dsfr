@@ -9,7 +9,7 @@
 @mixin _core-artwork-scheme($legacy: false) {
   #{selector.ns(artwork)} {
     &-decorative {
-      @include color.fill(artwork decorative blue-france, (legacy: $legacy));
+      @include color.fill(artwork decorative primary-blue, (legacy: $legacy));
     }
 
     &-minor {
@@ -17,7 +17,7 @@
     }
 
     &-major {
-      @include color.fill(artwork major blue-france, (legacy: $legacy));
+      @include color.fill(artwork major primary-blue, (legacy: $legacy));
     }
 
     &-background {

@@ -46,7 +46,7 @@
 
       a[href],
       button {
-        @include color.text(action-high blue-france, (legacy:$legacy));
+        @include color.text(action-high primary-blue, (legacy:$legacy));
       }
 
       button:disabled {

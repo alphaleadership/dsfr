@@ -116,7 +116,7 @@ Ne pas utiliser une couleur illustrative d’un indice autre que $main.
 :::fr-table[Titre du tableau]{valign=top multiline=true caption=false}
 |  Éléments | Indice thème clair | Indice thème sombre |
 |:-----|:-----|:-----|
-| **Icône `$artwork-minor-blue-france`** | Indice **main**<br> exemple : `$pink-tuile-main-556` | Indice **main**<br> exemple : `$pink-tuile-main-556` |
+| **Icône `$artwork-minor-primary-blue`** | Indice **main**<br> exemple : `$pink-tuile-main-556` | Indice **main**<br> exemple : `$pink-tuile-main-556` |
 :::
 
 Par ailleurs, certains éléments sont optionnels - voir [la structure du composant](#citation).

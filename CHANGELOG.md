@@ -43,7 +43,7 @@ Pour plus d’informations : [Voir la documentation](https://www.systeme-de-den.
 - Corrections mineures sur les images de la documentation
 
 
-#### 📝 docs: mise à jour de la liste des moyens de connexion de FranceConnect [(#1336)](https://github.com/dsfr-project/dsfr/pull/1336)
+#### 📝 docs: mise à jour de la liste des moyens de connexion de LoginService [(#1336)](https://github.com/dsfr-project/dsfr/pull/1336)
 
 
 #### 📝 docs(link): ajout du mot clé haut de page [(#1332)](https://github.com/dsfr-project/dsfr/pull/1332)
@@ -108,8 +108,8 @@ Met à jour les visuels sur les pages :
 - Les groupes de boutons sont maintenant présentés dans les exemples de code avec des ul/li plutôt que des div
 
 
-#### 🐛 fix(footer): met a jour le lien du footer service-public.gouv.fr [(#1295)](https://github.com/dsfr-project/dsfr/pull/1295)
-- Remplace le lien "service-public.fr" par "service-public.gouv.fr" dans le composant footer et les exemples utilisant le pied de page
+#### 🐛 fix(footer): met a jour le lien du footer  [(#1295)](https://github.com/dsfr-project/dsfr/pull/1295)
+- Remplace le lien "service-public.fr" par "" dans le composant footer et les exemples utilisant le pied de page
 
 
 
@@ -257,7 +257,7 @@ Ajout des pictogrammes :
   - médias
   - pictogramme
   - typographie
-- Correction du lien vers la documentation de FranceConnect
+- Correction du lien vers la documentation de LoginService
 - Ajout d'infos sur l'attribut `accept` dans la documentation de l'ajout de fichier
 
 
@@ -1192,9 +1192,9 @@ créer, par exemple, un système de den entièrement différent (d'où l'intér�
 
 
 #### 🐛 fix(connect): taille de la fonte adapatable [(#813)](https://github.com/dsfr-project/dsfr/pull/813)
-- Le bouton FranceConnect doit répondre aux critères d’accessibilité qui redéfinissent le letter-spacing et la taille de fonte.
+- Le bouton LoginService doit répondre aux critères d’accessibilité qui redéfinissent le letter-spacing et la taille de fonte.
   - Passage des valeurs de tailles et d'espacements en 'em' pour les rendre relatives à la taille de fonte du bouton
-  - Retrait du '+' de 'FranceConnect+' dans l'intitulé de `fr-connect__brand`. Celui-ci est désormais placé en contenu du pseudo-élément after du bouton
+  - Retrait du '+' de 'LoginService+' dans l'intitulé de `fr-connect__brand`. Celui-ci est désormais placé en contenu du pseudo-élément after du bouton
 
 
 #### 📝 doc(readme): correction du lien de la documentation des icônes [(#804)](https://github.com/dsfr-project/dsfr/pull/804)
@@ -1253,11 +1253,11 @@ créer, par exemple, un système de den entièrement différent (d'où l'intér�
 - ajoute un margin-top: -1.25rem (-20px) sur le fr-mega-menu__leader
 - passe le texte de description et le lien du fr-mega-menu__leader en taille sm
 - supprime la classe fr-mb-4v de la colonne entourant le fr-mega-menu__leader
-- le texte du bouton de navigation passe en $text-action-high-blue-france à l'ouverture
+- le texte du bouton de navigation passe en $text-action-high-primary-blue à l'ouverture
 
 
 #### 🐛 fix(unavailable): couleur de fond et image décorative [(#787)](https://github.com/dsfr-project/dsfr/pull/787)
-- change la couleur de fond de page pour du $background-alt-blue-france
+- change la couleur de fond de page pour du $background-alt-primary-blue
 - remplace l'image décorative par un SVG
 
 
@@ -1281,8 +1281,8 @@ créer, par exemple, un système de den entièrement différent (d'où l'intér�
 
 
 #### 🐛 fix(tag): token de couleur du tag selectionnable [(#780)](https://github.com/dsfr-project/dsfr/pull/780)
-- utilisation du token $text-inverted-blue-france sur la couleur du texte des tag selectionnable et supprimable à la place de $text-inverted-grey
-- remplacement du token de couleur de fond des tag selectionnable par $background-active-blue-france au lieu de $background-action-high-blue-france
+- utilisation du token $text-inverted-primary-blue sur la couleur du texte des tag selectionnable et supprimable à la place de $text-inverted-grey
+- remplacement du token de couleur de fond des tag selectionnable par $background-active-primary-blue au lieu de $background-action-high-primary-blue
 
 
 #### 🐛 fix(summary): alignement du titre du sommaire [(#779)](https://github.com/dsfr-project/dsfr/pull/779)
@@ -1325,7 +1325,7 @@ met à jour le lien vers la page "Typographie" du site de documentation.
 
 
 #### 🐛 fix(checkbox): met a jour le token de la coche [(#762)](https://github.com/dsfr-project/dsfr/pull/762)
-- passe la couleur de la coche en $text-inverted-blue-france
+- passe la couleur de la coche en $text-inverted-primary-blue
 
 
 #### 🐛 fix(login): correction espacements [(#759)](https://github.com/dsfr-project/dsfr/pull/759)
@@ -1629,7 +1629,7 @@ Ajouts des mêmes variations que la carte :
 
 #### ✨ feat(navigation, header, sidemenu): homogénéisation des espacements et indentation [(#678)](https://github.com/dsfr-project/dsfr/pull/678)
 - Uniformisation du menu latéral, navigation, et accordéon
-  - ajout d'un fond open-blue-france et du texte en blue-france sur les boutons d'ouverture en état ouvert
+  - ajout d'un fond open-primary-blue et du texte en primary-blue sur les boutons d'ouverture en état ouvert
   - ajout de marge pour indenter les sous menus
   - ajustement des espacements
 - Ajustement de la navigation du header en mobile
@@ -1728,7 +1728,7 @@ Ajoute dans la page d’exemple le déplacement du focus :
 
 #### 🐛 fix(sidemenu):  suppression variante et correctif style bouton mobile [(#660)](https://github.com/dsfr-project/dsfr/pull/660)
 - Suppression de la variante avec bordure
-- Corrige le style du bouton mobile en action-high-blue-france (cohérence navigation/accordion)
+- Corrige le style du bouton mobile en action-high-primary-blue (cohérence navigation/accordion)
 
 
 #### 🐛 fix(company): retrait des pluriels [(#659)](https://github.com/dsfr-project/dsfr/pull/659)
@@ -1870,8 +1870,8 @@ Le composant `Infobulle` (ou `bulle d’aide`, `aide contextuelle`) permet d’a
 
 #### 🐛 fix(accordion, transcription, translate, sidemenu): Ajustement sur l'état défaut et actif [(#564)](https://github.com/dsfr-project/dsfr/pull/564)
 Harmonisation avec la navigation sur Accordion, Sidemenu, Translate et Transcription :
-- Passage icône et intitulé en action-high-blue-france
-- Ajout background-open-blue-france sur le bouton lorsque l'élément est ouvert
+- Passage icône et intitulé en action-high-primary-blue
+- Ajout background-open-primary-blue sur le bouton lorsque l'élément est ouvert
 - Icône “arrow-down-s-ligne” (la même que sur navigation)
 - Accordion, Translate : Retrait changement de graisse (normal -> bold) à l'ouverture et graisse constante en medium
 
@@ -2277,7 +2277,7 @@ Depuis la version 109 de Firefox, l'icone date-picker est en double sur les cham
   - [x] Alertes - Alert
   - [x] Badge
   - [x] Bandeau d'information importante
-  - [x] Bouton FranceConnect
+  - [x] Bouton LoginService
   - [x] Champ de saisie - Input
   - [x] Citation - Quote
   - [x] Contenu médias - Responsive médias
@@ -2983,7 +2983,7 @@ Ajoute les tokens des familles de couleurs neutral, primary et accent sur artwor
 #### fix(follow): correction de la dépréciation pour être plus générique [(#257)](https://github.com/dsfr-project/dsfr/pull/257)
 
 
-#### fix(connect): libelle FranceConnect attaché [(#260)](https://github.com/dsfr-project/dsfr/pull/260)
+#### fix(connect): libelle LoginService attaché [(#260)](https://github.com/dsfr-project/dsfr/pull/260)
 
 
 
@@ -3058,7 +3058,7 @@ Ajoute les tokens des familles de couleurs neutral, primary et accent sur artwor
 #### feat(dependencies): mise a jour des dépendances node mineures [(#228)](https://github.com/dsfr-project/dsfr/pull/228)
 
 
-#### feat(connect): Ajout de la fonctionnalité FranceConnect [(#211)](https://github.com/dsfr-project/dsfr/pull/211)
+#### feat(connect): Ajout de la fonctionnalité LoginService [(#211)](https://github.com/dsfr-project/dsfr/pull/211)
 
 
 #### fix(toggle, modal): correction z-index de toggle [(#213)](https://github.com/dsfr-project/dsfr/pull/213)
@@ -3430,7 +3430,7 @@ Ajoute les tokens des familles de couleurs neutral, primary et accent sur artwor
 #### fix: bouton sidemenu display none / scheme package.yml / fr-input code inutile / table refactor et couleurs [(#100)](https://github.com/dsfr-project/dsfr/pull/100)
 
 
-#### fix(logo): correction blue-france & mourning [(#99)](https://github.com/dsfr-project/dsfr/pull/99)
+#### fix(logo): correction primary-blue & mourning [(#99)](https://github.com/dsfr-project/dsfr/pull/99)
 
 
 #### fix: correction du token art déprécié [(#98)](https://github.com/dsfr-project/dsfr/pull/98)

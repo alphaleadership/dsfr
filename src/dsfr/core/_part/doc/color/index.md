@@ -25,14 +25,14 @@ La nomenclature des tokens de décisions est la suivante :
 
 CONTEXTE - USAGE - VARIANTE - COULEUR
 
-Par exemple : BACKGROUND - ACTION - LOW - BLUE-FRANCE soit **`$background-action-low-blue-france`**
+Par exemple : BACKGROUND - ACTION - LOW - BLUE-FRANCE soit **`$background-action-low-primary-blue`**
 
 - Le contexte est choisi parmi les suivants : fond, bordure, texte (les icônes sont assimilées au texte quand elles y sont associées), et illustration
 - L’usage fait référence à la fonction signifiée par l’élément, que ce soit un potentiel (action), un état (actif, désactivé, erreur, succès, etc.) ou une hiérarchie (défaut, titre, libellé, contraste, etc.)
 - La variante (optionnel) nuance l’importance de l'élément lorsque c’est nécessaire : important (high) ou mineur (low).
 - La couleur indique quelle famille de couleurs est utilisée par le token : les neutres (nuances de gris), le bleu France, une des couleurs système.
 
-Chaque token fait référence à deux couleurs de la palette d’options : une pour le thème clair, et une pour le thème sombre. Il y a une unique paire de nuances pour chaque couleur. Dans notre exemple du token `$background-action-low-blue-france`, il s’agit du couple `$blue-france-925` et `$blue-france-125`.
+Chaque token fait référence à deux couleurs de la palette d’options : une pour le thème clair, et une pour le thème sombre. Il y a une unique paire de nuances pour chaque couleur. Dans notre exemple du token `$background-action-low-primary-blue`, il s’agit du couple `$primary-blue-925` et `$primary-blue-125`.
 
 [Arborescence de tous les tokens de décision (sur Figma)](https://www.figma.com/file/yo9dg7nZb69TAd2Hh9N1xK/Tokens-v2)
 
@@ -45,13 +45,13 @@ Chaque token fait référence à deux couleurs de la palette d’options : une p
 | Description de l’usage | Token | Thème clair | Thème sombre |
 | :----- | :-----| :-----| :----- |
 | Fond de blocs ou de sections<br> Exemple : pied de page | `$background-alt-grey` | `$grey-975` | `$grey-75` |
-| Fond de bloc de page aux couleurs de l’État<br> Exemple : lettre d’information et réseaux sociaux. | `$background-alt-blue-france` | `$blue-france-975` | `$blue-france-75` |
+| Fond de bloc de page aux couleurs de l’État<br> Exemple : lettre d’information et réseaux sociaux. | `$background-alt-primary-blue` | `$primary-blue-975` | `$primary-blue-75` |
 | Fond de composant contrastant<br> Exemples : mise en avant, champ de saisie | `$background-contrast-grey` | `$grey-950` | `$grey-100` |
 | Fond de composant en relief<br> Exemples : en-tête, menu déroulant | `$background-elevated-grey` | `$grey-1000` | `$grey-75` |
-| Fond de composant cliquable important et portant l’identité de l’État<br> Exemple : bouton primaire | `$background-action-high-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
-| Fond de composant cliquable mineur et portant l’identité de l’État<br> Exemple : tag cliquable | `$background-action-low-blue-france` | `$blue-france-925` | `$blue-france-125` |
-| Fond de composant actif et portant l’identité de l’État<br> Exemple : pagination | `$background-active-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
-| Fond de composant ouvert et portant l’identité de l’État<br> Exemple : élément de navigation | `$background-open-blue-france` | `$blue-france-925` | `$blue-france-125` |
+| Fond de composant cliquable important et portant l’identité de l’État<br> Exemple : bouton primaire | `$background-action-high-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
+| Fond de composant cliquable mineur et portant l’identité de l’État<br> Exemple : tag cliquable | `$background-action-low-primary-blue` | `$primary-blue-925` | `$primary-blue-125` |
+| Fond de composant actif et portant l’identité de l’État<br> Exemple : pagination | `$background-active-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
+| Fond de composant ouvert et portant l’identité de l’État<br> Exemple : élément de navigation | `$background-open-primary-blue` | `$primary-blue-925` | `$primary-blue-125` |
 | Fond de composant désactivé<br> Exemples : boutons, tag | `$background-disabled-grey` | `$grey-925` | `$grey-125` |
 | Fond de composant en état d’erreur<br> Exemple : alerte | `$background-flat-error` | `$error-425` | `$error-625` |
 | Fond de composant en état d’avertissement<br> Exemple : alerte | `$background-flat-warning` | `$warning-425` | `$warning-625` |
@@ -71,15 +71,15 @@ Chaque token fait référence à deux couleurs de la palette d’options : une p
 | Description de l’usage | Token | Thème clair | Thème sombre |
 | :----- | :----- | :----- | :----- |
 | Titre ou élément équivalent<br> Exemples : titres éditoriaux, titre de tableau | `$text-title-grey` | `$grey-50` | `$grey-1000` |
-| Titre portant l’identité de l’État | `$text-title-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
+| Titre portant l’identité de l’État | `$text-title-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
 | Corps de texte | `$text-default-grey` | `$grey-200` | `$grey-850` |
 | Texte de mentions ou de détail | `$text-mention-grey` | `$grey-425` | `$grey-625` |
 | Texte de libelléExemple : éléments de formulaire | `$text-label-grey` | `$grey-50` | `$grey-1000` |
-| Texte cliquable important et portant l’identité de l’État<br> Exemple : bouton secondaire | `$text-action-high-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
+| Texte cliquable important et portant l’identité de l’État<br> Exemple : bouton secondaire | `$text-action-high-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
 | Texte cliquable importantExemple : accordéon, élément de navigation | `$text-action-high-grey` | `$grey-50` | `$grey-1000` |
 | Texte ou icône contrastant en nuances de gris<br> Exemple : alerte | `$text-inverted-grey` | `$grey-1000` | `$grey-50` |
-| Texte ou icône contrastant portant l’identité de l’État<br> Exemples : bouton primaire, pagination, tag | `$text-inverted-blue-france` | `$blue-france-975` | `$blue-france-113` |
-| Texte actif portant l’identité de l’État<br> Exemples : élément de navigation, interrupteur | `$text-active-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
+| Texte ou icône contrastant portant l’identité de l’État<br> Exemples : bouton primaire, pagination, tag | `$text-inverted-primary-blue` | `$primary-blue-975` | `$primary-blue-113` |
+| Texte actif portant l’identité de l’État<br> Exemples : élément de navigation, interrupteur | `$text-active-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
 | Texte actif neutre<br> Exemple : fil d’Ariane | `$text-active-grey` | `$grey-50` | `$grey-1000` |
 | Texte désactivé | `$text-disabled-grey` | `$grey-625` | `$grey-425` |
 | Texte ou icône en état d’erreur<br> Exemples : champ de saisie, élément de formulaire | `$text-default-error` | `$error-425` | `$error-625` |
@@ -93,8 +93,8 @@ Chaque token fait référence à deux couleurs de la palette d’options : une p
 
 | Description de l’usage | Token | Thème clair | Thème sombre |
 | :----- | :----- | :----- | :----- |
-| Couleur dominante d’illustration (60%)<br> Exemple : illustration des options de paramètres d’affichage | `$artwork-major-blue-france` | `$blue-france-sun-113` | `$blue-france-625` |
-| Icône portant l’identité de l’État ou couleur mineure d’illustration (30%)<br> Exemple : citation | `$artwork-minor-blue-france` | `$blue-france-main-525` | `$blue-france-main-525` |
+| Couleur dominante d’illustration (60%)<br> Exemple : illustration des options de paramètres d’affichage | `$artwork-major-primary-blue` | `$primary-blue-sun-113` | `$primary-blue-625` |
+| Icône portant l’identité de l’État ou couleur mineure d’illustration (30%)<br> Exemple : citation | `$artwork-minor-primary-blue` | `$primary-blue-main-525` | `$primary-blue-main-525` |
 
 :::
 

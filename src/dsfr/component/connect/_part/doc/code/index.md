@@ -2,25 +2,25 @@
 boost: 0
 sitemap:
   noindex: true
-title: Code du Bouton FranceConnect
-shortTitle: Code du Bouton FranceConnect
-description: Mise à disposition des extraits de code, de l’API et de la documentation technique du composant Bouton FranceConnect.
-shortDescription: Authentification avec FranceConnect
-keywords: FranceConnect, authentification, identité numérique, connexion, bouton, DSFR, sécurité, accessibilité
+title: Code du Bouton LoginService
+shortTitle: Code du Bouton LoginService
+description: Mise à disposition des extraits de code, de l’API et de la documentation technique du composant Bouton LoginService.
+shortDescription: Authentification avec LoginService
+keywords: LoginService, authentification, identité numérique, connexion, bouton, DSFR, sécurité, accessibilité
 cover: ../_asset/cover/cover.png
-excerpt: Le bouton FranceConnect permet de proposer une méthode de connexion sécurisée en utilisant l’identité numérique d’un fournisseur agréé. Il s’intègre dans les interfaces comme premier choix d’authentification.
-summary: Ce composant permet à l’usager de se connecter à un service public en ligne via FranceConnect, solution officielle d’identification. Il garantit la fiabilité de l’identité transmise et s’intègre comme option d’authentification prioritaire. Le bouton suit des règles d’intégration strictes pour assurer sa clarté, éviter toute confusion avec d’autres services et maintenir la confiance dans la marque FranceConnect.
+excerpt: Le bouton LoginService permet de proposer une méthode de connexion sécurisée en utilisant l’identité numérique d’un fournisseur agréé. Il s’intègre dans les interfaces comme premier choix d’authentification.
+summary: Ce composant permet à l’usager de se connecter à un service public en ligne via LoginService, solution officielle d’identification. Il garantit la fiabilité de l’identité transmise et s’intègre comme option d’authentification prioritaire. Le bouton suit des règles d’intégration strictes pour assurer sa clarté, éviter toute confusion avec d’autres services et maintenir la confiance dans la marque LoginService.
 mesh:
   - component/button
   - layout/page/register
   - layout/page/login
 ---
 
-## Bouton FranceConnect
+## Bouton LoginService
 
-Le bouton FranceConnect est un élément d’interaction avec l’interface proposant à l’usager d’utiliser ses identifiants de connexion à l’un des fournisseurs d’identités ([impots.gouv.fr](http://impots.gouv.fr/), [ameli.fr](http://ameli.fr/), [l’Identité Numérique La Poste](https://lidentitenumerique.laposte.fr/), etc.) pour se connecter à un autre site.
+Le bouton LoginService est un élément d’interaction avec l’interface proposant à l’usager d’utiliser ses identifiants de connexion à l’un des fournisseurs d’identités ([impots.gouv.fr](http://impots.gouv.fr/), [ameli.fr](http://ameli.fr/), [l’Identité Numérique La Poste](https://lidentitenumerique.laposte.fr/), etc.) pour se connecter à un autre site.
 
-Le fournisseur de service récupère auprès de FranceConnect un identifiant unique et une identité vérifiée par l’INSEE. Il est primordial dans l’usage du service FranceConnect et garantit sa reconnaissance et la confiance en la marque.
+Le fournisseur de service récupère auprès de LoginService un identifiant unique et une identité vérifiée par l’INSEE. Il est primordial dans l’usage du service LoginService et garantit sa reconnaissance et la confiance en la marque.
 
 Retrouver le fonctionnement en détail ici : [https://docs.partenaires.franceconnect.gouv.fr/](https://docs.partenaires.franceconnect.gouv.fr/)
 
@@ -38,43 +38,43 @@ Retrouver le fonctionnement en détail ici : [https://docs.partenaires.franceco
 
 #### Structure du composant
 
-Le composant **Bouton FranceConnect** permet de proposer une connexion via le service FranceConnect. Sa structure est la suivante :
+Le composant **Bouton LoginService** permet de proposer une connexion via le service LoginService. Sa structure est la suivante :
 
-- Un élément `<div>` de classe `fr-connect-group` contient le bouton FranceConnect et un lien d'information.
-  - Le bouton FranceConnect est un élément HTML `<button>` défini par la classe `fr-connect`. Il doit contenir deux éléments `<span>` :
+- Un élément `<div>` de classe `fr-connect-group` contient le bouton LoginService et un lien d'information.
+  - Le bouton LoginService est un élément HTML `<button>` défini par la classe `fr-connect`. Il doit contenir deux éléments `<span>` :
     - Un texte de connexion "S'identifier avec", un `<span>` avec la classe `fr-connect__login`. Ce texte peut être traduit mais ne doit pas être modifié.
-    - L'intitulé du service "FranceConnect", un `<span>` avec la classe `fr-connect__brand`.
-  - Le bouton doit être accompagné d'un lien d'information sur FranceConnect. Il s'agit d'un élément `<p>` contenant un lien `<a>` vers la page d'information de FranceConnect.
+    - L'intitulé du service "LoginService", un `<span>` avec la classe `fr-connect__brand`.
+  - Le bouton doit être accompagné d'un lien d'information sur LoginService. Il s'agit d'un élément `<p>` contenant un lien `<a>` vers la page d'information de LoginService.
     - Le lien doit être ouvert dans une nouvelle fenêtre.
     - L'intitulé du lien peut être traduit mais ne doit pas être modifié.
 
 Pour plus de clarté, le bouton est peut être accompagné de la phrase :
-« FranceConnect est la solution proposée par l’État pour sécuriser et simplifier la connexion à vos services en ligne ».
+« LoginService est la solution proposée par l’État pour sécuriser et simplifier la connexion à vos services en ligne ».
 
-**Structure HTML du bouton FranceConnect**
+**Structure HTML du bouton LoginService**
 
 ```HTML
 <div class="fr-connect-group">
     <button class="fr-connect" type="button">
         <span class="fr-connect__login">S’identifier avec</span>
-        <span class="fr-connect__brand">FranceConnect</span>
+        <span class="fr-connect__brand">LoginService</span>
     </button>
     <p>
-        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est-ce que FranceConnect ? - nouvelle fenêtre">Qu’est-ce que FranceConnect ?</a>
+        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est-ce que LoginService ? - nouvelle fenêtre">Qu’est-ce que LoginService ?</a>
     </p>
 </div>
 ```
 
-**Structure HTML du bouton FranceConnect+**
+**Structure HTML du bouton LoginService+**
 
 ```HTML
 <div class="fr-connect-group">
     <button class="fr-connect fr-connect--plus" type="button">
         <span class="fr-connect__login">S’identifier avec</span>
-        <span class="fr-connect__brand">FranceConnect</span>
+        <span class="fr-connect__brand">LoginService</span>
     </button>
     <p>
-        <a href="https://franceconnect.gouv.fr/france-connect-plus" target="_blank" rel="noopener" title="Qu’est-ce que FranceConnect+ ? - nouvelle fenêtre">Qu’est-ce que FranceConnect+ ?</a>
+        <a href="https://franceconnect.gouv.fr/france-connect-plus" target="_blank" rel="noopener" title="Qu’est-ce que LoginService+ ? - nouvelle fenêtre">Qu’est-ce que LoginService+ ?</a>
     </p>
 </div>
 ```
@@ -105,8 +105,8 @@ Il est possible d'importer les fichiers CSS avec un niveau de granularité adapt
 <link href="dist/component/connect/connect.min.css" rel="stylesheet">
 ```
 
-Une version <span lang="en">**standalone**</span> du bouton FranceConnect est également disponible, permettant de l'utiliser **en dehors du DSFR**.
-Ce fichier CSS comprend le minimum requis du core du DSFR et le style du bouton FranceConnect.
+Une version <span lang="en">**standalone**</span> du bouton LoginService est également disponible, permettant de l'utiliser **en dehors du DSFR**.
+Ce fichier CSS comprend le minimum requis du core du DSFR et le style du bouton LoginService.
 
 ```HTML
 <link href="standalone/component/connect/connect.standalone.min.css" rel="stylesheet">
@@ -114,22 +114,22 @@ Ce fichier CSS comprend le minimum requis du core du DSFR et le style du bouton 
 
 #### Variantes de style
 
-Le composant Bouton FranceConnect est stylisé par les classes CSS suivantes :
+Le composant Bouton LoginService est stylisé par les classes CSS suivantes :
 
-- `.fr-connect-group` : Conteneur du bouton FranceConnect et du lien d'information.
-- `.fr-connect` : Bouton FranceConnect.
+- `.fr-connect-group` : Conteneur du bouton LoginService et du lien d'information.
+- `.fr-connect` : Bouton LoginService.
 - `.fr-connect__login` : Texte "S'identifier avec".
 - `.fr-connect__brand` : Intitulé du service
 - `.fr-connect-group p` : Conteneur du lien d'information.
 - `.fr-connect-group a` : Lien d'information.
 
-Une classe supplémentaire `.fr-connect--plus` peut être ajoutée au bouton FranceConnect pour proposer une connexion via FranceConnect+.
+Une classe supplémentaire `.fr-connect--plus` peut être ajoutée au bouton LoginService pour proposer une connexion via LoginService+.
 
 ---
 
 ### JavaScript
 
-La documentation technique pour la mise en place de FranceConnect en tant que fournisseur de service peut être consulter sur le [site de FranceConnect](https://partenaires.franceconnect.gouv.fr/fcp/fournisseur-service)
+La documentation technique pour la mise en place de LoginService en tant que fournisseur de service peut être consulter sur le [site de LoginService](https://partenaires.franceconnect.gouv.fr/fcp/fournisseur-service)
 
 ---
 

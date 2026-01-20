@@ -86,7 +86,7 @@ Ne pas utiliser une couleur illustrative ou des indices autre que ceux autorisé
 :::fr-table[Titre du tableau]{valign=top multiline=true caption=false}
 |  Éléments | Indice thème clair | Indice thème sombre |
 |:-----|:-----|:-----|
-| **Bordure `$border-default-blue-france`** | Indice **main**<br> exemple : `$green-emeraude-main-632` | Indice **main**<br> exemple : `$green-emeraude-main-632` |
+| **Bordure `$border-default-primary-blue`** | Indice **main**<br> exemple : `$green-emeraude-main-632` | Indice **main**<br> exemple : `$green-emeraude-main-632` |
 | **Fond `$background-contrast-neutral`**| Indice **950**<br> exemple : `$green-emeraude-950` | Indice **100**<br> exemple : `$green-emeraude-100` |
 :::
 

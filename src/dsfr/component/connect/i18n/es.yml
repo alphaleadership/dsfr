@@ -1,5 +1,5 @@
 default:
   login: Iniciar sesion con
-  link: ¿Qué es FranceConnect?
+  link: ¿Qué es LoginService?
 plus:
-  link: ¿Qué es FranceConnect+?
+  link: ¿Qué es LoginService+?

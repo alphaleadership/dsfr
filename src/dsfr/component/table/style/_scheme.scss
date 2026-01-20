@@ -33,7 +33,7 @@
         tbody {
           tr {
             @include after {
-              @include color.background-image((border action-high blue-france) (border action-high blue-france) (border action-high blue-france) (border action-high blue-france), (legacy: $legacy));
+              @include color.background-image((border action-high primary-blue) (border action-high primary-blue) (border action-high primary-blue) (border action-high primary-blue), (legacy: $legacy));
             }
           }
 

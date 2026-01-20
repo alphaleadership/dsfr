@@ -61,15 +61,15 @@
 
               th,
               td {
-                border-top: 2px solid #{color.$blue-france};
-                border-bottom: 2px solid #{color.$blue-france};
+                border-top: 2px solid #{color.$primary-blue};
+                border-bottom: 2px solid #{color.$primary-blue};
 
                 &:first-child {
-                  border-left: 2px solid #{color.$blue-france};
+                  border-left: 2px solid #{color.$primary-blue};
                 }
 
                 &:last-child {
-                  border-right: 2px solid #{color.$blue-france};
+                  border-right: 2px solid #{color.$primary-blue};
                 }
               }
             }

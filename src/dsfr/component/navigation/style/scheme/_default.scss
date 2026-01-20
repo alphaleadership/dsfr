@@ -14,17 +14,17 @@
       @include color.text(action-high grey, (legacy: $legacy));
 
       @include selector.current {
-        @include color.text(active blue-france, (legacy: $legacy));
+        @include color.text(active primary-blue, (legacy: $legacy));
         @include before {
-          @include color.background(active blue-france, (legacy: $legacy));
+          @include color.background(active primary-blue, (legacy: $legacy));
         }
       }
     }
 
     &__btn {
       &[aria-expanded="true"] {
-        @include color.background(open blue-france, (legacy: $legacy));
-        @include color.text(action-high blue-france, (legacy: $legacy));
+        @include color.background(open primary-blue, (legacy: $legacy));
+        @include color.text(action-high primary-blue, (legacy: $legacy));
 
         @include disabled.selector {
           @include color.text(disabled grey, (legacy: $legacy));

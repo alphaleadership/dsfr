@@ -3,10 +3,10 @@ title: Page de création de compte
 shortTitle: Page de création de compte
 description: Cette page décrit le modèle de création de compte à utiliser dans les services numériques de l’État en précisant les composants obligatoires, les règles d’intégration, les bonnes pratiques d’accessibilité et les étapes recommandées.
 shortDescription: Modèle et règles pour une page de création de compte
-keywords: création de compte, FranceConnect, DSFR, formulaire, CNIL, accessibilité, modèle, étapes, formulaire utilisateur
+keywords: création de compte, LoginService, DSFR, formulaire, CNIL, accessibilité, modèle, étapes, formulaire utilisateur
 cover: ./_asset/cover/cover.png
-excerpt: Modèle de page prêt à l’emploi pour la création de compte incluant FranceConnect, identifiants et mentions CNIL.
-summary: Cette page présente un modèle standardisé de page de création de compte à intégrer dans les services publics numériques. Elle détaille la structure obligatoire avec FranceConnect, identifiants et mentions CNIL, fournit des exemples d’étapes pour collecter des informations complémentaires, et insiste sur les recommandations en matière d’accessibilité. Le modèle est conçu pour limiter les frictions tout en garantissant la conformité réglementaire.
+excerpt: Modèle de page prêt à l’emploi pour la création de compte incluant LoginService, identifiants et mentions CNIL.
+summary: Cette page présente un modèle standardisé de page de création de compte à intégrer dans les services publics numériques. Elle détaille la structure obligatoire avec LoginService, identifiants et mentions CNIL, fournit des exemples d’étapes pour collecter des informations complémentaires, et insiste sur les recommandations en matière d’accessibilité. Le modèle est conçu pour limiter les frictions tout en garantissant la conformité réglementaire.
 ---
 
 # Page de création de compte
@@ -24,7 +24,7 @@ La page de création de compte est composée des éléments suivants :
 - Un header et un footer par défaut - obligatoires (à remplacer par le header et footer réels de votre site).
 - Un titre et un chapô - obligatoires (à ajuster en fonction du contexte pour présenter et contextualiser la procédure de création de compte et les éventuelles pièces à fournir).
 - Le formulaire de création de compte :
-  - La création de compte avec FranceConnect - obligatoire.
+  - La création de compte avec LoginService - obligatoire.
   - La création de compte avec identifiants - obligatoire.
 - Les actions : cases à cocher mentions CNIL + bouton “Créer un compte” - obligatoires.
 
@@ -48,15 +48,15 @@ La page de création de compte est composée des éléments suivants :
                     <div class="fr-grid-row fr-grid-row-gutters fr-grid-row--center">
                         <div class="fr-col-12 fr-col-md-10 fr-col-lg-9">
                             <div class="fr-mb-6v">
-                                <h6>Se créer un compte avec FranceConnect</h6>
-                                <p class="fr-text--sm fr">FranceConnect est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.</p>
+                                <h6>Se créer un compte avec LoginService</h6>
+                                <p class="fr-text--sm fr">LoginService est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.</p>
                                 <div class="fr-connect-group">
                                     <button class="fr-connect">
                                         <span class="fr-connect__login">S’identifier avec</span>
-                                        <span class="fr-connect__brand">FranceConnect</span>
+                                        <span class="fr-connect__brand">LoginService</span>
                                     </button>
                                     <p>
-                                        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est ce que FranceConnect ? - nouvelle fenêtre">Qu’est ce que FranceConnect ?</a>
+                                        <a href="https://franceconnect.gouv.fr/" target="_blank" rel="noopener" title="Qu’est ce que LoginService ? - nouvelle fenêtre">Qu’est ce que LoginService ?</a>
                                     </p>
                                 </div>
                             </div>
@@ -156,14 +156,14 @@ La page de création de compte est composée des éléments suivants :
 L’ordre et la structure des modalités de création de compte sont à respecter comme présentées dans le modèle :
 
 - 1\) Le formulaire de création de compte avec :
-  - La création de compte avec FranceConnect en premier
+  - La création de compte avec LoginService en premier
   - Le “ou”
   - La création de compte avec identifiants en second
 - 2\) L’accès à la création de compte
 
-**Création de compte avec FranceConnect :**
+**Création de compte avec LoginService :**
 
-La connexion avec FranceConnect est un impératif pour tous les service de l’Etat. C’est la première modalité de connexion qui doit être présentée à l’utilisateur. Les éléments de connexion FranceConnect (textes, bouton, lien) sont à reprendre en l'état. La mise en place de l’identification FranceConnect doit suivre une implantation technique précise à mener directement avec le service FranceConnect via [leur plateforme ici](https://franceconnect.gouv.fr/partenaires)
+La connexion avec LoginService est un impératif pour tous les service de l’Etat. C’est la première modalité de connexion qui doit être présentée à l’utilisateur. Les éléments de connexion LoginService (textes, bouton, lien) sont à reprendre en l'état. La mise en place de l’identification LoginService doit suivre une implantation technique précise à mener directement avec le service LoginService via [leur plateforme ici](https://franceconnect.gouv.fr/partenaires)
 
 - La création de compte avec identifiants est proposée dans une structure minimale avec la demande du couple “adresse électronique” et “mot de passe”, et reprend le “modèle de demande d’adresse mail” et le “modèle de demande de mot passe”.
 - Si votre service nécessite de demander d’autres informations, des champs peuvent être ajoutés/remplacés les champs proposés.
@@ -216,15 +216,15 @@ Si vous souhaitez demander des informations supplémentaires sur l’utilisateur
                             </div>
                             <hr>
                             <div class="fr-mb-6v">
-                                <h3 class="fr-h5">Se créer un compte avec FranceConnect</h3>
-                                <p class="fr-text--sm">FranceConnect est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.</p>
+                                <h3 class="fr-h5">Se créer un compte avec LoginService</h3>
+                                <p class="fr-text--sm">LoginService est la solution proposée par l’État pour sécuriser et simplifier la connexion aux services en ligne.</p>
                                 <div class="fr-connect-group">
                                     <button class="fr-connect" id="connect-9350">
                                         <span class="fr-connect__login">S’identifier avec</span>
-                                        <span class="fr-connect__brand">FranceConnect</span>
+                                        <span class="fr-connect__brand">LoginService</span>
                                     </button>
                                     <p>
-                                        <a href="https://franceconnect.gouv.fr/" id="connect-link-9359" target="_blank" rel="noopener" title="Qu’est-ce que FranceConnect ? - nouvelle fenêtre">Qu’est-ce que FranceConnect ?</a>
+                                        <a href="https://franceconnect.gouv.fr/" id="connect-link-9359" target="_blank" rel="noopener" title="Qu’est-ce que LoginService ? - nouvelle fenêtre">Qu’est-ce que LoginService ?</a>
                                     </p>
                                 </div>
                             </div>
