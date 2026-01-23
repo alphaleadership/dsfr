@@ -81,4 +81,3 @@ api.segmented = {
 
 api.internals.register(api.segmented.SegmentedSelector.SEGMENTED, api.segmented.Segmented);
 api.internals.register(api.segmented.SegmentedSelector.SEGMENTED_ELEMENT, api.segmented.SegmentedElement);
-//# sourceMappingURL=segmented.module.js.map

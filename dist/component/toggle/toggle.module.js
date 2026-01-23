@@ -32,7 +32,7 @@ class ToggleStatusLabel extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.asn(super.proxy, {
+    return Object.assign(super.proxy, {
       update: scope.update.bind(scope)
     });
   }
@@ -74,4 +74,3 @@ api.toggle = {
 };
 
 api.internals.register(api.toggle.ToggleSelector.STATUS_LABEL, api.toggle.ToggleStatusLabel);
-//# sourceMappingURL=toggle.module.js.map

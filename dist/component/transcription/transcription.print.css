@@ -5,11 +5,9 @@
   .fr-transcription__btn {
     display: none;
   }
-
   .fr-transcription__footer {
     display: none;
   }
-
   .fr-transcription .fr-modal:not(.fr-modal--opened) {
     display: none;
   }

@@ -5,7 +5,6 @@
   .fr-range-group::before {
     background-image: none !important;
   }
-
   .fr-range[data-fr-js-range]::after {
     background-color: transparent !important;
     box-shadow: none !important;

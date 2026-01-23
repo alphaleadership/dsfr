@@ -479,7 +479,7 @@ class RangeInput extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
+    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
   }
 
   _enablePointer (pointerId) {
@@ -615,4 +615,3 @@ api.internals.register(api.range.RangeSelector.RANGE_INPUT2, api.range.RangeInpu
 api.internals.register(api.range.RangeSelector.RANGE_OUTPUT, api.range.RangeOutput);
 api.internals.register(api.range.RangeSelector.RANGE_MIN, api.range.RangeLimit);
 api.internals.register(api.range.RangeSelector.RANGE_MAX, api.range.RangeLimit);
-//# sourceMappingURL=range.module.js.map

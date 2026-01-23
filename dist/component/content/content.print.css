@@ -6,15 +6,12 @@
     font-size: 1rem;
     line-height: 1.5rem;
   }
-
   .fr-content-media__caption .fr-link {
     font-size: 1rem;
     line-height: 1.5rem;
     padding: 0 0;
   }
-
-  .fr-content-media__caption .fr-link::before,
-  .fr-content-media__caption .fr-link::after {
+  .fr-content-media__caption .fr-link::before, .fr-content-media__caption .fr-link::after {
     --icon-size: 1rem;
   }
 }

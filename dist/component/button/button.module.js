@@ -20,4 +20,3 @@ api.button = {
 
 api.internals.register(api.button.ButtonSelector.EQUISIZED_BUTTON, api.core.Equisized);
 api.internals.register(api.button.ButtonSelector.EQUISIZED_GROUP, api.core.EquisizedsGroup);
-//# sourceMappingURL=button.module.js.map

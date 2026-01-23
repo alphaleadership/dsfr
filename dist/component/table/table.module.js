@@ -196,4 +196,3 @@ api.internals.register(api.table.TableSelector.TABLE_WRAPPER, api.table.TableWra
 api.internals.register(api.table.TableSelector.ELEMENT, api.table.TableElement);
 api.internals.register(api.table.TableSelector.CAPTION, api.table.TableCaption);
 api.internals.register(api.table.TableSelector.ROW, api.table.TableRow);
-//# sourceMappingURL=table.module.js.map

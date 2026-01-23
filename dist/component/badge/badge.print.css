@@ -5,7 +5,6 @@
   .fr-badge {
     border: solid 1px currentColor;
   }
-
   .fr-badge::before {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;

@@ -2,7 +2,6 @@
  * DSFR v1.14.3 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md | restricted use (see terms and conditions)
  */
 @charset "UTF-8";
-
 /* ¯¯¯¯¯¯¯¯¯ *\
   CONNECT
 \* ˍˍˍˍˍˍˍˍˍ */
@@ -14,27 +13,22 @@
   align-items: flex-start;
   justify-content: center;
   margin-bottom: 0.75rem;
-
   --underline-img: none;
   --hover-tint: var(--hover);
   --active-tint: var(--active);
   --external-link-content: none;
-  background-color: var(--background-action-high-blue-france);
-
+  background-color: var(--background-action-high-primary-blue);
   --idle: transparent;
-  --hover: var(--background-action-high-blue-france-hover);
-  --active: var(--background-action-high-blue-france-active);
-  color: var(--text-inverted-blue-france);
+  --hover: var(--background-action-high-primary-blue-hover);
+  --active: var(--background-action-high-primary-blue-active);
+  color: var(--text-inverted-primary-blue);
 }
-
 .fr-connect:hover {
   background-color: var(--hover-tint);
 }
-
 .fr-connect:active {
   background-color: var(--active-tint);
 }
-
 .fr-connect::before {
   content: "";
   display: block;
@@ -50,18 +44,14 @@
   background-position: 50% 50%;
   background-size: 2.5em 3em;
 }
-
-.fr-connect__login,
-.fr-connect__brand {
+.fr-connect__login, .fr-connect__brand {
   line-height: 1;
   z-index: 1;
   white-space: nowrap;
 }
-
 .fr-connect__login {
   font-size: 1.0625em;
 }
-
 .fr-connect__brand {
   font-weight: bold;
   font-size: 1.125em;
@@ -70,7 +60,6 @@
 .fr-connect--plus {
   padding-right: 3em;
 }
-
 .fr-connect--plus::after {
   content: "+";
   display: block;
@@ -86,23 +75,18 @@
 .fr-connect-group {
   --text-spacing: 0 0 1rem 0;
 }
-
 .fr-connect-group p {
   font-size: 0.75rem;
   line-height: 1.25rem;
   color: var(--text-mention-grey);
 }
-
 .fr-connect-group .fr-connect + p a {
   font-size: 0.875rem;
   line-height: 1.5rem;
-  color: var(--text-action-high-blue-france);
+  color: var(--text-action-high-primary-blue);
 }
-
-.fr-connect:disabled,
-a.fr-connect:not([href]) {
+.fr-connect:disabled, a.fr-connect:not([href]) {
   background-color: var(--background-disabled-grey);
-
   --idle: transparent;
   --hover: var(--background-disabled-grey-hover);
   --active: var(--background-disabled-grey-active);
@@ -110,60 +94,48 @@ a.fr-connect:not([href]) {
 }
 @media (min-width: 36em) {
   /*! media sm */
-
   /*! media sm */
 }
 @media (min-width: 48em) {
   /*! media md */
-
   /*! media md */
 }
 @media (min-width: 62em) {
   /*! media lg */
-
   /*! media lg */
 }
 @media (min-width: 78em) {
   /*! media xl */
-
   /*! media xl */
 }
 @media (-ms-high-contrast: active), (forced-colors: active) {
   .fr-connect {
     border: 1px solid;
   }
-
-  .fr-connect__login,
-  .fr-connect__brand {
+  .fr-connect__login, .fr-connect__brand {
     line-height: 1.1;
   }
-
   .fr-connect--plus::after {
     forced-color-adjust: none;
     color: buttontext;
   }
-
   .fr-connect-group .fr-connect + p a {
     text-decoration: underline;
     text-underline-offset: 5px;
   }
 }
-@media screen and (min-width: 0\0) and (min-resolution: 72dpi) {
+@media screen and (min-width: 0\0 ) and (min-resolution: 72dpi) {
   .fr-connect {
     background-color: #000091;
     color: #f5f5fe;
   }
-
-  .fr-connect:disabled,
-  a.fr-connect:not([href]) {
+  .fr-connect:disabled, a.fr-connect:not([href]) {
     background-color: #e5e5e5;
     color: #929292;
   }
-
   .fr-connect-group .fr-connect + p a {
     color: #000091;
   }
-
   .fr-connect-group p {
     color: #666;
   }
@@ -173,12 +145,10 @@ a.fr-connect:not([href]) {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-
   .fr-connect-group p {
     font-size: 1rem;
     line-height: 1.5rem;
   }
-
   .fr-connect-group .fr-connect + p a {
     font-size: 1rem;
     line-height: 1.5rem;

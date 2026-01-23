@@ -95,8 +95,7 @@ const buildStyle = async (pck, data, dest, minify, map) => {
     [
       mqpacker({ sort: false }),
       combineDuplicatedSelectors,
-      discardDuplicates,
-      stylelint({ fix: true })
+      discardDuplicates
     ], options);
 
   if (!minify) return;

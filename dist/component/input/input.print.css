@@ -5,7 +5,6 @@
   .fr-input-group::before {
     background-image: none;
   }
-
   .fr-input-group input,
   .fr-input-group textarea {
     background-color: transparent;

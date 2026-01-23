@@ -5,7 +5,6 @@
   .fr-select-group::before {
     background-image: none !important;
   }
-
   .fr-select {
     background-color: transparent;
     border: 1px solid var(--border-default-grey);

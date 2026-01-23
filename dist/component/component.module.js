@@ -229,7 +229,7 @@ class Breadcrumb extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.asn(super.proxy, {
+    return Object.assign(super.proxy, {
       focus: scope.focus.bind(scope),
       disclose: scope.collapse.disclose.bind(scope.collapse)
     });
@@ -509,7 +509,7 @@ class ToggleStatusLabel extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.asn(super.proxy, {
+    return Object.assign(super.proxy, {
       update: scope.update.bind(scope)
     });
   }
@@ -2323,7 +2323,7 @@ class RangeInput extends api.core.Instance {
       }
     };
 
-    return api.internals.property.completeAsn(super.proxy, proxyAccessors);
+    return api.internals.property.completeAssign(super.proxy, proxyAccessors);
   }
 
   _enablePointer (pointerId) {
@@ -2583,7 +2583,7 @@ api.header = {
   HeaderLinks: HeaderLinks,
   HeaderModal: HeaderModal,
   HeaderSelector: HeaderSelector,
-  doc: 'https://www.systeme-de-den.gouv.fr/version-courante/fr/composants/en-tete'
+  doc: 'https://www.systeme-de-design.gouv.fr/version-courante/fr/composants/en-tete'
 };
 
 api.internals.register(api.header.HeaderSelector.TOOLS_LINKS, api.header.HeaderLinks);
@@ -2839,4 +2839,3 @@ api.internals.register(api.table.TableSelector.TABLE_WRAPPER, api.table.TableWra
 api.internals.register(api.table.TableSelector.ELEMENT, api.table.TableElement);
 api.internals.register(api.table.TableSelector.CAPTION, api.table.TableCaption);
 api.internals.register(api.table.TableSelector.ROW, api.table.TableRow);
-//# sourceMappingURL=component.module.js.map

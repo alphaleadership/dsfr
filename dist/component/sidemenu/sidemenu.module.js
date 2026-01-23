@@ -49,4 +49,3 @@ api.sidemenu = {
 
 api.internals.register(api.sidemenu.SidemenuSelector.LIST, api.sidemenu.SidemenuList);
 api.internals.register(api.sidemenu.SidemenuSelector.ITEM, api.sidemenu.SidemenuItem);
-//# sourceMappingURL=sidemenu.module.js.map

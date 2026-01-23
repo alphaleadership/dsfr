@@ -2,7 +2,6 @@
  * DSFR v1.14.3 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md | restricted use (see terms and conditions)
  */
 @charset "UTF-8";
-
 /* ¯¯¯¯¯¯¯¯¯ *\
   QUOTE
 \* ˍˍˍˍˍˍˍˍˍ */
@@ -15,9 +14,7 @@
   background-position: 0.5rem 100%;
   background-image: linear-gradient(0deg, var(--border-default-grey), var(--border-default-grey));
 }
-
-.fr-quote::before,
-.fr-quote::after {
+.fr-quote::before, .fr-quote::after {
   flex: 0 0 auto;
   display: inline-block;
   vertical-align: calc((0.75em - var(--icon-size)) * 0.5);
@@ -30,29 +27,24 @@
   mask-image: url("../../icons/editor/fr--quote-line.svg");
   --icon-size: 2rem;
 }
-
 .fr-quote::before {
   content: "";
   display: block;
   margin-bottom: 0.5rem;
-  color: var(--artwork-minor-blue-france);
+  color: var(--artwork-minor-primary-blue);
 }
-
 .fr-quote--column {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
 }
-
 .fr-quote--column .fr-quote__author {
   margin-left: 5.25rem;
 }
-
 .fr-quote--column .fr-quote__source {
   margin-left: 5.25rem;
 }
-
 .fr-quote--column figcaption {
   min-height: 4.25rem;
   display: flex;
@@ -60,27 +52,21 @@
   align-items: flex-start;
   justify-content: center;
 }
-
 .fr-quote blockquote {
   margin: 0;
-
   --text-spacing: 0 0 1rem;
 }
-
 .fr-quote blockquote p {
   font-size: 1.25rem;
   line-height: 2rem;
   font-weight: 700;
 }
-
 .fr-quote__author {
   font-weight: 700;
   font-size: 1rem;
   line-height: 1.5rem;
-
   --text-spacing: 0 0 0.25rem;
 }
-
 .fr-quote__image {
   width: 4.25rem;
   background-size: cover;
@@ -90,17 +76,14 @@
   display: flex;
   flex-direction: row;
 }
-
 .fr-quote__image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-
 .fr-quote cite {
   font-style: italic;
 }
-
 .fr-quote figcaption {
   --ul-type: none;
   --ol-type: none;
@@ -110,7 +93,6 @@
   --li-bottom: 0;
   --ol-content: none;
 }
-
 .fr-quote figcaption .fr-quote__source {
   display: flex;
   flex-direction: row;
@@ -119,18 +101,15 @@
   font-size: 0.75rem;
   line-height: 1.25rem;
 }
-
 .fr-quote figcaption .fr-quote__source li {
   display: inline-block;
 }
-
 .fr-quote figcaption .fr-quote__source li:not(:last-child)::after {
   content: "·";
   display: inline-block;
   padding-left: 0.25rem;
   padding-right: 0.25rem;
 }
-
 .fr-quote--green-tilleul-verveine::before {
   color: var(--artwork-minor-green-tilleul-verveine);
 }
@@ -198,15 +177,12 @@
 .fr-quote--beige-gris-galet::before {
   color: var(--artwork-minor-beige-gris-galet);
 }
-
 .fr-quote__source {
   color: var(--text-mention-grey);
 }
-
 @media (min-width: 36em) {
   /*! media sm */
 }
-
 @media (min-width: 48em) {
   /*! media md */
   .fr-quote {
@@ -214,24 +190,19 @@
     background-size: 1px 100%;
     background-position: 0 0;
   }
-
   .fr-quote--column {
     margin-left: 13.5rem;
     min-height: 13rem;
   }
-
   .fr-quote--column .fr-quote__author {
     margin-left: 0;
   }
-
   .fr-quote--column .fr-quote__source {
     margin-left: 0;
   }
-
   .fr-quote--column figcaption {
     min-height: auto;
   }
-
   .fr-quote__image {
     position: absolute;
     top: 50%;
@@ -241,15 +212,12 @@
     margin-top: -5.75rem;
   }
 }
-
 @media (min-width: 62em) {
   /*! media lg */
 }
-
 @media (min-width: 78em) {
   /*! media xl */
 }
-
 @media (-ms-high-contrast: active), (forced-colors: active) {
   .fr-quote {
     border-left: 1px solid;

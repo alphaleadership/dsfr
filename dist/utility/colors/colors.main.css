@@ -3,7 +3,6 @@
  */
 .fr-background-default--grey {
   background-color: var(--background-default-grey) !important;
-
   --idle: transparent;
   --hover: var(--background-default-grey-hover) !important;
   --active: var(--background-default-grey-active) !important;
@@ -11,31 +10,27 @@
 
 .fr-background-alt--grey {
   background-color: var(--background-alt-grey) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-grey-hover) !important;
   --active: var(--background-alt-grey-active) !important;
 }
 
-.fr-background-alt--blue-france {
-  background-color: var(--background-alt-blue-france) !important;
-
+.fr-background-alt--primary-blue {
+  background-color: var(--background-alt-primary-blue) !important;
   --idle: transparent;
-  --hover: var(--background-alt-blue-france-hover) !important;
-  --active: var(--background-alt-blue-france-active) !important;
+  --hover: var(--background-alt-primary-blue-hover) !important;
+  --active: var(--background-alt-primary-blue-active) !important;
 }
 
-.fr-background-alt--red-marianne {
-  background-color: var(--background-alt-red-marianne) !important;
-
+.fr-background-alt--red-neutral {
+  background-color: var(--background-alt-red-neutral) !important;
   --idle: transparent;
-  --hover: var(--background-alt-red-marianne-hover) !important;
-  --active: var(--background-alt-red-marianne-active) !important;
+  --hover: var(--background-alt-red-neutral-hover) !important;
+  --active: var(--background-alt-red-neutral-active) !important;
 }
 
 .fr-background-alt--green-tilleul-verveine {
   background-color: var(--background-alt-green-tilleul-verveine) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-green-tilleul-verveine-hover) !important;
   --active: var(--background-alt-green-tilleul-verveine-active) !important;
@@ -43,7 +38,6 @@
 
 .fr-background-alt--green-bourgeon {
   background-color: var(--background-alt-green-bourgeon) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-green-bourgeon-hover) !important;
   --active: var(--background-alt-green-bourgeon-active) !important;
@@ -51,7 +45,6 @@
 
 .fr-background-alt--green-emeraude {
   background-color: var(--background-alt-green-emeraude) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-green-emeraude-hover) !important;
   --active: var(--background-alt-green-emeraude-active) !important;
@@ -59,7 +52,6 @@
 
 .fr-background-alt--green-menthe {
   background-color: var(--background-alt-green-menthe) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-green-menthe-hover) !important;
   --active: var(--background-alt-green-menthe-active) !important;
@@ -67,7 +59,6 @@
 
 .fr-background-alt--green-archipel {
   background-color: var(--background-alt-green-archipel) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-green-archipel-hover) !important;
   --active: var(--background-alt-green-archipel-active) !important;
@@ -75,7 +66,6 @@
 
 .fr-background-alt--blue-ecume {
   background-color: var(--background-alt-blue-ecume) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-blue-ecume-hover) !important;
   --active: var(--background-alt-blue-ecume-active) !important;
@@ -83,7 +73,6 @@
 
 .fr-background-alt--blue-cumulus {
   background-color: var(--background-alt-blue-cumulus) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-blue-cumulus-hover) !important;
   --active: var(--background-alt-blue-cumulus-active) !important;
@@ -91,7 +80,6 @@
 
 .fr-background-alt--purple-glycine {
   background-color: var(--background-alt-purple-glycine) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-purple-glycine-hover) !important;
   --active: var(--background-alt-purple-glycine-active) !important;
@@ -99,7 +87,6 @@
 
 .fr-background-alt--pink-macaron {
   background-color: var(--background-alt-pink-macaron) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-pink-macaron-hover) !important;
   --active: var(--background-alt-pink-macaron-active) !important;
@@ -107,7 +94,6 @@
 
 .fr-background-alt--pink-tuile {
   background-color: var(--background-alt-pink-tuile) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-pink-tuile-hover) !important;
   --active: var(--background-alt-pink-tuile-active) !important;
@@ -115,7 +101,6 @@
 
 .fr-background-alt--yellow-tournesol {
   background-color: var(--background-alt-yellow-tournesol) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-yellow-tournesol-hover) !important;
   --active: var(--background-alt-yellow-tournesol-active) !important;
@@ -123,7 +108,6 @@
 
 .fr-background-alt--yellow-moutarde {
   background-color: var(--background-alt-yellow-moutarde) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-yellow-moutarde-hover) !important;
   --active: var(--background-alt-yellow-moutarde-active) !important;
@@ -131,7 +115,6 @@
 
 .fr-background-alt--orange-terre-battue {
   background-color: var(--background-alt-orange-terre-battue) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-orange-terre-battue-hover) !important;
   --active: var(--background-alt-orange-terre-battue-active) !important;
@@ -139,7 +122,6 @@
 
 .fr-background-alt--brown-cafe-creme {
   background-color: var(--background-alt-brown-cafe-creme) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-brown-cafe-creme-hover) !important;
   --active: var(--background-alt-brown-cafe-creme-active) !important;
@@ -147,7 +129,6 @@
 
 .fr-background-alt--brown-caramel {
   background-color: var(--background-alt-brown-caramel) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-brown-caramel-hover) !important;
   --active: var(--background-alt-brown-caramel-active) !important;
@@ -155,7 +136,6 @@
 
 .fr-background-alt--brown-opera {
   background-color: var(--background-alt-brown-opera) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-brown-opera-hover) !important;
   --active: var(--background-alt-brown-opera-active) !important;
@@ -163,7 +143,6 @@
 
 .fr-background-alt--beige-gris-galet {
   background-color: var(--background-alt-beige-gris-galet) !important;
-
   --idle: transparent;
   --hover: var(--background-alt-beige-gris-galet-hover) !important;
   --active: var(--background-alt-beige-gris-galet-active) !important;
@@ -171,31 +150,27 @@
 
 .fr-background-contrast--grey {
   background-color: var(--background-contrast-grey) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-grey-hover) !important;
   --active: var(--background-contrast-grey-active) !important;
 }
 
-.fr-background-contrast--blue-france {
-  background-color: var(--background-contrast-blue-france) !important;
-
+.fr-background-contrast--primary-blue {
+  background-color: var(--background-contrast-primary-blue) !important;
   --idle: transparent;
-  --hover: var(--background-contrast-blue-france-hover) !important;
-  --active: var(--background-contrast-blue-france-active) !important;
+  --hover: var(--background-contrast-primary-blue-hover) !important;
+  --active: var(--background-contrast-primary-blue-active) !important;
 }
 
-.fr-background-contrast--red-marianne {
-  background-color: var(--background-contrast-red-marianne) !important;
-
+.fr-background-contrast--red-neutral {
+  background-color: var(--background-contrast-red-neutral) !important;
   --idle: transparent;
-  --hover: var(--background-contrast-red-marianne-hover) !important;
-  --active: var(--background-contrast-red-marianne-active) !important;
+  --hover: var(--background-contrast-red-neutral-hover) !important;
+  --active: var(--background-contrast-red-neutral-active) !important;
 }
 
 .fr-background-contrast--green-tilleul-verveine {
   background-color: var(--background-contrast-green-tilleul-verveine) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-green-tilleul-verveine-hover) !important;
   --active: var(--background-contrast-green-tilleul-verveine-active) !important;
@@ -203,7 +178,6 @@
 
 .fr-background-contrast--green-bourgeon {
   background-color: var(--background-contrast-green-bourgeon) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-green-bourgeon-hover) !important;
   --active: var(--background-contrast-green-bourgeon-active) !important;
@@ -211,7 +185,6 @@
 
 .fr-background-contrast--green-emeraude {
   background-color: var(--background-contrast-green-emeraude) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-green-emeraude-hover) !important;
   --active: var(--background-contrast-green-emeraude-active) !important;
@@ -219,7 +192,6 @@
 
 .fr-background-contrast--green-menthe {
   background-color: var(--background-contrast-green-menthe) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-green-menthe-hover) !important;
   --active: var(--background-contrast-green-menthe-active) !important;
@@ -227,7 +199,6 @@
 
 .fr-background-contrast--green-archipel {
   background-color: var(--background-contrast-green-archipel) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-green-archipel-hover) !important;
   --active: var(--background-contrast-green-archipel-active) !important;
@@ -235,7 +206,6 @@
 
 .fr-background-contrast--blue-ecume {
   background-color: var(--background-contrast-blue-ecume) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-blue-ecume-hover) !important;
   --active: var(--background-contrast-blue-ecume-active) !important;
@@ -243,7 +213,6 @@
 
 .fr-background-contrast--blue-cumulus {
   background-color: var(--background-contrast-blue-cumulus) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-blue-cumulus-hover) !important;
   --active: var(--background-contrast-blue-cumulus-active) !important;
@@ -251,7 +220,6 @@
 
 .fr-background-contrast--purple-glycine {
   background-color: var(--background-contrast-purple-glycine) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-purple-glycine-hover) !important;
   --active: var(--background-contrast-purple-glycine-active) !important;
@@ -259,7 +227,6 @@
 
 .fr-background-contrast--pink-macaron {
   background-color: var(--background-contrast-pink-macaron) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-pink-macaron-hover) !important;
   --active: var(--background-contrast-pink-macaron-active) !important;
@@ -267,7 +234,6 @@
 
 .fr-background-contrast--pink-tuile {
   background-color: var(--background-contrast-pink-tuile) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-pink-tuile-hover) !important;
   --active: var(--background-contrast-pink-tuile-active) !important;
@@ -275,7 +241,6 @@
 
 .fr-background-contrast--yellow-tournesol {
   background-color: var(--background-contrast-yellow-tournesol) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-yellow-tournesol-hover) !important;
   --active: var(--background-contrast-yellow-tournesol-active) !important;
@@ -283,7 +248,6 @@
 
 .fr-background-contrast--yellow-moutarde {
   background-color: var(--background-contrast-yellow-moutarde) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-yellow-moutarde-hover) !important;
   --active: var(--background-contrast-yellow-moutarde-active) !important;
@@ -291,7 +255,6 @@
 
 .fr-background-contrast--orange-terre-battue {
   background-color: var(--background-contrast-orange-terre-battue) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-orange-terre-battue-hover) !important;
   --active: var(--background-contrast-orange-terre-battue-active) !important;
@@ -299,7 +262,6 @@
 
 .fr-background-contrast--brown-cafe-creme {
   background-color: var(--background-contrast-brown-cafe-creme) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-brown-cafe-creme-hover) !important;
   --active: var(--background-contrast-brown-cafe-creme-active) !important;
@@ -307,7 +269,6 @@
 
 .fr-background-contrast--brown-caramel {
   background-color: var(--background-contrast-brown-caramel) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-brown-caramel-hover) !important;
   --active: var(--background-contrast-brown-caramel-active) !important;
@@ -315,7 +276,6 @@
 
 .fr-background-contrast--brown-opera {
   background-color: var(--background-contrast-brown-opera) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-brown-opera-hover) !important;
   --active: var(--background-contrast-brown-opera-active) !important;
@@ -323,7 +283,6 @@
 
 .fr-background-contrast--beige-gris-galet {
   background-color: var(--background-contrast-beige-gris-galet) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-beige-gris-galet-hover) !important;
   --active: var(--background-contrast-beige-gris-galet-active) !important;
@@ -331,7 +290,6 @@
 
 .fr-background-contrast--info {
   background-color: var(--background-contrast-info) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-info-hover) !important;
   --active: var(--background-contrast-info-active) !important;
@@ -339,7 +297,6 @@
 
 .fr-background-contrast--success {
   background-color: var(--background-contrast-success) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-success-hover) !important;
   --active: var(--background-contrast-success-active) !important;
@@ -347,7 +304,6 @@
 
 .fr-background-contrast--warning {
   background-color: var(--background-contrast-warning) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-warning-hover) !important;
   --active: var(--background-contrast-warning-active) !important;
@@ -355,7 +311,6 @@
 
 .fr-background-contrast--error {
   background-color: var(--background-contrast-error) !important;
-
   --idle: transparent;
   --hover: var(--background-contrast-error-hover) !important;
   --active: var(--background-contrast-error-active) !important;
@@ -365,12 +320,12 @@
   background-color: var(--background-flat-grey) !important;
 }
 
-.fr-background-flat--blue-france {
-  background-color: var(--background-flat-blue-france) !important;
+.fr-background-flat--primary-blue {
+  background-color: var(--background-flat-primary-blue) !important;
 }
 
-.fr-background-flat--red-marianne {
-  background-color: var(--background-flat-red-marianne) !important;
+.fr-background-flat--red-neutral {
+  background-color: var(--background-flat-red-neutral) !important;
 }
 
 .fr-background-flat--green-tilleul-verveine {
@@ -459,31 +414,27 @@
 
 .fr-background-action-high--grey {
   background-color: var(--background-action-high-grey) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-grey-hover) !important;
   --active: var(--background-action-high-grey-active) !important;
 }
 
-.fr-background-action-high--blue-france {
-  background-color: var(--background-action-high-blue-france) !important;
-
+.fr-background-action-high--primary-blue {
+  background-color: var(--background-action-high-primary-blue) !important;
   --idle: transparent;
-  --hover: var(--background-action-high-blue-france-hover) !important;
-  --active: var(--background-action-high-blue-france-active) !important;
+  --hover: var(--background-action-high-primary-blue-hover) !important;
+  --active: var(--background-action-high-primary-blue-active) !important;
 }
 
-.fr-background-action-high--red-marianne {
-  background-color: var(--background-action-high-red-marianne) !important;
-
+.fr-background-action-high--red-neutral {
+  background-color: var(--background-action-high-red-neutral) !important;
   --idle: transparent;
-  --hover: var(--background-action-high-red-marianne-hover) !important;
-  --active: var(--background-action-high-red-marianne-active) !important;
+  --hover: var(--background-action-high-red-neutral-hover) !important;
+  --active: var(--background-action-high-red-neutral-active) !important;
 }
 
 .fr-background-action-high--green-tilleul-verveine {
   background-color: var(--background-action-high-green-tilleul-verveine) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-green-tilleul-verveine-hover) !important;
   --active: var(--background-action-high-green-tilleul-verveine-active) !important;
@@ -491,7 +442,6 @@
 
 .fr-background-action-high--green-bourgeon {
   background-color: var(--background-action-high-green-bourgeon) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-green-bourgeon-hover) !important;
   --active: var(--background-action-high-green-bourgeon-active) !important;
@@ -499,7 +449,6 @@
 
 .fr-background-action-high--green-emeraude {
   background-color: var(--background-action-high-green-emeraude) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-green-emeraude-hover) !important;
   --active: var(--background-action-high-green-emeraude-active) !important;
@@ -507,7 +456,6 @@
 
 .fr-background-action-high--green-menthe {
   background-color: var(--background-action-high-green-menthe) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-green-menthe-hover) !important;
   --active: var(--background-action-high-green-menthe-active) !important;
@@ -515,7 +463,6 @@
 
 .fr-background-action-high--green-archipel {
   background-color: var(--background-action-high-green-archipel) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-green-archipel-hover) !important;
   --active: var(--background-action-high-green-archipel-active) !important;
@@ -523,7 +470,6 @@
 
 .fr-background-action-high--blue-ecume {
   background-color: var(--background-action-high-blue-ecume) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-blue-ecume-hover) !important;
   --active: var(--background-action-high-blue-ecume-active) !important;
@@ -531,7 +477,6 @@
 
 .fr-background-action-high--blue-cumulus {
   background-color: var(--background-action-high-blue-cumulus) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-blue-cumulus-hover) !important;
   --active: var(--background-action-high-blue-cumulus-active) !important;
@@ -539,7 +484,6 @@
 
 .fr-background-action-high--purple-glycine {
   background-color: var(--background-action-high-purple-glycine) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-purple-glycine-hover) !important;
   --active: var(--background-action-high-purple-glycine-active) !important;
@@ -547,7 +491,6 @@
 
 .fr-background-action-high--pink-macaron {
   background-color: var(--background-action-high-pink-macaron) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-pink-macaron-hover) !important;
   --active: var(--background-action-high-pink-macaron-active) !important;
@@ -555,7 +498,6 @@
 
 .fr-background-action-high--pink-tuile {
   background-color: var(--background-action-high-pink-tuile) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-pink-tuile-hover) !important;
   --active: var(--background-action-high-pink-tuile-active) !important;
@@ -563,7 +505,6 @@
 
 .fr-background-action-high--yellow-tournesol {
   background-color: var(--background-action-high-yellow-tournesol) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-yellow-tournesol-hover) !important;
   --active: var(--background-action-high-yellow-tournesol-active) !important;
@@ -571,7 +512,6 @@
 
 .fr-background-action-high--yellow-moutarde {
   background-color: var(--background-action-high-yellow-moutarde) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-yellow-moutarde-hover) !important;
   --active: var(--background-action-high-yellow-moutarde-active) !important;
@@ -579,7 +519,6 @@
 
 .fr-background-action-high--orange-terre-battue {
   background-color: var(--background-action-high-orange-terre-battue) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-orange-terre-battue-hover) !important;
   --active: var(--background-action-high-orange-terre-battue-active) !important;
@@ -587,7 +526,6 @@
 
 .fr-background-action-high--brown-cafe-creme {
   background-color: var(--background-action-high-brown-cafe-creme) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-brown-cafe-creme-hover) !important;
   --active: var(--background-action-high-brown-cafe-creme-active) !important;
@@ -595,7 +533,6 @@
 
 .fr-background-action-high--brown-caramel {
   background-color: var(--background-action-high-brown-caramel) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-brown-caramel-hover) !important;
   --active: var(--background-action-high-brown-caramel-active) !important;
@@ -603,7 +540,6 @@
 
 .fr-background-action-high--brown-opera {
   background-color: var(--background-action-high-brown-opera) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-brown-opera-hover) !important;
   --active: var(--background-action-high-brown-opera-active) !important;
@@ -611,7 +547,6 @@
 
 .fr-background-action-high--beige-gris-galet {
   background-color: var(--background-action-high-beige-gris-galet) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-beige-gris-galet-hover) !important;
   --active: var(--background-action-high-beige-gris-galet-active) !important;
@@ -619,7 +554,6 @@
 
 .fr-background-action-high--info {
   background-color: var(--background-action-high-info) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-info-hover) !important;
   --active: var(--background-action-high-info-active) !important;
@@ -627,7 +561,6 @@
 
 .fr-background-action-high--success {
   background-color: var(--background-action-high-success) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-success-hover) !important;
   --active: var(--background-action-high-success-active) !important;
@@ -635,7 +568,6 @@
 
 .fr-background-action-high--warning {
   background-color: var(--background-action-high-warning) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-warning-hover) !important;
   --active: var(--background-action-high-warning-active) !important;
@@ -643,31 +575,27 @@
 
 .fr-background-action-high--error {
   background-color: var(--background-action-high-error) !important;
-
   --idle: transparent;
   --hover: var(--background-action-high-error-hover) !important;
   --active: var(--background-action-high-error-active) !important;
 }
 
-.fr-background-action-low--blue-france {
-  background-color: var(--background-action-low-blue-france) !important;
-
+.fr-background-action-low--primary-blue {
+  background-color: var(--background-action-low-primary-blue) !important;
   --idle: transparent;
-  --hover: var(--background-action-low-blue-france-hover) !important;
-  --active: var(--background-action-low-blue-france-active) !important;
+  --hover: var(--background-action-low-primary-blue-hover) !important;
+  --active: var(--background-action-low-primary-blue-active) !important;
 }
 
-.fr-background-action-low--red-marianne {
-  background-color: var(--background-action-low-red-marianne) !important;
-
+.fr-background-action-low--red-neutral {
+  background-color: var(--background-action-low-red-neutral) !important;
   --idle: transparent;
-  --hover: var(--background-action-low-red-marianne-hover) !important;
-  --active: var(--background-action-low-red-marianne-active) !important;
+  --hover: var(--background-action-low-red-neutral-hover) !important;
+  --active: var(--background-action-low-red-neutral-active) !important;
 }
 
 .fr-background-action-low--green-tilleul-verveine {
   background-color: var(--background-action-low-green-tilleul-verveine) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-green-tilleul-verveine-hover) !important;
   --active: var(--background-action-low-green-tilleul-verveine-active) !important;
@@ -675,7 +603,6 @@
 
 .fr-background-action-low--green-bourgeon {
   background-color: var(--background-action-low-green-bourgeon) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-green-bourgeon-hover) !important;
   --active: var(--background-action-low-green-bourgeon-active) !important;
@@ -683,7 +610,6 @@
 
 .fr-background-action-low--green-emeraude {
   background-color: var(--background-action-low-green-emeraude) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-green-emeraude-hover) !important;
   --active: var(--background-action-low-green-emeraude-active) !important;
@@ -691,7 +617,6 @@
 
 .fr-background-action-low--green-menthe {
   background-color: var(--background-action-low-green-menthe) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-green-menthe-hover) !important;
   --active: var(--background-action-low-green-menthe-active) !important;
@@ -699,7 +624,6 @@
 
 .fr-background-action-low--green-archipel {
   background-color: var(--background-action-low-green-archipel) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-green-archipel-hover) !important;
   --active: var(--background-action-low-green-archipel-active) !important;
@@ -707,7 +631,6 @@
 
 .fr-background-action-low--blue-ecume {
   background-color: var(--background-action-low-blue-ecume) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-blue-ecume-hover) !important;
   --active: var(--background-action-low-blue-ecume-active) !important;
@@ -715,7 +638,6 @@
 
 .fr-background-action-low--blue-cumulus {
   background-color: var(--background-action-low-blue-cumulus) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-blue-cumulus-hover) !important;
   --active: var(--background-action-low-blue-cumulus-active) !important;
@@ -723,7 +645,6 @@
 
 .fr-background-action-low--purple-glycine {
   background-color: var(--background-action-low-purple-glycine) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-purple-glycine-hover) !important;
   --active: var(--background-action-low-purple-glycine-active) !important;
@@ -731,7 +652,6 @@
 
 .fr-background-action-low--pink-macaron {
   background-color: var(--background-action-low-pink-macaron) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-pink-macaron-hover) !important;
   --active: var(--background-action-low-pink-macaron-active) !important;
@@ -739,7 +659,6 @@
 
 .fr-background-action-low--pink-tuile {
   background-color: var(--background-action-low-pink-tuile) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-pink-tuile-hover) !important;
   --active: var(--background-action-low-pink-tuile-active) !important;
@@ -747,7 +666,6 @@
 
 .fr-background-action-low--yellow-tournesol {
   background-color: var(--background-action-low-yellow-tournesol) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-yellow-tournesol-hover) !important;
   --active: var(--background-action-low-yellow-tournesol-active) !important;
@@ -755,7 +673,6 @@
 
 .fr-background-action-low--yellow-moutarde {
   background-color: var(--background-action-low-yellow-moutarde) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-yellow-moutarde-hover) !important;
   --active: var(--background-action-low-yellow-moutarde-active) !important;
@@ -763,7 +680,6 @@
 
 .fr-background-action-low--orange-terre-battue {
   background-color: var(--background-action-low-orange-terre-battue) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-orange-terre-battue-hover) !important;
   --active: var(--background-action-low-orange-terre-battue-active) !important;
@@ -771,7 +687,6 @@
 
 .fr-background-action-low--brown-cafe-creme {
   background-color: var(--background-action-low-brown-cafe-creme) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-brown-cafe-creme-hover) !important;
   --active: var(--background-action-low-brown-cafe-creme-active) !important;
@@ -779,7 +694,6 @@
 
 .fr-background-action-low--brown-caramel {
   background-color: var(--background-action-low-brown-caramel) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-brown-caramel-hover) !important;
   --active: var(--background-action-low-brown-caramel-active) !important;
@@ -787,7 +701,6 @@
 
 .fr-background-action-low--brown-opera {
   background-color: var(--background-action-low-brown-opera) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-brown-opera-hover) !important;
   --active: var(--background-action-low-brown-opera-active) !important;
@@ -795,7 +708,6 @@
 
 .fr-background-action-low--beige-gris-galet {
   background-color: var(--background-action-low-beige-gris-galet) !important;
-
   --idle: transparent;
   --hover: var(--background-action-low-beige-gris-galet-hover) !important;
   --active: var(--background-action-low-beige-gris-galet-active) !important;
@@ -825,24 +737,24 @@
   color: var(--text-title-grey) !important;
 }
 
-.fr-text-title--blue-france {
-  color: var(--text-title-blue-france) !important;
+.fr-text-title--primary-blue {
+  color: var(--text-title-primary-blue) !important;
 }
 
-.fr-text-title--red-marianne {
-  color: var(--text-title-red-marianne) !important;
+.fr-text-title--red-neutral {
+  color: var(--text-title-red-neutral) !important;
 }
 
 .fr-text-label--grey {
   color: var(--text-label-grey) !important;
 }
 
-.fr-text-label--blue-france {
-  color: var(--text-label-blue-france) !important;
+.fr-text-label--primary-blue {
+  color: var(--text-label-primary-blue) !important;
 }
 
-.fr-text-label--red-marianne {
-  color: var(--text-label-red-marianne) !important;
+.fr-text-label--red-neutral {
+  color: var(--text-label-red-neutral) !important;
 }
 
 .fr-text-label--green-tilleul-verveine {
@@ -921,12 +833,12 @@
   color: var(--text-inverted-grey) !important;
 }
 
-.fr-text-inverted--blue-france {
-  color: var(--text-inverted-blue-france) !important;
+.fr-text-inverted--primary-blue {
+  color: var(--text-inverted-primary-blue) !important;
 }
 
-.fr-text-inverted--red-marianne {
-  color: var(--text-inverted-red-marianne) !important;
+.fr-text-inverted--red-neutral {
+  color: var(--text-inverted-red-neutral) !important;
 }
 
 .fr-text-inverted--info {
@@ -1017,12 +929,12 @@
   color: var(--text-action-high-grey) !important;
 }
 
-.fr-text-action-high--blue-france {
-  color: var(--text-action-high-blue-france) !important;
+.fr-text-action-high--primary-blue {
+  color: var(--text-action-high-primary-blue) !important;
 }
 
-.fr-text-action-high--red-marianne {
-  color: var(--text-action-high-red-marianne) !important;
+.fr-text-action-high--red-neutral {
+  color: var(--text-action-high-red-neutral) !important;
 }
 
 .fr-text-action-high--green-tilleul-verveine {
@@ -1097,12 +1009,12 @@
   border: 1px solid var(--border-default-grey) !important;
 }
 
-.fr-border-default--blue-france {
-  border: 1px solid var(--border-default-blue-france) !important;
+.fr-border-default--primary-blue {
+  border: 1px solid var(--border-default-primary-blue) !important;
 }
 
-.fr-border-default--red-marianne {
-  border: 1px solid var(--border-default-red-marianne) !important;
+.fr-border-default--red-neutral {
+  border: 1px solid var(--border-default-red-neutral) !important;
 }
 
 .fr-border-default--green-tilleul-verveine {
@@ -1177,12 +1089,12 @@
   border: 1px solid var(--border-plain-grey) !important;
 }
 
-.fr-border-plain--blue-france {
-  border: 1px solid var(--border-plain-blue-france) !important;
+.fr-border-plain--primary-blue {
+  border: 1px solid var(--border-plain-primary-blue) !important;
 }
 
-.fr-border-plain--red-marianne {
-  border: 1px solid var(--border-plain-red-marianne) !important;
+.fr-border-plain--red-neutral {
+  border: 1px solid var(--border-plain-red-neutral) !important;
 }
 
 .fr-border-plain--info {
@@ -1269,12 +1181,12 @@
   border: 1px solid var(--border-plain-beige-gris-galet) !important;
 }
 
-.fr-artwork-major--blue-france {
-  fill: var(--artwork-major-blue-france) !important;
+.fr-artwork-major--primary-blue {
+  fill: var(--artwork-major-primary-blue) !important;
 }
 
-.fr-artwork-major--red-marianne {
-  fill: var(--artwork-major-red-marianne) !important;
+.fr-artwork-major--red-neutral {
+  fill: var(--artwork-major-red-neutral) !important;
 }
 
 .fr-artwork-major--green-tilleul-verveine {
@@ -1345,12 +1257,12 @@
   fill: var(--artwork-major-beige-gris-galet) !important;
 }
 
-.fr-artwork-minor--blue-france {
-  fill: var(--artwork-minor-blue-france) !important;
+.fr-artwork-minor--primary-blue {
+  fill: var(--artwork-minor-primary-blue) !important;
 }
 
-.fr-artwork-minor--red-marianne {
-  fill: var(--artwork-minor-red-marianne) !important;
+.fr-artwork-minor--red-neutral {
+  fill: var(--artwork-minor-red-neutral) !important;
 }
 
 .fr-artwork-minor--green-tilleul-verveine {
@@ -1425,12 +1337,12 @@
   fill: var(--artwork-decorative-grey) !important;
 }
 
-.fr-artwork-decorative--blue-france {
-  fill: var(--artwork-decorative-blue-france) !important;
+.fr-artwork-decorative--primary-blue {
+  fill: var(--artwork-decorative-primary-blue) !important;
 }
 
-.fr-artwork-decorative--red-marianne {
-  fill: var(--artwork-decorative-red-marianne) !important;
+.fr-artwork-decorative--red-neutral {
+  fill: var(--artwork-decorative-red-neutral) !important;
 }
 
 .fr-artwork-decorative--green-tilleul-verveine {
@@ -1505,12 +1417,12 @@
   fill: var(--artwork-background-grey) !important;
 }
 
-.fr-artwork-background--blue-france {
-  fill: var(--artwork-background-blue-france) !important;
+.fr-artwork-background--primary-blue {
+  fill: var(--artwork-background-primary-blue) !important;
 }
 
-.fr-artwork-background--red-marianne {
-  fill: var(--artwork-background-red-marianne) !important;
+.fr-artwork-background--red-neutral {
+  fill: var(--artwork-background-red-neutral) !important;
 }
 
 .fr-artwork-background--green-tilleul-verveine {
@@ -1585,12 +1497,12 @@
   fill: var(--artwork-motif-grey) !important;
 }
 
-.fr-artwork-motif--blue-france {
-  fill: var(--artwork-motif-blue-france) !important;
+.fr-artwork-motif--primary-blue {
+  fill: var(--artwork-motif-primary-blue) !important;
 }
 
-.fr-artwork-motif--red-marianne {
-  fill: var(--artwork-motif-red-marianne) !important;
+.fr-artwork-motif--red-neutral {
+  fill: var(--artwork-motif-red-neutral) !important;
 }
 
 .fr-artwork-motif--green-tilleul-verveine {

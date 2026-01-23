@@ -57,4 +57,3 @@ api.tag = {
 
 api.internals.register(api.tag.TagSelector.PRESSABLE, api.core.Toggle);
 api.internals.register(api.tag.TagSelector.DISMISSIBLE, api.tag.TagDismissible);
-//# sourceMappingURL=tag.module.js.map

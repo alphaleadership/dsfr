@@ -138,4 +138,3 @@ api.internals.register(api.password.PasswordSelector.INPUT, api.password.Passwor
 api.internals.register(api.password.PasswordSelector.PASSWORD, api.password.Password);
 api.internals.register(api.password.PasswordSelector.TOOGLE, api.password.PasswordToggle);
 api.internals.register(api.password.PasswordSelector.LABEL, api.password.PasswordLabel);
-//# sourceMappingURL=password.module.js.map

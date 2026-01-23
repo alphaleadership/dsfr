@@ -50,4 +50,3 @@ api.checkbox = {
 };
 
 api.internals.register(api.checkbox.CheckboxSelector.INPUT, api.checkbox.CheckboxInput);
-//# sourceMappingURL=checkbox.module.js.map

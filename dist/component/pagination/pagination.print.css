@@ -8,11 +8,7 @@
     color: black;
     border: 1px solid;
   }
-
-  .fr-pagination__link--prev::before,
-  .fr-pagination__link--prev::after,
-  .fr-pagination__link--next::before,
-  .fr-pagination__link--next::after {
+  .fr-pagination__link--prev::before, .fr-pagination__link--prev::after, .fr-pagination__link--next::before, .fr-pagination__link--next::after {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }

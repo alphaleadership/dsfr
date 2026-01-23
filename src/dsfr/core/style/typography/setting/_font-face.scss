@@ -5,8 +5,8 @@
 
 $font-settings: (
   primary: (
-    name: 
-    fallback: arial sans-serif,
+    name: 'sans-serif',
+    fallback: arial,
     display: swap,
     styles: (
       light: (
@@ -46,20 +46,5 @@ $font-settings: (
         file: 'sans-serif-Bold_Italic'
       )
     )
-  ),
-  alt: (
-    name: 'Spectral',
-    fallback: georgia serif,
-    display: swap,
-    styles: (
-      regular: (
-        font-weight: 400,
-        file: 'Spectral-Regular'
-      ),
-      extra-bold: (
-        font-weight: 900,
-        file: 'Spectral-ExtraBold'
-      )
-    ),
   )
 );

@@ -32,7 +32,7 @@ class Breadcrumb extends api.core.Instance {
 
   get proxy () {
     const scope = this;
-    return Object.asn(super.proxy, {
+    return Object.assign(super.proxy, {
       focus: scope.focus.bind(scope),
       disclose: scope.collapse.disclose.bind(scope.collapse)
     });
@@ -99,4 +99,3 @@ api.breadcrumb = {
 };
 
 api.internals.register(api.breadcrumb.BreadcrumbSelector.BREADCRUMB, api.breadcrumb.Breadcrumb);
-//# sourceMappingURL=breadcrumb.module.js.map

@@ -2,7 +2,6 @@
  * DSFR v1.14.3 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md | restricted use (see terms and conditions)
  */
 @charset "UTF-8";
-
 /* ¯¯¯¯¯¯¯¯¯ *\
   SCHEME
 \* ˍˍˍˍˍˍˍˍˍ */
@@ -43,35 +42,35 @@
   --grey-625-425: #666;
   --grey-0-1000: #fff;
   --grey-900-175: #353535;
-  --blue-france-975-75: #1b1b35;
-  --blue-france-975-75-hover: #3a3a68;
-  --blue-france-975-75-active: #4d4d83;
-  --blue-france-950-100: #21213f;
-  --blue-france-950-100-hover: #424275;
-  --blue-france-950-100-active: #56568c;
-  --blue-france-sun-113-625: #8585f6;
-  --blue-france-sun-113-625-hover: #b1b1f9;
-  --blue-france-sun-113-625-active: #c6c6fb;
-  --blue-france-925-125: #272747;
-  --blue-france-925-125-hover: #4a4a7d;
-  --blue-france-925-125-active: #5e5e90;
-  --blue-france-975-sun-113: #000091;
-  --blue-france-main-525: #6a6af4;
-  --blue-france-850-200: #313178;
-  --red-marianne-975-75: #2b1919;
-  --red-marianne-975-75-hover: #573737;
-  --red-marianne-975-75-active: #704848;
-  --red-marianne-950-100: #331f1f;
-  --red-marianne-950-100-hover: #613f3f;
-  --red-marianne-950-100-active: #7b5151;
-  --red-marianne-425-625: #f95c5e;
-  --red-marianne-425-625-hover: #fa9293;
-  --red-marianne-425-625-active: #fbabac;
-  --red-marianne-925-125: #3b2424;
-  --red-marianne-925-125-hover: #6b4545;
-  --red-marianne-925-125-active: #865757;
-  --red-marianne-main-472: #e1000f;
-  --red-marianne-850-200: #5e2a2b;
+  --primary-blue-975-75: #1b1b35;
+  --primary-blue-975-75-hover: #3a3a68;
+  --primary-blue-975-75-active: #4d4d83;
+  --primary-blue-950-100: #21213f;
+  --primary-blue-950-100-hover: #424275;
+  --primary-blue-950-100-active: #56568c;
+  --primary-blue-sun-113-625: #8585f6;
+  --primary-blue-sun-113-625-hover: #b1b1f9;
+  --primary-blue-sun-113-625-active: #c6c6fb;
+  --primary-blue-925-125: #272747;
+  --primary-blue-925-125-hover: #4a4a7d;
+  --primary-blue-925-125-active: #5e5e90;
+  --primary-blue-975-sun-113: #000091;
+  --primary-blue-main-525: #6a6af4;
+  --primary-blue-850-200: #313178;
+  --red-neutral-975-75: #2b1919;
+  --red-neutral-975-75-hover: #573737;
+  --red-neutral-975-75-active: #704848;
+  --red-neutral-950-100: #331f1f;
+  --red-neutral-950-100-hover: #613f3f;
+  --red-neutral-950-100-active: #7b5151;
+  --red-neutral-425-625: #f95c5e;
+  --red-neutral-425-625-hover: #fa9293;
+  --red-neutral-425-625-active: #fbabac;
+  --red-neutral-925-125: #3b2424;
+  --red-neutral-925-125-hover: #6b4545;
+  --red-neutral-925-125-active: #865757;
+  --red-neutral-main-472: #e1000f;
+  --red-neutral-850-200: #5e2a2b;
   --info-950-100: #1d2437;
   --info-950-100-hover: #3b4767;
   --info-950-100-active: #4c5b83;

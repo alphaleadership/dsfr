@@ -2,7 +2,6 @@
  * DSFR v1.14.3 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md | restricted use (see terms and conditions)
  */
 @charset "UTF-8";
-
 /* ¯¯¯¯¯¯¯¯¯ *\
   SEARCH
 \* ˍˍˍˍˍˍˍˍˍ */
@@ -10,7 +9,6 @@
   display: flex;
   flex-direction: row;
 }
-
 .fr-search-bar .fr-label {
   position: absolute;
   width: 1px;
@@ -23,18 +21,15 @@
   border: 0;
   display: block;
 }
-
 .fr-search-bar .fr-input {
   margin: 0;
   border-radius: 0.25rem 0 0;
   max-height: 2.5rem;
-  box-shadow: inset 0 -2px 0 0 var(--border-action-high-blue-france);
+  box-shadow: inset 0 -2px 0 0 var(--border-action-high-primary-blue);
 }
-
 .fr-search-bar .fr-input::placeholder {
   font-style: italic;
 }
-
 .fr-search-bar .fr-input::-webkit-search-cancel-button {
   -webkit-appearance: none;
   width: 1rem;
@@ -44,7 +39,6 @@
   --data-uri-svg: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill="%23161616" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-11.414L9.172 7.757 7.757 9.172 10.586 12l-2.829 2.828 1.415 1.415L12 13.414l2.828 2.829 1.415-1.415L13.414 12l2.829-2.828-1.415-1.415L12 10.586z"/></svg>');
   background-image: var(--data-uri-svg);
 }
-
 .fr-search-bar .fr-btn {
   font-size: 1rem;
   line-height: 1.5rem;
@@ -59,7 +53,6 @@
   flex: 1 0 auto;
   border-radius: 0 0.25rem 0 0;
 }
-
 .fr-search-bar .fr-btn::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -76,21 +69,20 @@
   mask-image: url("../../icons/system/search-line.svg");
   content: "";
 }
-
 .fr-search-bar .fr-input--valid {
   box-shadow: inset 0 -2px 0 0 var(--border-plain-success);
 }
-
 .fr-search-bar .fr-input--error {
   box-shadow: inset 0 -2px 0 0 var(--border-plain-error);
 }
-
 :root[data-fr-theme=dark] .fr-search-bar .fr-input::-webkit-search-cancel-button {
   --data-uri-svg: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill="%23fff" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-11.414L9.172 7.757 7.757 9.172 10.586 12l-2.829 2.828 1.415 1.415L12 13.414l2.828 2.829 1.415-1.415L13.414 12l2.829-2.828-1.415-1.415L12 10.586z"/></svg>');
 }
+
 @media (min-width: 36em) {
   /*! media sm */
 }
+
 @media (min-width: 48em) {
   /*! media md */
   .fr-search-bar--lg .fr-btn {
@@ -102,23 +94,24 @@
     max-width: 100%;
     max-height: none;
   }
-
   .fr-search-bar--lg .fr-btn::before {
     --icon-size: 1.5rem;
     margin-left: -0.1875rem;
     margin-right: 0.5rem;
   }
-
   .fr-search-bar--lg .fr-input {
     max-height: 3rem;
   }
 }
+
 @media (min-width: 62em) {
   /*! media lg */
 }
+
 @media (min-width: 78em) {
   /*! media xl */
 }
+
 @media (-ms-high-contrast: active), (forced-colors: active) {
   .fr-search-bar .fr-btn::before {
     forced-color-adjust: none;

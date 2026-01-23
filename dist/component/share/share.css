@@ -2,36 +2,26 @@
  * DSFR v1.14.3 | SPDX-License-Identifier: MIT | License-Filename: LICENSE.md | restricted use (see terms and conditions)
  */
 @charset "UTF-8";
-
 /* ¯¯¯¯¯¯¯¯¯ *\
   SHARE
 \* ˍˍˍˍˍˍˍˍˍ */
 .fr-share {
   display: flex;
   flex-direction: column;
-
   --text-spacing: 0 0 1rem;
   --title-spacing: 0 0 1rem;
 }
-
 .fr-share__title {
   font-size: 1rem;
   line-height: 1.5rem;
   order: 1;
 }
-
 .fr-share__text {
   font-size: 0.75rem;
   line-height: 1.25rem;
   order: 3;
   color: var(--text-mention-grey);
 }
-
-.fr-share .fr-btns-group {
-  width: auto;
-  order: 2;
-}
-
 .fr-share .fr-btns-group .fr-btn {
   width: auto;
   max-width: 100%;
@@ -39,13 +29,15 @@
   margin-right: 0.5rem;
   justify-content: flex-start;
 }
-
 .fr-share .fr-btns-group > li {
   display: inline-flex;
   max-width: 100%;
   width: auto;
 }
-
+.fr-share .fr-btns-group {
+  width: auto;
+  order: 2;
+}
 .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"]) {
   font-size: 1rem;
   line-height: 1.5rem;
@@ -58,7 +50,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before {
   margin-left: 0;
   margin-right: 0.5rem;
@@ -133,20 +124,17 @@
   order: 2;
   display: flex;
 }
-
 .fr-share__group .fr-btn {
   width: auto;
   max-width: 100%;
   margin-left: 0.5rem;
   margin-right: 0.5rem;
 }
-
 .fr-share__group > li {
   display: inline-flex;
   max-width: 100%;
   width: auto;
 }
-
 .fr-share__link {
   --underline-img: none;
   --hover-tint: var(--hover);
@@ -155,10 +143,9 @@
   margin-right: 0.5rem;
   margin-bottom: 1rem;
   background-color: transparent;
-
   --hover: inherit;
   --active: inherit;
-  color: var(--text-action-high-blue-france);
+  color: var(--text-action-high-primary-blue);
   box-shadow: inset 0 0 0 1px var(--border-default-grey);
 }
 
@@ -174,7 +161,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share__link--facebook::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -204,7 +190,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share__link--twitter::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -234,7 +219,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share__link--linkedin::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -264,7 +248,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share__link--mail::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -294,7 +277,6 @@
   padding-left: 0.5rem;
   padding-right: 0.5rem;
 }
-
 .fr-share__link--copy::before {
   --icon-size: 1.5rem;
   margin-left: 0;
@@ -314,35 +296,27 @@
 
 .fr-share .fr-btn {
   background-color: transparent;
-
   --hover: inherit;
   --active: inherit;
-  color: var(--text-action-high-blue-france);
+  color: var(--text-action-high-primary-blue);
   box-shadow: inset 0 0 0 1px var(--border-default-grey);
 }
-
-.fr-share .fr-btn:disabled,
-.fr-share a.fr-btn:not([href]) {
+.fr-share .fr-btn:disabled, .fr-share a.fr-btn:not([href]) {
   color: var(--text-disabled-grey);
   box-shadow: inset 0 0 0 1px var(--border-disabled-grey);
   background-color: transparent;
-
   --hover: inherit;
   --active: inherit;
 }
-
-.fr-share__link:disabled,
-a.fr-share__link:not([href]) {
+.fr-share__link:disabled, a.fr-share__link:not([href]) {
   color: var(--text-disabled-grey);
   box-shadow: inset 0 0 0 1px var(--border-disabled-grey);
   background-color: transparent;
-
   --hover: inherit;
   --active: inherit;
 }
 @media (min-width: 36em) {
   /*! media sm */
-
   /*! media sm */
 }
 @media (min-width: 48em) {
@@ -350,155 +324,123 @@ a.fr-share__link:not([href]) {
   .fr-share__text {
     max-width: 18rem;
   }
-
   /*! media md */
 }
 @media (min-width: 62em) {
   /*! media lg */
-
   /*! media lg */
 }
 @media (min-width: 78em) {
   /*! media xl */
-
   /*! media xl */
 }
 @media (-ms-high-contrast: active), (forced-colors: active) {
   .fr-share .fr-btns-group .fr-btn {
     border: none;
   }
-
   .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
-  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:disabled:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before,
-  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) a.fr-btn:not([href]):not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before {
+  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:disabled:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before, .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) a.fr-btn:not([href]):not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before {
     background-color: graytext;
   }
-
   .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) a[href].fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before {
     background-color: linktext;
   }
-
   .fr-share__link--facebook::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
   a[href].fr-share__link--facebook::before {
     forced-color-adjust: none;
     background-color: linktext;
   }
-
   a:not([href]).fr-share__link--facebook::before {
     forced-color-adjust: none;
     background-color: graytext;
   }
-
   .fr-share__link--twitter::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
   a[href].fr-share__link--twitter::before {
     forced-color-adjust: none;
     background-color: linktext;
   }
-
   a:not([href]).fr-share__link--twitter::before {
     forced-color-adjust: none;
     background-color: graytext;
   }
-
   .fr-share__link--linkedin::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
   a[href].fr-share__link--linkedin::before {
     forced-color-adjust: none;
     background-color: linktext;
   }
-
   a:not([href]).fr-share__link--linkedin::before {
     forced-color-adjust: none;
     background-color: graytext;
   }
-
   .fr-share__link--mail::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
   a[href].fr-share__link--mail::before {
     forced-color-adjust: none;
     background-color: linktext;
   }
-
   a:not([href]).fr-share__link--mail::before {
     forced-color-adjust: none;
     background-color: graytext;
   }
-
   .fr-share__link--copy::before {
     forced-color-adjust: none;
     background-color: buttontext;
   }
-
   a[href].fr-share__link--copy::before {
     forced-color-adjust: none;
     background-color: linktext;
   }
-
   a:not([href]).fr-share__link--copy::before {
     forced-color-adjust: none;
     background-color: graytext;
   }
 }
-@media screen and (min-width: 0\0) and (min-resolution: 72dpi) {
+@media screen and (min-width: 0\0 ) and (min-resolution: 72dpi) {
   .fr-share__group > li {
     list-style: none;
   }
-
-  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before,
-  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::after {
+  .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::before, .fr-share .fr-btns-group:not(.fr-btns-group--sm):not(.fr-btns-group--lg) .fr-btn:not([class^=fr-icon-]):not([class*=" fr-icon-"]):not([class^=fr-fi-]):not([class*=" fr-fi-"])::after {
     background-color: transparent;
     background-size: 100%;
     background-repeat: no-repeat;
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share .fr-btn--bluesky::before {
     background-image: url("../../icons/logo/bluesky-line.svg");
   }
-
   .fr-share .fr-btn--facebook::before {
     background-image: url("../../icons/logo/facebook-circle-line.svg");
   }
-
   .fr-share .fr-btn--linkedin::before {
     background-image: url("../../icons/logo/linkedin-box-line.svg");
   }
-
   .fr-share .fr-btn--mastodon::before {
     background-image: url("../../icons/logo/mastodon-line.svg");
   }
-
   .fr-share .fr-btn--threads::before {
     background-image: url("../../icons/logo/threads-line.svg");
   }
-
   .fr-share .fr-btn--twitter::before {
     background-image: url("../../icons/logo/twitter-line.svg");
   }
-
   .fr-share .fr-btn--twitter-x::before {
     background-image: url("../../icons/logo/twitter-x-line.svg");
   }
-
   .fr-share .fr-btn--mail::before {
     background-color: transparent;
     background-size: 100%;
@@ -507,7 +449,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share .fr-btn--copy::before {
     background-color: transparent;
     background-size: 100%;
@@ -516,7 +457,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--bluesky::before {
     background-color: transparent;
     background-size: 100%;
@@ -525,7 +465,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--facebook::before {
     background-color: transparent;
     background-size: 100%;
@@ -534,7 +473,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--linkedin::before {
     background-color: transparent;
     background-size: 100%;
@@ -543,7 +481,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--mastodon::before {
     background-color: transparent;
     background-size: 100%;
@@ -552,7 +489,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--threads::before {
     background-color: transparent;
     background-size: 100%;
@@ -561,7 +497,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--twitter::before {
     background-color: transparent;
     background-size: 100%;
@@ -570,7 +505,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--twitter-x::before {
     background-color: transparent;
     background-size: 100%;
@@ -579,7 +513,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--mail::before {
     background-color: transparent;
     background-size: 100%;
@@ -588,7 +521,6 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share__link--copy::before {
     background-color: transparent;
     background-size: 100%;
@@ -597,70 +529,51 @@ a.fr-share__link:not([href]) {
     width: 1.5rem;
     height: 1.5rem;
   }
-
   .fr-share .fr-btn {
     background-color: transparent;
     color: #000091;
     box-shadow: inset 0 0 0 1px #ddd;
   }
-
   .fr-share .fr-btn:hover {
     background-color: rgba(0, 0, 0, 0.05);
   }
-
   .fr-share .fr-btn:active {
     background-color: rgba(0, 0, 0, 0.1);
   }
-
-  .fr-share .fr-btn:disabled,
-  .fr-share a.fr-btn:not([href]) {
+  .fr-share .fr-btn:disabled, .fr-share a.fr-btn:not([href]) {
     color: #929292;
     box-shadow: inset 0 0 0 1px #e5e5e5;
     background-color: transparent;
   }
-
-  .fr-share .fr-btn:disabled:hover,
-  .fr-share a.fr-btn:not([href]):hover {
+  .fr-share .fr-btn:disabled:hover, .fr-share a.fr-btn:not([href]):hover {
     background-color: rgba(0, 0, 0, 0.05);
   }
-
-  .fr-share .fr-btn:disabled:active,
-  .fr-share a.fr-btn:not([href]):active {
+  .fr-share .fr-btn:disabled:active, .fr-share a.fr-btn:not([href]):active {
     background-color: rgba(0, 0, 0, 0.1);
   }
-
   .fr-share__text {
     color: #666;
   }
-
   .fr-share__link {
     background-color: transparent;
     color: #000091;
     box-shadow: inset 0 0 0 1px #ddd;
   }
-
   .fr-share__link:hover {
     background-color: rgba(0, 0, 0, 0.05);
   }
-
   .fr-share__link:active {
     background-color: rgba(0, 0, 0, 0.1);
   }
-
-  .fr-share__link:disabled,
-  a.fr-share__link:not([href]) {
+  .fr-share__link:disabled, a.fr-share__link:not([href]) {
     color: #929292;
     box-shadow: inset 0 0 0 1px #e5e5e5;
     background-color: transparent;
   }
-
-  .fr-share__link:disabled:hover,
-  a.fr-share__link:not([href]):hover {
+  .fr-share__link:disabled:hover, a.fr-share__link:not([href]):hover {
     background-color: rgba(0, 0, 0, 0.05);
   }
-
-  .fr-share__link:disabled:active,
-  a.fr-share__link:not([href]):active {
+  .fr-share__link:disabled:active, a.fr-share__link:not([href]):active {
     background-color: rgba(0, 0, 0, 0.1);
   }
 }

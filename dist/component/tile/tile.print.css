@@ -3,9 +3,7 @@
  */
 @media print {
   .fr-tile .fr-tile__desc,
-  .fr-tile .fr-tile__detail,
-  .fr-tile__desc,
-  .fr-tile__detail,
+  .fr-tile .fr-tile__detail, .fr-tile__desc, .fr-tile__detail,
   .fr-tile--sm .fr-tile__desc,
   .fr-tile--sm .fr-tile__detail,
   .fr-tile--sm__desc,
@@ -13,25 +11,20 @@
     font-size: 1rem;
     line-height: 1.5rem;
   }
-
   .fr-tile {
     page-break-inside: avoid;
     border: 1px solid var(--border-default-grey);
   }
-
   .fr-tile:not(.fr-tile--horizontal):not(.fr-tile--download) .fr-tile__content {
     padding-bottom: 0 !important;
   }
-
   .fr-tile__title::before {
     background-image: none !important;
   }
-
   .fr-tile__title a::before,
   .fr-tile__title button::before {
     background-image: none !important;
   }
-
   .fr-tile__title a::after,
   .fr-tile__title button::after {
     display: none;

@@ -36,4 +36,3 @@ api.tile = {
 
 api.internals.register(api.tile.TileSelector.DOWNLOAD, api.tile.TileDownload);
 api.internals.register(api.tile.TileSelector.DOWNLOAD_DETAIL, api.core.AssessDetail);
-//# sourceMappingURL=tile.module.js.map

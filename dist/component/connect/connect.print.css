@@ -6,12 +6,10 @@
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-
   .fr-connect-group p {
     font-size: 1rem;
     line-height: 1.5rem;
   }
-
   .fr-connect-group .fr-connect + p a {
     font-size: 1rem;
     line-height: 1.5rem;

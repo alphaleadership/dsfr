@@ -36,4 +36,3 @@ api.card = {
 
 api.internals.register(api.card.CardSelector.DOWNLOAD, api.card.CardDownload);
 api.internals.register(api.card.CardSelector.DOWNLOAD_DETAIL, api.core.AssessDetail);
-//# sourceMappingURL=card.module.js.map
